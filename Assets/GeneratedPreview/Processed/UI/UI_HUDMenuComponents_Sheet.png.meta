@@ -1,0 +1,1452 @@
+fileFormatVersion: 2
+guid: 1509129766c89a64b86e37706fe8a251
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2093136466610596032
+    second: UI_HUDMenuComponents_Sheet_0
+  - first:
+      213: 3376945863722454312
+    second: UI_HUDMenuComponents_Sheet_F01_R1_C1
+  - first:
+      213: 8432797089611029597
+    second: UI_HUDMenuComponents_Sheet_F02_R1_C2
+  - first:
+      213: 8021876641837558727
+    second: UI_HUDMenuComponents_Sheet_F03_R1_C3
+  - first:
+      213: -3098285674717818041
+    second: UI_HUDMenuComponents_Sheet_F04_R1_C4
+  - first:
+      213: 7691473390838814625
+    second: UI_HUDMenuComponents_Sheet_F05_R1_C5
+  - first:
+      213: 3684964162643757098
+    second: UI_HUDMenuComponents_Sheet_F06_R1_C6
+  - first:
+      213: -4181944323203248285
+    second: UI_HUDMenuComponents_Sheet_F07_R2_C1
+  - first:
+      213: 1696354195001632325
+    second: UI_HUDMenuComponents_Sheet_F08_R2_C2
+  - first:
+      213: -2252758443417861877
+    second: UI_HUDMenuComponents_Sheet_F09_R2_C3
+  - first:
+      213: -2947405368374539258
+    second: UI_HUDMenuComponents_Sheet_F10_R2_C4
+  - first:
+      213: 6725756894028633515
+    second: UI_HUDMenuComponents_Sheet_F11_R2_C5
+  - first:
+      213: -9162715998654317370
+    second: UI_HUDMenuComponents_Sheet_F12_R2_C6
+  - first:
+      213: -1318873502129850918
+    second: UI_HUDMenuComponents_Sheet_F13_R3_C1
+  - first:
+      213: 6141305389094667903
+    second: UI_HUDMenuComponents_Sheet_F14_R3_C2
+  - first:
+      213: 3421470634620450510
+    second: UI_HUDMenuComponents_Sheet_F15_R3_C3
+  - first:
+      213: -6163253696557933054
+    second: UI_HUDMenuComponents_Sheet_F16_R3_C4
+  - first:
+      213: -6709876675203418670
+    second: UI_HUDMenuComponents_Sheet_F17_R3_C5
+  - first:
+      213: -980367886355011848
+    second: UI_HUDMenuComponents_Sheet_F18_R3_C6
+  - first:
+      213: 5622906315118911403
+    second: UI_HUDMenuComponents_Sheet_F19_R4_C1
+  - first:
+      213: 4802608955312636033
+    second: UI_HUDMenuComponents_Sheet_F20_R4_C2
+  - first:
+      213: -8232688137904371542
+    second: UI_HUDMenuComponents_Sheet_F21_R4_C3
+  - first:
+      213: -5384878253944100660
+    second: UI_HUDMenuComponents_Sheet_F22_R4_C4
+  - first:
+      213: 5053939321993143905
+    second: UI_HUDMenuComponents_Sheet_F23_R4_C5
+  - first:
+      213: -3038971101901329440
+    second: UI_HUDMenuComponents_Sheet_F24_R4_C6
+  - first:
+      213: -2308443361600292970
+    second: UI_HUDMenuComponents_Sheet_S01
+  - first:
+      213: 4716149547755403541
+    second: UI_HUDMenuComponents_Sheet_S02
+  - first:
+      213: -287863836020289001
+    second: UI_HUDMenuComponents_Sheet_S03
+  - first:
+      213: -3368164688348876283
+    second: UI_HUDMenuComponents_Sheet_S04
+  - first:
+      213: -4935512508278401111
+    second: UI_HUDMenuComponents_Sheet_S05
+  - first:
+      213: 6571235869914762673
+    second: UI_HUDMenuComponents_Sheet_S06
+  - first:
+      213: 3522383940935046142
+    second: UI_HUDMenuComponents_Sheet_S07
+  - first:
+      213: -1190964382470269192
+    second: UI_HUDMenuComponents_Sheet_S08
+  - first:
+      213: -2320253458794132301
+    second: UI_HUDMenuComponents_Sheet_S09
+  - first:
+      213: 4443805351246971501
+    second: UI_HUDMenuComponents_Sheet_S10
+  - first:
+      213: 2120468988398920113
+    second: UI_HUDMenuComponents_Sheet_S11
+  - first:
+      213: 5658637246128579476
+    second: UI_HUDMenuComponents_Sheet_S12
+  - first:
+      213: -79733892489670576
+    second: UI_HUDMenuComponents_Sheet_S13
+  - first:
+      213: -5047111106630176103
+    second: UI_HUDMenuComponents_Sheet_S14
+  - first:
+      213: -4410153508498003486
+    second: UI_HUDMenuComponents_Sheet_S15
+  - first:
+      213: 6258940516488641239
+    second: UI_HUDMenuComponents_Sheet_S16
+  - first:
+      213: 5902081276868814758
+    second: UI_HUDMenuComponents_Sheet_S17
+  - first:
+      213: -4390380389767135629
+    second: UI_HUDMenuComponents_Sheet_S18
+  - first:
+      213: 8460003550621960717
+    second: UI_HUDMenuComponents_Sheet_S19
+  - first:
+      213: -5334820586564740046
+    second: UI_HUDMenuComponents_Sheet_S20
+  - first:
+      213: -7220768336856631911
+    second: UI_HUDMenuComponents_Sheet_S21
+  - first:
+      213: 5600415860328835837
+    second: UI_HUDMenuComponents_Sheet_S22
+  - first:
+      213: 4022547664771775946
+    second: UI_HUDMenuComponents_Sheet_S23
+  - first:
+      213: 150219910994870689
+    second: UI_HUDMenuComponents_Sheet_S24
+  - first:
+      213: -291286197076143254
+    second: UI_HUDMenuComponents_Sheet_S25
+  - first:
+      213: -9117512344254145705
+    second: UI_HUDMenuComponents_Sheet_S26
+  - first:
+      213: 2334268603413837644
+    second: UI_HUDMenuComponents_Sheet_S27
+  - first:
+      213: 2295269542870994259
+    second: UI_HUDMenuComponents_Sheet_S28
+  - first:
+      213: -2619542353643851594
+    second: UI_HUDMenuComponents_Sheet_S29
+  - first:
+      213: -4950193768120123319
+    second: UI_HUDMenuComponents_Sheet_S30
+  - first:
+      213: -3401044917499003208
+    second: UI_HUDMenuComponents_Sheet_S31
+  - first:
+      213: -813227754097893540
+    second: UI_HUDMenuComponents_Sheet_S32
+  - first:
+      213: 445156621276801801
+    second: UI_HUDMenuComponents_Sheet_S33
+  - first:
+      213: 1202637378311214400
+    second: UI_HUDMenuComponents_Sheet_S34
+  - first:
+      213: 3546949219930304055
+    second: UI_HUDMenuComponents_Sheet_S35
+  - first:
+      213: -2965601589365110489
+    second: UI_HUDMenuComponents_Sheet_S36
+  - first:
+      213: 1479557881830149729
+    second: UI_HUDMenuComponents_Sheet_S37
+  - first:
+      213: -6621809122659201807
+    second: UI_HUDMenuComponents_Sheet_S38
+  - first:
+      213: -421356392729206747
+    second: UI_HUDMenuComponents_Sheet_S39
+  - first:
+      213: -7587548109708177789
+    second: UI_HUDMenuComponents_Sheet_S40
+  - first:
+      213: 8556885679803730677
+    second: UI_HUDMenuComponents_Sheet_S41
+  - first:
+      213: 7746010373469745388
+    second: UI_HUDMenuComponents_Sheet_S42
+  - first:
+      213: 6137665718468092430
+    second: UI_HUDMenuComponents_Sheet_S43
+  - first:
+      213: -1829499684084055212
+    second: UI_HUDMenuComponents_Sheet_S44
+  - first:
+      213: -9172924967576736295
+    second: UI_HUDMenuComponents_Sheet_S45
+  - first:
+      213: 6491630095989229774
+    second: UI_HUDMenuComponents_Sheet_S46
+  - first:
+      213: 1768030144274511254
+    second: UI_HUDMenuComponents_Sheet_S47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 870
+        width: 112
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697b4b74ef2c6ffd0800000000000000
+      internalID: -2308443361600292970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 870
+        width: 112
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5197495c601237140800000000000000
+      internalID: 4716149547755403541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 870
+        width: 112
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7125456cd5d410cf0800000000000000
+      internalID: -287863836020289001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 870
+        width: 113
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50273fdaf00e141d0800000000000000
+      internalID: -3368164688348876283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 877
+        width: 272
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7919fe589818bb0800000000000000
+      internalID: -4935512508278401111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 875
+        width: 271
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd03913538b13b50800000000000000
+      internalID: 6571235869914762673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 863
+        width: 112
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef359f9288502e030800000000000000
+      internalID: 3522383940935046142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 517
+        width: 226
+        height: 454
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f697b24438d87fe0800000000000000
+      internalID: -1190964382470269192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 728
+        width: 61
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc44bfb5cdcccfd0800000000000000
+      internalID: -2320253458794132301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 745
+        width: 235
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d624e043c619bad30800000000000000
+      internalID: 4443805351246971501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 745
+        width: 52
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1efba6f4b6d6d10800000000000000
+      internalID: 2120468988398920113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 745
+        width: 124
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493e9483894878e40800000000000000
+      internalID: 5658637246128579476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 730
+        width: 79
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050189d727ab4eef0800000000000000
+      internalID: -79733892489670576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 732
+        width: 270
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9923163703f05f9b0800000000000000
+      internalID: -5047111106630176103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 729
+        width: 264
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9a80100ccfbc2c0800000000000000
+      internalID: -4410153508498003486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 539
+        width: 152
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dafa9b0d393cd650800000000000000
+      internalID: 6258940516488641239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 539
+        width: 152
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7ef3796a768e150800000000000000
+      internalID: 5902081276868814758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 539
+        width: 151
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37eb617fb4c3213c0800000000000000
+      internalID: -4390380389767135629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 539
+        width: 152
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a8d510868f76570800000000000000
+      internalID: 8460003550621960717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 539
+        width: 166
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c1e5d01f8e6f5b0800000000000000
+      internalID: -5334820586564740046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 539
+        width: 164
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995b544747daacb90800000000000000
+      internalID: -7220768336856631911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 385
+        width: 95
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa2d5d7d8ca8bd40800000000000000
+      internalID: 5600415860328835837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 385
+        width: 94
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd7ccae9c5f2d730800000000000000
+      internalID: 4022547664771775946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 385
+        width: 94
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a14a019630b51200800000000000000
+      internalID: 150219910994870689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S25
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 385
+        width: 94
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a635d4f3fb425fbf0800000000000000
+      internalID: -291286197076143254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S26
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 385
+        width: 92
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b1e7d54d6187180800000000000000
+      internalID: -9117512344254145705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S27
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 385
+        width: 93
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4734d46decf46020800000000000000
+      internalID: 2334268603413837644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S28
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 372
+        width: 119
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d49960d7f6adf10800000000000000
+      internalID: 2295269542870994259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S29
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 372
+        width: 120
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0b7f8bb1485abd0800000000000000
+      internalID: -2619542353643851594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S30
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 372
+        width: 121
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94009d1cef06d4bb0800000000000000
+      internalID: -4950193768120123319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S31
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 372
+        width: 121
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bef253caaf0dc0d0800000000000000
+      internalID: -3401044917499003208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S32
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 242
+        width: 90
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f91839aa5d6b4f0800000000000000
+      internalID: -813227754097893540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S33
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 242
+        width: 90
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bed98a6938d2600800000000000000
+      internalID: 445156621276801801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S34
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 242
+        width: 90
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045d8dfd250a0b010800000000000000
+      internalID: 1202637378311214400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S35
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 242
+        width: 88
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e6b42e58b493130800000000000000
+      internalID: 3546949219930304055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S36
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 252
+        width: 242
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7290f80211118d6d0800000000000000
+      internalID: -2965601589365110489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S37
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 252
+        width: 234
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e8d13fd02788410800000000000000
+      internalID: 1479557881830149729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S38
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 252
+        width: 233
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc0571dfab9a14a0800000000000000
+      internalID: -6621809122659201807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S39
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 252
+        width: 214
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520298fd79a072af0800000000000000
+      internalID: -421356392729206747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S40
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 36
+        width: 224
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e48acd13d93b690800000000000000
+      internalID: -7587548109708177789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S41
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 37
+        width: 207
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa0450803a20c670800000000000000
+      internalID: 8556885679803730677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S42
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 34
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0b721056b5f7b60800000000000000
+      internalID: 7746010373469745388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S43
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 48
+        width: 135
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e022263c37e5d2550800000000000000
+      internalID: 6137665718468092430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S44
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 48
+        width: 134
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4530b7dfabf4c96e0800000000000000
+      internalID: -1829499684084055212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S45
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 48
+        width: 134
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dde64c975933b080800000000000000
+      internalID: -9172924967576736295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S46
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 79
+        width: 145
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec84cac9d27e61a50800000000000000
+      internalID: 6491630095989229774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_HUDMenuComponents_Sheet_S47
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 79
+        width: 142
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6953aad7c0e498810800000000000000
+      internalID: 1768030144274511254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_HUDMenuComponents_Sheet_0: 2093136466610596032
+      UI_HUDMenuComponents_Sheet_F01_R1_C1: 3376945863722454312
+      UI_HUDMenuComponents_Sheet_F02_R1_C2: 8432797089611029597
+      UI_HUDMenuComponents_Sheet_F03_R1_C3: 8021876641837558727
+      UI_HUDMenuComponents_Sheet_F04_R1_C4: -3098285674717818041
+      UI_HUDMenuComponents_Sheet_F05_R1_C5: 7691473390838814625
+      UI_HUDMenuComponents_Sheet_F06_R1_C6: 3684964162643757098
+      UI_HUDMenuComponents_Sheet_F07_R2_C1: -4181944323203248285
+      UI_HUDMenuComponents_Sheet_F08_R2_C2: 1696354195001632325
+      UI_HUDMenuComponents_Sheet_F09_R2_C3: -2252758443417861877
+      UI_HUDMenuComponents_Sheet_F10_R2_C4: -2947405368374539258
+      UI_HUDMenuComponents_Sheet_F11_R2_C5: 6725756894028633515
+      UI_HUDMenuComponents_Sheet_F12_R2_C6: -9162715998654317370
+      UI_HUDMenuComponents_Sheet_F13_R3_C1: -1318873502129850918
+      UI_HUDMenuComponents_Sheet_F14_R3_C2: 6141305389094667903
+      UI_HUDMenuComponents_Sheet_F15_R3_C3: 3421470634620450510
+      UI_HUDMenuComponents_Sheet_F16_R3_C4: -6163253696557933054
+      UI_HUDMenuComponents_Sheet_F17_R3_C5: -6709876675203418670
+      UI_HUDMenuComponents_Sheet_F18_R3_C6: -980367886355011848
+      UI_HUDMenuComponents_Sheet_F19_R4_C1: 5622906315118911403
+      UI_HUDMenuComponents_Sheet_F20_R4_C2: 4802608955312636033
+      UI_HUDMenuComponents_Sheet_F21_R4_C3: -8232688137904371542
+      UI_HUDMenuComponents_Sheet_F22_R4_C4: -5384878253944100660
+      UI_HUDMenuComponents_Sheet_F23_R4_C5: 5053939321993143905
+      UI_HUDMenuComponents_Sheet_F24_R4_C6: -3038971101901329440
+      UI_HUDMenuComponents_Sheet_S01: -2308443361600292970
+      UI_HUDMenuComponents_Sheet_S02: 4716149547755403541
+      UI_HUDMenuComponents_Sheet_S03: -287863836020289001
+      UI_HUDMenuComponents_Sheet_S04: -3368164688348876283
+      UI_HUDMenuComponents_Sheet_S05: -4935512508278401111
+      UI_HUDMenuComponents_Sheet_S06: 6571235869914762673
+      UI_HUDMenuComponents_Sheet_S07: 3522383940935046142
+      UI_HUDMenuComponents_Sheet_S08: -1190964382470269192
+      UI_HUDMenuComponents_Sheet_S09: -2320253458794132301
+      UI_HUDMenuComponents_Sheet_S10: 4443805351246971501
+      UI_HUDMenuComponents_Sheet_S11: 2120468988398920113
+      UI_HUDMenuComponents_Sheet_S12: 5658637246128579476
+      UI_HUDMenuComponents_Sheet_S13: -79733892489670576
+      UI_HUDMenuComponents_Sheet_S14: -5047111106630176103
+      UI_HUDMenuComponents_Sheet_S15: -4410153508498003486
+      UI_HUDMenuComponents_Sheet_S16: 6258940516488641239
+      UI_HUDMenuComponents_Sheet_S17: 5902081276868814758
+      UI_HUDMenuComponents_Sheet_S18: -4390380389767135629
+      UI_HUDMenuComponents_Sheet_S19: 8460003550621960717
+      UI_HUDMenuComponents_Sheet_S20: -5334820586564740046
+      UI_HUDMenuComponents_Sheet_S21: -7220768336856631911
+      UI_HUDMenuComponents_Sheet_S22: 5600415860328835837
+      UI_HUDMenuComponents_Sheet_S23: 4022547664771775946
+      UI_HUDMenuComponents_Sheet_S24: 150219910994870689
+      UI_HUDMenuComponents_Sheet_S25: -291286197076143254
+      UI_HUDMenuComponents_Sheet_S26: -9117512344254145705
+      UI_HUDMenuComponents_Sheet_S27: 2334268603413837644
+      UI_HUDMenuComponents_Sheet_S28: 2295269542870994259
+      UI_HUDMenuComponents_Sheet_S29: -2619542353643851594
+      UI_HUDMenuComponents_Sheet_S30: -4950193768120123319
+      UI_HUDMenuComponents_Sheet_S31: -3401044917499003208
+      UI_HUDMenuComponents_Sheet_S32: -813227754097893540
+      UI_HUDMenuComponents_Sheet_S33: 445156621276801801
+      UI_HUDMenuComponents_Sheet_S34: 1202637378311214400
+      UI_HUDMenuComponents_Sheet_S35: 3546949219930304055
+      UI_HUDMenuComponents_Sheet_S36: -2965601589365110489
+      UI_HUDMenuComponents_Sheet_S37: 1479557881830149729
+      UI_HUDMenuComponents_Sheet_S38: -6621809122659201807
+      UI_HUDMenuComponents_Sheet_S39: -421356392729206747
+      UI_HUDMenuComponents_Sheet_S40: -7587548109708177789
+      UI_HUDMenuComponents_Sheet_S41: 8556885679803730677
+      UI_HUDMenuComponents_Sheet_S42: 7746010373469745388
+      UI_HUDMenuComponents_Sheet_S43: 6137665718468092430
+      UI_HUDMenuComponents_Sheet_S44: -1829499684084055212
+      UI_HUDMenuComponents_Sheet_S45: -9172924967576736295
+      UI_HUDMenuComponents_Sheet_S46: 6491630095989229774
+      UI_HUDMenuComponents_Sheet_S47: 1768030144274511254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

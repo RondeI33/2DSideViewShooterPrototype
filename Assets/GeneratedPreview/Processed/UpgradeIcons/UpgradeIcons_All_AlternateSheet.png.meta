@@ -1,0 +1,1498 @@
+fileFormatVersion: 2
+guid: d88f487135e5c97408eed2a6da2165ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5577584582834918390
+    second: UpgradeIcons_All_AlternateSheet_0
+  - first:
+      213: 2399695251376282781
+    second: UpgradeIcons_All_AlternateSheet_F01_R1_C1
+  - first:
+      213: -5130073739340013382
+    second: UpgradeIcons_All_AlternateSheet_F02_R1_C2
+  - first:
+      213: 6518562965454660331
+    second: UpgradeIcons_All_AlternateSheet_F03_R1_C3
+  - first:
+      213: 1143999524506057966
+    second: UpgradeIcons_All_AlternateSheet_F04_R1_C4
+  - first:
+      213: 3787478730986715051
+    second: UpgradeIcons_All_AlternateSheet_F05_R1_C5
+  - first:
+      213: -552260179860250762
+    second: UpgradeIcons_All_AlternateSheet_F06_R1_C6
+  - first:
+      213: -816851600054391826
+    second: UpgradeIcons_All_AlternateSheet_F07_R1_C7
+  - first:
+      213: 4399515029030496729
+    second: UpgradeIcons_All_AlternateSheet_F08_R1_C8
+  - first:
+      213: 6100639074361782400
+    second: UpgradeIcons_All_AlternateSheet_F09_R2_C1
+  - first:
+      213: 6017176085077583008
+    second: UpgradeIcons_All_AlternateSheet_F10_R2_C2
+  - first:
+      213: -7511285892676420278
+    second: UpgradeIcons_All_AlternateSheet_F11_R2_C3
+  - first:
+      213: -6029114361401226536
+    second: UpgradeIcons_All_AlternateSheet_F12_R2_C4
+  - first:
+      213: 8808292741626582805
+    second: UpgradeIcons_All_AlternateSheet_F13_R2_C5
+  - first:
+      213: 8724981811101455901
+    second: UpgradeIcons_All_AlternateSheet_F14_R2_C6
+  - first:
+      213: 4038094432113738888
+    second: UpgradeIcons_All_AlternateSheet_F15_R2_C7
+  - first:
+      213: -8283283759853468066
+    second: UpgradeIcons_All_AlternateSheet_F16_R2_C8
+  - first:
+      213: 2824462750990777692
+    second: UpgradeIcons_All_AlternateSheet_F17_R3_C1
+  - first:
+      213: 3152060055925559252
+    second: UpgradeIcons_All_AlternateSheet_F18_R3_C2
+  - first:
+      213: -2484650957629329946
+    second: UpgradeIcons_All_AlternateSheet_F19_R3_C3
+  - first:
+      213: 324665573917100199
+    second: UpgradeIcons_All_AlternateSheet_F20_R3_C4
+  - first:
+      213: -1830531247179117793
+    second: UpgradeIcons_All_AlternateSheet_F21_R3_C5
+  - first:
+      213: 95705050630729618
+    second: UpgradeIcons_All_AlternateSheet_F22_R3_C6
+  - first:
+      213: -7202290096794253695
+    second: UpgradeIcons_All_AlternateSheet_F23_R3_C7
+  - first:
+      213: 7729627067085699617
+    second: UpgradeIcons_All_AlternateSheet_F24_R3_C8
+  - first:
+      213: -9169598302789082648
+    second: UpgradeIcons_All_AlternateSheet_F25_R4_C1
+  - first:
+      213: -1723824950815669168
+    second: UpgradeIcons_All_AlternateSheet_F26_R4_C2
+  - first:
+      213: -1187126350309019893
+    second: UpgradeIcons_All_AlternateSheet_F27_R4_C3
+  - first:
+      213: 3984332226269603489
+    second: UpgradeIcons_All_AlternateSheet_F28_R4_C4
+  - first:
+      213: 2755632500673389199
+    second: UpgradeIcons_All_AlternateSheet_F29_R4_C5
+  - first:
+      213: -2732572332028247704
+    second: UpgradeIcons_All_AlternateSheet_F30_R4_C6
+  - first:
+      213: -6473289970727307141
+    second: UpgradeIcons_All_AlternateSheet_F31_R4_C7
+  - first:
+      213: 3672626474085328338
+    second: UpgradeIcons_All_AlternateSheet_F32_R4_C8
+  - first:
+      213: -8067947379341926913
+    second: UpgradeIcons_All_AlternateSheet_S01
+  - first:
+      213: -963329830228875525
+    second: UpgradeIcons_All_AlternateSheet_S02
+  - first:
+      213: -7077091350523421467
+    second: UpgradeIcons_All_AlternateSheet_S03
+  - first:
+      213: -4802391666182843010
+    second: UpgradeIcons_All_AlternateSheet_S04
+  - first:
+      213: -3614185525612923927
+    second: UpgradeIcons_All_AlternateSheet_S05
+  - first:
+      213: 3471191866512235458
+    second: UpgradeIcons_All_AlternateSheet_S06
+  - first:
+      213: 703562732947170898
+    second: UpgradeIcons_All_AlternateSheet_S07
+  - first:
+      213: -5168418682197613030
+    second: UpgradeIcons_All_AlternateSheet_S08
+  - first:
+      213: 3288246401307886729
+    second: UpgradeIcons_All_AlternateSheet_S09
+  - first:
+      213: -6603845246325206774
+    second: UpgradeIcons_All_AlternateSheet_S10
+  - first:
+      213: -4468492956832846725
+    second: UpgradeIcons_All_AlternateSheet_S11
+  - first:
+      213: -256835012011743315
+    second: UpgradeIcons_All_AlternateSheet_S12
+  - first:
+      213: -6780641611203209208
+    second: UpgradeIcons_All_AlternateSheet_S13
+  - first:
+      213: 2403032724966116405
+    second: UpgradeIcons_All_AlternateSheet_S14
+  - first:
+      213: -8210542439054697714
+    second: UpgradeIcons_All_AlternateSheet_S15
+  - first:
+      213: -1904791210717035575
+    second: UpgradeIcons_All_AlternateSheet_S16
+  - first:
+      213: -5002952557393305958
+    second: UpgradeIcons_All_AlternateSheet_S17
+  - first:
+      213: 7504138862252349615
+    second: UpgradeIcons_All_AlternateSheet_S18
+  - first:
+      213: 7423474156459462078
+    second: UpgradeIcons_All_AlternateSheet_S19
+  - first:
+      213: 1192640570012972464
+    second: UpgradeIcons_All_AlternateSheet_S20
+  - first:
+      213: -6466440407152765793
+    second: UpgradeIcons_All_AlternateSheet_S21
+  - first:
+      213: 5527250412720608773
+    second: UpgradeIcons_All_AlternateSheet_S22
+  - first:
+      213: 1855297442123597069
+    second: UpgradeIcons_All_AlternateSheet_S23
+  - first:
+      213: 2413180614228701374
+    second: UpgradeIcons_All_AlternateSheet_S24
+  - first:
+      213: -4650994284439164407
+    second: UpgradeIcons_All_AlternateSheet_S25
+  - first:
+      213: -8126089032316173931
+    second: UpgradeIcons_All_AlternateSheet_S26
+  - first:
+      213: 4647522690321322001
+    second: UpgradeIcons_All_AlternateSheet_S27
+  - first:
+      213: -6904162310131039695
+    second: UpgradeIcons_All_AlternateSheet_S28
+  - first:
+      213: -6734544925060218429
+    second: UpgradeIcons_All_AlternateSheet_S29
+  - first:
+      213: 145175709700471953
+    second: UpgradeIcons_All_AlternateSheet_S30
+  - first:
+      213: -7103708108017450612
+    second: UpgradeIcons_All_AlternateSheet_S31
+  - first:
+      213: 8932562932609902679
+    second: UpgradeIcons_All_AlternateSheet_S32
+  - first:
+      213: -7016578443668232925
+    second: UpgradeIcons_All_AlternateSheet_S33
+  - first:
+      213: 3888244425184415953
+    second: UpgradeIcons_All_AlternateSheet_S34
+  - first:
+      213: -5859816631612850411
+    second: UpgradeIcons_All_AlternateSheet_S35
+  - first:
+      213: 4201576587364270935
+    second: UpgradeIcons_All_AlternateSheet_S36
+  - first:
+      213: -4632826132604515949
+    second: UpgradeIcons_All_AlternateSheet_S37
+  - first:
+      213: -6455392264646063259
+    second: UpgradeIcons_All_AlternateSheet_S38
+  - first:
+      213: 1335134388057186907
+    second: UpgradeIcons_All_AlternateSheet_S39
+  - first:
+      213: 5844146402786777835
+    second: UpgradeIcons_All_AlternateSheet_S40
+  - first:
+      213: 1034866714698636442
+    second: UpgradeIcons_All_AlternateSheet_S41
+  - first:
+      213: -929209463495198660
+    second: UpgradeIcons_All_AlternateSheet_S42
+  - first:
+      213: -801155683264783542
+    second: UpgradeIcons_All_AlternateSheet_S43
+  - first:
+      213: 311749596828168619
+    second: UpgradeIcons_All_AlternateSheet_S44
+  - first:
+      213: 4559133468240959182
+    second: UpgradeIcons_All_AlternateSheet_S45
+  - first:
+      213: 2079138806220956169
+    second: UpgradeIcons_All_AlternateSheet_S46
+  - first:
+      213: -8873491238944915082
+    second: UpgradeIcons_All_AlternateSheet_S47
+  - first:
+      213: -6517187060530629505
+    second: UpgradeIcons_All_AlternateSheet_S48
+  - first:
+      213: -1941699606824776090
+    second: UpgradeIcons_All_AlternateSheet_S49
+  - first:
+      213: -5010896617921060463
+    second: UpgradeIcons_All_AlternateSheet_S50
+  - first:
+      213: 1616180681637632495
+    second: UpgradeIcons_All_AlternateSheet_S51
+  - first:
+      213: 3408571539854288640
+    second: UpgradeIcons_All_AlternateSheet_S52
+  - first:
+      213: -5728171285605966255
+    second: UpgradeIcons_All_AlternateSheet_S53
+  - first:
+      213: -7982404682709837282
+    second: UpgradeIcons_All_AlternateSheet_S54
+  - first:
+      213: -361223120738839911
+    second: UpgradeIcons_All_AlternateSheet_S55
+  - first:
+      213: -7717377583414574506
+    second: UpgradeIcons_All_AlternateSheet_S56
+  - first:
+      213: 6572331256741039457
+    second: UpgradeIcons_All_AlternateSheet_S57
+  - first:
+      213: -4314767653297834298
+    second: UpgradeIcons_All_AlternateSheet_S58
+  - first:
+      213: 8751462236111114512
+    second: UpgradeIcons_All_AlternateSheet_S59
+  - first:
+      213: 7957077407105564631
+    second: UpgradeIcons_All_AlternateSheet_S60
+  - first:
+      213: -2672429148266513099
+    second: UpgradeIcons_All_AlternateSheet_S61
+  - first:
+      213: -4494941236805165029
+    second: UpgradeIcons_All_AlternateSheet_S62
+  - first:
+      213: 6291126705717610029
+    second: UpgradeIcons_All_AlternateSheet_S63
+  - first:
+      213: 3606072689611247975
+    second: UpgradeIcons_All_AlternateSheet_S64
+  - first:
+      213: 1994539341688050326
+    second: UpgradeIcons_All_AlternateSheet_S65
+  - first:
+      213: -7002582810925546687
+    second: UpgradeIcons_All_AlternateSheet_S66
+  - first:
+      213: -8031199149378243281
+    second: UpgradeIcons_All_AlternateSheet_S67
+  - first:
+      213: -6332750126807959575
+    second: UpgradeIcons_All_AlternateSheet_S68
+  - first:
+      213: 3315668307819151687
+    second: UpgradeIcons_All_AlternateSheet_S69
+  - first:
+      213: 7411013369960040876
+    second: UpgradeIcons_All_AlternateSheet_S70
+  - first:
+      213: -8436328314822330294
+    second: UpgradeIcons_All_AlternateSheet_S71
+  - first:
+      213: -4223631766011497104
+    second: UpgradeIcons_All_AlternateSheet_S72
+  - first:
+      213: 622064894000198621
+    second: UpgradeIcons_All_AlternateSheet_S73
+  - first:
+      213: 3950458781618593256
+    second: UpgradeIcons_All_AlternateSheet_S74
+  - first:
+      213: 138016978622974098
+    second: UpgradeIcons_All_AlternateSheet_S75
+  - first:
+      213: -1213114046930519503
+    second: UpgradeIcons_All_AlternateSheet_S76
+  - first:
+      213: -7541394096769127076
+    second: UpgradeIcons_All_AlternateSheet_S77
+  - first:
+      213: 1137810935170115502
+    second: UpgradeIcons_All_AlternateSheet_S78
+  - first:
+      213: 5004832901640836850
+    second: UpgradeIcons_All_AlternateSheet_S79
+  - first:
+      213: 4636603800107348172
+    second: UpgradeIcons_All_AlternateSheet_S80
+  - first:
+      213: -7740403906370586489
+    second: UpgradeIcons_All_AlternateSheet_S81
+  - first:
+      213: 5240383315886623264
+    second: UpgradeIcons_All_AlternateSheet_S82
+  - first:
+      213: 7355394049106835731
+    second: UpgradeIcons_All_AlternateSheet_S83
+  - first:
+      213: -4390804680483691889
+    second: UpgradeIcons_All_AlternateSheet_S84
+  - first:
+      213: -6837090221270321315
+    second: UpgradeIcons_All_AlternateSheet_S85
+  - first:
+      213: 6298433462578621008
+    second: UpgradeIcons_All_AlternateSheet_S86
+  - first:
+      213: 7384973781612205364
+    second: UpgradeIcons_All_AlternateSheet_S87
+  - first:
+      213: 3319321516714585517
+    second: UpgradeIcons_All_AlternateSheet_S88
+  - first:
+      213: -6124547555285999296
+    second: UpgradeIcons_All_AlternateSheet_S89
+  - first:
+      213: -1442464983083272464
+    second: UpgradeIcons_All_AlternateSheet_S90
+  - first:
+      213: -3166129737431024603
+    second: UpgradeIcons_All_AlternateSheet_S91
+  - first:
+      213: -1476515575236648185
+    second: UpgradeIcons_All_AlternateSheet_S92
+  - first:
+      213: 9201424197925153908
+    second: UpgradeIcons_All_AlternateSheet_S93
+  - first:
+      213: 2822795328157530480
+    second: UpgradeIcons_All_AlternateSheet_S94
+  - first:
+      213: -1990116088978388199
+    second: UpgradeIcons_All_AlternateSheet_S95
+  - first:
+      213: 2052212519401865254
+    second: UpgradeIcons_All_AlternateSheet_S96
+  - first:
+      213: 3626809542883951451
+    second: UpgradeIcons_All_AlternateSheet_S97
+  - first:
+      213: -8387518028549787855
+    second: UpgradeIcons_All_AlternateSheet_S98
+  - first:
+      213: -3332648591697000768
+    second: UpgradeIcons_All_AlternateSheet_S99
+  - first:
+      213: -5361401038459310586
+    second: UpgradeIcons_All_AlternateSheet_S100
+  - first:
+      213: -38618578496728060
+    second: UpgradeIcons_All_AlternateSheet_S101
+  - first:
+      213: -709271607947685418
+    second: UpgradeIcons_All_AlternateSheet_S102
+  - first:
+      213: 4591758895746619151
+    second: UpgradeIcons_All_AlternateSheet_S103
+  - first:
+      213: 2163562522707571471
+    second: UpgradeIcons_All_AlternateSheet_S104
+  - first:
+      213: -914958965297318592
+    second: UpgradeIcons_All_AlternateSheet_S105
+  - first:
+      213: -5770216470112474111
+    second: UpgradeIcons_All_AlternateSheet_S106
+  - first:
+      213: -5565755250685145580
+    second: UpgradeIcons_All_AlternateSheet_S107
+  - first:
+      213: -3070911871454825584
+    second: UpgradeIcons_All_AlternateSheet_S108
+  - first:
+      213: -4652901637512154422
+    second: UpgradeIcons_All_AlternateSheet_S109
+  - first:
+      213: 2770566637056541037
+    second: UpgradeIcons_All_AlternateSheet_S110
+  - first:
+      213: -4949167532461729692
+    second: UpgradeIcons_All_AlternateSheet_S111
+  - first:
+      213: -406116620075594426
+    second: UpgradeIcons_All_AlternateSheet_S112
+  - first:
+      213: -7935439430458854382
+    second: UpgradeIcons_All_AlternateSheet_S113
+  - first:
+      213: 5394858017353812903
+    second: UpgradeIcons_All_AlternateSheet_S114
+  - first:
+      213: 4430442840199505685
+    second: UpgradeIcons_All_AlternateSheet_S115
+  - first:
+      213: -7213153646794525042
+    second: UpgradeIcons_All_AlternateSheet_S116
+  - first:
+      213: -3567353965429934879
+    second: UpgradeIcons_All_AlternateSheet_S117
+  - first:
+      213: 8561669428331982454
+    second: UpgradeIcons_All_AlternateSheet_S118
+  - first:
+      213: -5058318896889444449
+    second: UpgradeIcons_All_AlternateSheet_S119
+  - first:
+      213: 8287073375446585939
+    second: UpgradeIcons_All_AlternateSheet_S120
+  - first:
+      213: 730450335463649576
+    second: UpgradeIcons_All_AlternateSheet_S121
+  - first:
+      213: -6864898108384774681
+    second: UpgradeIcons_All_AlternateSheet_S122
+  - first:
+      213: 1235549028610286526
+    second: UpgradeIcons_All_AlternateSheet_S123
+  - first:
+      213: -2600714184565843738
+    second: UpgradeIcons_All_AlternateSheet_S124
+  - first:
+      213: -1783199713120306687
+    second: UpgradeIcons_All_AlternateSheet_S125
+  - first:
+      213: 3034926132884177103
+    second: UpgradeIcons_All_AlternateSheet_S126
+  - first:
+      213: -1698978080206851217
+    second: UpgradeIcons_All_AlternateSheet_S127
+  - first:
+      213: 8794718754189734684
+    second: UpgradeIcons_All_AlternateSheet_S128
+  - first:
+      213: -5648470920650271551
+    second: UpgradeIcons_All_AlternateSheet_S129
+  - first:
+      213: -7753597470390589431
+    second: UpgradeIcons_All_AlternateSheet_S130
+  - first:
+      213: -2748064738839225825
+    second: UpgradeIcons_All_AlternateSheet_S131
+  - first:
+      213: -8844686782479095760
+    second: UpgradeIcons_All_AlternateSheet_S132
+  - first:
+      213: 5545129430636689234
+    second: UpgradeIcons_All_AlternateSheet_S133
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S01
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 769
+        width: 163
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdd7c3ba94e80090800000000000000
+      internalID: -8067947379341926913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S02
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 768
+        width: 192
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6aba39f9091a2f0800000000000000
+      internalID: -963329830228875525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S03
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 768
+        width: 168
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecdf09a9ee19cd90800000000000000
+      internalID: -7077091350523421467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S04
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 768
+        width: 167
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7510e8493a7a5db0800000000000000
+      internalID: -4802391666182843010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S05
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 769
+        width: 167
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3bb79c965d7ddc0800000000000000
+      internalID: -3614185525612923927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S06
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 768
+        width: 167
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbdfa68c962c2030800000000000000
+      internalID: 3471191866512235458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S07
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 767
+        width: 197
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256e486f39e83c900800000000000000
+      internalID: 703562732947170898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S08
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 767
+        width: 165
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a166e1d87961648b0800000000000000
+      internalID: -5168418682197613030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S09
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 508
+        width: 156
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984c9eb1ea232ad20800000000000000
+      internalID: 3288246401307886729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S10
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 508
+        width: 194
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a015225bcbd6a54a0800000000000000
+      internalID: -6603845246325206774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S11
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 508
+        width: 159
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ca4a2b459bcf1c0800000000000000
+      internalID: -4468492956832846725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S12
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 508
+        width: 149
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da72827dae98f6cf0800000000000000
+      internalID: -256835012011743315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S13
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 508
+        width: 151
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8081007416256e1a0800000000000000
+      internalID: -6780641611203209208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S14
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 508
+        width: 152
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c8e331889495120800000000000000
+      internalID: 2403032724966116405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S15
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 508
+        width: 151
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b10ea272b4e0e80800000000000000
+      internalID: -8210542439054697714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S16
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 508
+        width: 149
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3cce16c72d095e0800000000000000
+      internalID: -1904791210717035575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 252
+        width: 161
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e9074e721f19ab0800000000000000
+      internalID: -5002952557393305958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S18
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 252
+        width: 199
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa851cd598e042860800000000000000
+      internalID: 7504138862252349615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S19
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 252
+        width: 174
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd0f0ff96a750760800000000000000
+      internalID: 7423474156459462078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S20
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 252
+        width: 173
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5b750974c1d8010800000000000000
+      internalID: 1192640570012972464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S21
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 252
+        width: 172
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f945d6ad5b69246a0800000000000000
+      internalID: -6466440407152765793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S22
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 252
+        width: 197
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506d7da37fcb4bc40800000000000000
+      internalID: 5527250412720608773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 252
+        width: 200
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05c77e91375fb910800000000000000
+      internalID: 1855297442123597069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 252
+        width: 164
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0f5f9abf65d7120800000000000000
+      internalID: 2413180614228701374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S25
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 51
+        width: 143
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90aa1af1759547fb0800000000000000
+      internalID: -4650994284439164407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S26
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 49
+        width: 152
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591c89734155a3f80800000000000000
+      internalID: -8126089032316173931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S27
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 49
+        width: 154
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1109b2263415f7040800000000000000
+      internalID: 4647522690321322001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S28
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 47
+        width: 152
+        height: 213
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132cff075fc7f20a0800000000000000
+      internalID: -6904162310131039695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S29
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 49
+        width: 150
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c140e162171a82a0800000000000000
+      internalID: -6734544925060218429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S30
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 45
+        width: 153
+        height: 215
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c36bee984c30200800000000000000
+      internalID: 145175709700471953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S31
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 49
+        width: 151
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81ce81ec1f8a6d90800000000000000
+      internalID: -7103708108017450612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_AlternateSheet_S32
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 56
+        width: 150
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758e80419a6d6fb70800000000000000
+      internalID: 8932562932609902679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UpgradeIcons_All_AlternateSheet_0: -5577584582834918390
+      UpgradeIcons_All_AlternateSheet_F01_R1_C1: 2399695251376282781
+      UpgradeIcons_All_AlternateSheet_F02_R1_C2: -5130073739340013382
+      UpgradeIcons_All_AlternateSheet_F03_R1_C3: 6518562965454660331
+      UpgradeIcons_All_AlternateSheet_F04_R1_C4: 1143999524506057966
+      UpgradeIcons_All_AlternateSheet_F05_R1_C5: 3787478730986715051
+      UpgradeIcons_All_AlternateSheet_F06_R1_C6: -552260179860250762
+      UpgradeIcons_All_AlternateSheet_F07_R1_C7: -816851600054391826
+      UpgradeIcons_All_AlternateSheet_F08_R1_C8: 4399515029030496729
+      UpgradeIcons_All_AlternateSheet_F09_R2_C1: 6100639074361782400
+      UpgradeIcons_All_AlternateSheet_F10_R2_C2: 6017176085077583008
+      UpgradeIcons_All_AlternateSheet_F11_R2_C3: -7511285892676420278
+      UpgradeIcons_All_AlternateSheet_F12_R2_C4: -6029114361401226536
+      UpgradeIcons_All_AlternateSheet_F13_R2_C5: 8808292741626582805
+      UpgradeIcons_All_AlternateSheet_F14_R2_C6: 8724981811101455901
+      UpgradeIcons_All_AlternateSheet_F15_R2_C7: 4038094432113738888
+      UpgradeIcons_All_AlternateSheet_F16_R2_C8: -8283283759853468066
+      UpgradeIcons_All_AlternateSheet_F17_R3_C1: 2824462750990777692
+      UpgradeIcons_All_AlternateSheet_F18_R3_C2: 3152060055925559252
+      UpgradeIcons_All_AlternateSheet_F19_R3_C3: -2484650957629329946
+      UpgradeIcons_All_AlternateSheet_F20_R3_C4: 324665573917100199
+      UpgradeIcons_All_AlternateSheet_F21_R3_C5: -1830531247179117793
+      UpgradeIcons_All_AlternateSheet_F22_R3_C6: 95705050630729618
+      UpgradeIcons_All_AlternateSheet_F23_R3_C7: -7202290096794253695
+      UpgradeIcons_All_AlternateSheet_F24_R3_C8: 7729627067085699617
+      UpgradeIcons_All_AlternateSheet_F25_R4_C1: -9169598302789082648
+      UpgradeIcons_All_AlternateSheet_F26_R4_C2: -1723824950815669168
+      UpgradeIcons_All_AlternateSheet_F27_R4_C3: -1187126350309019893
+      UpgradeIcons_All_AlternateSheet_F28_R4_C4: 3984332226269603489
+      UpgradeIcons_All_AlternateSheet_F29_R4_C5: 2755632500673389199
+      UpgradeIcons_All_AlternateSheet_F30_R4_C6: -2732572332028247704
+      UpgradeIcons_All_AlternateSheet_F31_R4_C7: -6473289970727307141
+      UpgradeIcons_All_AlternateSheet_F32_R4_C8: 3672626474085328338
+      UpgradeIcons_All_AlternateSheet_S01: -8067947379341926913
+      UpgradeIcons_All_AlternateSheet_S02: -963329830228875525
+      UpgradeIcons_All_AlternateSheet_S03: -7077091350523421467
+      UpgradeIcons_All_AlternateSheet_S04: -4802391666182843010
+      UpgradeIcons_All_AlternateSheet_S05: -3614185525612923927
+      UpgradeIcons_All_AlternateSheet_S06: 3471191866512235458
+      UpgradeIcons_All_AlternateSheet_S07: 703562732947170898
+      UpgradeIcons_All_AlternateSheet_S08: -5168418682197613030
+      UpgradeIcons_All_AlternateSheet_S09: 3288246401307886729
+      UpgradeIcons_All_AlternateSheet_S10: -6603845246325206774
+      UpgradeIcons_All_AlternateSheet_S100: -5361401038459310586
+      UpgradeIcons_All_AlternateSheet_S101: -38618578496728060
+      UpgradeIcons_All_AlternateSheet_S102: -709271607947685418
+      UpgradeIcons_All_AlternateSheet_S103: 4591758895746619151
+      UpgradeIcons_All_AlternateSheet_S104: 2163562522707571471
+      UpgradeIcons_All_AlternateSheet_S105: -914958965297318592
+      UpgradeIcons_All_AlternateSheet_S106: -5770216470112474111
+      UpgradeIcons_All_AlternateSheet_S107: -5565755250685145580
+      UpgradeIcons_All_AlternateSheet_S108: -3070911871454825584
+      UpgradeIcons_All_AlternateSheet_S109: -4652901637512154422
+      UpgradeIcons_All_AlternateSheet_S11: -4468492956832846725
+      UpgradeIcons_All_AlternateSheet_S110: 2770566637056541037
+      UpgradeIcons_All_AlternateSheet_S111: -4949167532461729692
+      UpgradeIcons_All_AlternateSheet_S112: -406116620075594426
+      UpgradeIcons_All_AlternateSheet_S113: -7935439430458854382
+      UpgradeIcons_All_AlternateSheet_S114: 5394858017353812903
+      UpgradeIcons_All_AlternateSheet_S115: 4430442840199505685
+      UpgradeIcons_All_AlternateSheet_S116: -7213153646794525042
+      UpgradeIcons_All_AlternateSheet_S117: -3567353965429934879
+      UpgradeIcons_All_AlternateSheet_S118: 8561669428331982454
+      UpgradeIcons_All_AlternateSheet_S119: -5058318896889444449
+      UpgradeIcons_All_AlternateSheet_S12: -256835012011743315
+      UpgradeIcons_All_AlternateSheet_S120: 8287073375446585939
+      UpgradeIcons_All_AlternateSheet_S121: 730450335463649576
+      UpgradeIcons_All_AlternateSheet_S122: -6864898108384774681
+      UpgradeIcons_All_AlternateSheet_S123: 1235549028610286526
+      UpgradeIcons_All_AlternateSheet_S124: -2600714184565843738
+      UpgradeIcons_All_AlternateSheet_S125: -1783199713120306687
+      UpgradeIcons_All_AlternateSheet_S126: 3034926132884177103
+      UpgradeIcons_All_AlternateSheet_S127: -1698978080206851217
+      UpgradeIcons_All_AlternateSheet_S128: 8794718754189734684
+      UpgradeIcons_All_AlternateSheet_S129: -5648470920650271551
+      UpgradeIcons_All_AlternateSheet_S13: -6780641611203209208
+      UpgradeIcons_All_AlternateSheet_S130: -7753597470390589431
+      UpgradeIcons_All_AlternateSheet_S131: -2748064738839225825
+      UpgradeIcons_All_AlternateSheet_S132: -8844686782479095760
+      UpgradeIcons_All_AlternateSheet_S133: 5545129430636689234
+      UpgradeIcons_All_AlternateSheet_S14: 2403032724966116405
+      UpgradeIcons_All_AlternateSheet_S15: -8210542439054697714
+      UpgradeIcons_All_AlternateSheet_S16: -1904791210717035575
+      UpgradeIcons_All_AlternateSheet_S17: -5002952557393305958
+      UpgradeIcons_All_AlternateSheet_S18: 7504138862252349615
+      UpgradeIcons_All_AlternateSheet_S19: 7423474156459462078
+      UpgradeIcons_All_AlternateSheet_S20: 1192640570012972464
+      UpgradeIcons_All_AlternateSheet_S21: -6466440407152765793
+      UpgradeIcons_All_AlternateSheet_S22: 5527250412720608773
+      UpgradeIcons_All_AlternateSheet_S23: 1855297442123597069
+      UpgradeIcons_All_AlternateSheet_S24: 2413180614228701374
+      UpgradeIcons_All_AlternateSheet_S25: -4650994284439164407
+      UpgradeIcons_All_AlternateSheet_S26: -8126089032316173931
+      UpgradeIcons_All_AlternateSheet_S27: 4647522690321322001
+      UpgradeIcons_All_AlternateSheet_S28: -6904162310131039695
+      UpgradeIcons_All_AlternateSheet_S29: -6734544925060218429
+      UpgradeIcons_All_AlternateSheet_S30: 145175709700471953
+      UpgradeIcons_All_AlternateSheet_S31: -7103708108017450612
+      UpgradeIcons_All_AlternateSheet_S32: 8932562932609902679
+      UpgradeIcons_All_AlternateSheet_S33: -7016578443668232925
+      UpgradeIcons_All_AlternateSheet_S34: 3888244425184415953
+      UpgradeIcons_All_AlternateSheet_S35: -5859816631612850411
+      UpgradeIcons_All_AlternateSheet_S36: 4201576587364270935
+      UpgradeIcons_All_AlternateSheet_S37: -4632826132604515949
+      UpgradeIcons_All_AlternateSheet_S38: -6455392264646063259
+      UpgradeIcons_All_AlternateSheet_S39: 1335134388057186907
+      UpgradeIcons_All_AlternateSheet_S40: 5844146402786777835
+      UpgradeIcons_All_AlternateSheet_S41: 1034866714698636442
+      UpgradeIcons_All_AlternateSheet_S42: -929209463495198660
+      UpgradeIcons_All_AlternateSheet_S43: -801155683264783542
+      UpgradeIcons_All_AlternateSheet_S44: 311749596828168619
+      UpgradeIcons_All_AlternateSheet_S45: 4559133468240959182
+      UpgradeIcons_All_AlternateSheet_S46: 2079138806220956169
+      UpgradeIcons_All_AlternateSheet_S47: -8873491238944915082
+      UpgradeIcons_All_AlternateSheet_S48: -6517187060530629505
+      UpgradeIcons_All_AlternateSheet_S49: -1941699606824776090
+      UpgradeIcons_All_AlternateSheet_S50: -5010896617921060463
+      UpgradeIcons_All_AlternateSheet_S51: 1616180681637632495
+      UpgradeIcons_All_AlternateSheet_S52: 3408571539854288640
+      UpgradeIcons_All_AlternateSheet_S53: -5728171285605966255
+      UpgradeIcons_All_AlternateSheet_S54: -7982404682709837282
+      UpgradeIcons_All_AlternateSheet_S55: -361223120738839911
+      UpgradeIcons_All_AlternateSheet_S56: -7717377583414574506
+      UpgradeIcons_All_AlternateSheet_S57: 6572331256741039457
+      UpgradeIcons_All_AlternateSheet_S58: -4314767653297834298
+      UpgradeIcons_All_AlternateSheet_S59: 8751462236111114512
+      UpgradeIcons_All_AlternateSheet_S60: 7957077407105564631
+      UpgradeIcons_All_AlternateSheet_S61: -2672429148266513099
+      UpgradeIcons_All_AlternateSheet_S62: -4494941236805165029
+      UpgradeIcons_All_AlternateSheet_S63: 6291126705717610029
+      UpgradeIcons_All_AlternateSheet_S64: 3606072689611247975
+      UpgradeIcons_All_AlternateSheet_S65: 1994539341688050326
+      UpgradeIcons_All_AlternateSheet_S66: -7002582810925546687
+      UpgradeIcons_All_AlternateSheet_S67: -8031199149378243281
+      UpgradeIcons_All_AlternateSheet_S68: -6332750126807959575
+      UpgradeIcons_All_AlternateSheet_S69: 3315668307819151687
+      UpgradeIcons_All_AlternateSheet_S70: 7411013369960040876
+      UpgradeIcons_All_AlternateSheet_S71: -8436328314822330294
+      UpgradeIcons_All_AlternateSheet_S72: -4223631766011497104
+      UpgradeIcons_All_AlternateSheet_S73: 622064894000198621
+      UpgradeIcons_All_AlternateSheet_S74: 3950458781618593256
+      UpgradeIcons_All_AlternateSheet_S75: 138016978622974098
+      UpgradeIcons_All_AlternateSheet_S76: -1213114046930519503
+      UpgradeIcons_All_AlternateSheet_S77: -7541394096769127076
+      UpgradeIcons_All_AlternateSheet_S78: 1137810935170115502
+      UpgradeIcons_All_AlternateSheet_S79: 5004832901640836850
+      UpgradeIcons_All_AlternateSheet_S80: 4636603800107348172
+      UpgradeIcons_All_AlternateSheet_S81: -7740403906370586489
+      UpgradeIcons_All_AlternateSheet_S82: 5240383315886623264
+      UpgradeIcons_All_AlternateSheet_S83: 7355394049106835731
+      UpgradeIcons_All_AlternateSheet_S84: -4390804680483691889
+      UpgradeIcons_All_AlternateSheet_S85: -6837090221270321315
+      UpgradeIcons_All_AlternateSheet_S86: 6298433462578621008
+      UpgradeIcons_All_AlternateSheet_S87: 7384973781612205364
+      UpgradeIcons_All_AlternateSheet_S88: 3319321516714585517
+      UpgradeIcons_All_AlternateSheet_S89: -6124547555285999296
+      UpgradeIcons_All_AlternateSheet_S90: -1442464983083272464
+      UpgradeIcons_All_AlternateSheet_S91: -3166129737431024603
+      UpgradeIcons_All_AlternateSheet_S92: -1476515575236648185
+      UpgradeIcons_All_AlternateSheet_S93: 9201424197925153908
+      UpgradeIcons_All_AlternateSheet_S94: 2822795328157530480
+      UpgradeIcons_All_AlternateSheet_S95: -1990116088978388199
+      UpgradeIcons_All_AlternateSheet_S96: 2052212519401865254
+      UpgradeIcons_All_AlternateSheet_S97: 3626809542883951451
+      UpgradeIcons_All_AlternateSheet_S98: -8387518028549787855
+      UpgradeIcons_All_AlternateSheet_S99: -3332648591697000768
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

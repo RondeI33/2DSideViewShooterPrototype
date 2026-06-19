@@ -1,0 +1,1130 @@
+fileFormatVersion: 2
+guid: a0f20dbdabe36114c8cdf6f63ee55f6e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8950554850205254188
+    second: Enemy_GroundGoober_Sheet_0
+  - first:
+      213: -1140682369523604218
+    second: Enemy_GroundGoober_Sheet_F01_R1_C1
+  - first:
+      213: -1247925625151194414
+    second: Enemy_GroundGoober_Sheet_F02_R1_C2
+  - first:
+      213: -4586213078232020025
+    second: Enemy_GroundGoober_Sheet_F03_R1_C3
+  - first:
+      213: 6081014434893636489
+    second: Enemy_GroundGoober_Sheet_F04_R1_C4
+  - first:
+      213: 3837017188758496129
+    second: Enemy_GroundGoober_Sheet_F05_R1_C5
+  - first:
+      213: -7375982871091289477
+    second: Enemy_GroundGoober_Sheet_F06_R1_C6
+  - first:
+      213: 8501624854820526272
+    second: Enemy_GroundGoober_Sheet_F07_R2_C1
+  - first:
+      213: 4426037150837790073
+    second: Enemy_GroundGoober_Sheet_F08_R2_C2
+  - first:
+      213: 735978678656583162
+    second: Enemy_GroundGoober_Sheet_F09_R2_C3
+  - first:
+      213: 2199800133093310633
+    second: Enemy_GroundGoober_Sheet_F10_R2_C4
+  - first:
+      213: -1535580926604089220
+    second: Enemy_GroundGoober_Sheet_F11_R2_C5
+  - first:
+      213: -3235156150602036550
+    second: Enemy_GroundGoober_Sheet_F12_R2_C6
+  - first:
+      213: 137230779370032796
+    second: Enemy_GroundGoober_Sheet_F13_R3_C1
+  - first:
+      213: -8218494518164131590
+    second: Enemy_GroundGoober_Sheet_F14_R3_C2
+  - first:
+      213: -8626966867286652671
+    second: Enemy_GroundGoober_Sheet_F15_R3_C3
+  - first:
+      213: 7521274697587332318
+    second: Enemy_GroundGoober_Sheet_F16_R3_C4
+  - first:
+      213: -6672369691422085705
+    second: Enemy_GroundGoober_Sheet_F17_R3_C5
+  - first:
+      213: 1477436876004009025
+    second: Enemy_GroundGoober_Sheet_F18_R3_C6
+  - first:
+      213: -8350208497645231268
+    second: Enemy_GroundGoober_Sheet_F19_R4_C1
+  - first:
+      213: -8784132196751656553
+    second: Enemy_GroundGoober_Sheet_F20_R4_C2
+  - first:
+      213: 6514451116607707211
+    second: Enemy_GroundGoober_Sheet_F21_R4_C3
+  - first:
+      213: 5275638546719387967
+    second: Enemy_GroundGoober_Sheet_F22_R4_C4
+  - first:
+      213: -1927693278919377055
+    second: Enemy_GroundGoober_Sheet_F23_R4_C5
+  - first:
+      213: -3784634182454696625
+    second: Enemy_GroundGoober_Sheet_F24_R4_C6
+  - first:
+      213: 8005996812713257517
+    second: Enemy_GroundGoober_Sheet_S01
+  - first:
+      213: -4718968324123152026
+    second: Enemy_GroundGoober_Sheet_S02
+  - first:
+      213: 5423461642050979976
+    second: Enemy_GroundGoober_Sheet_S03
+  - first:
+      213: 2520708953566383900
+    second: Enemy_GroundGoober_Sheet_S04
+  - first:
+      213: -1659792942681947947
+    second: Enemy_GroundGoober_Sheet_S05
+  - first:
+      213: 4271313076372420891
+    second: Enemy_GroundGoober_Sheet_S06
+  - first:
+      213: 3613526234262702998
+    second: Enemy_GroundGoober_Sheet_S07
+  - first:
+      213: -741227281870886161
+    second: Enemy_GroundGoober_Sheet_S08
+  - first:
+      213: -5705758745306331027
+    second: Enemy_GroundGoober_Sheet_S09
+  - first:
+      213: -553650189114033088
+    second: Enemy_GroundGoober_Sheet_S10
+  - first:
+      213: 5803862589327939062
+    second: Enemy_GroundGoober_Sheet_S11
+  - first:
+      213: 821257840267766879
+    second: Enemy_GroundGoober_Sheet_S12
+  - first:
+      213: -5928553996146854932
+    second: Enemy_GroundGoober_Sheet_S13
+  - first:
+      213: -7725831020069544943
+    second: Enemy_GroundGoober_Sheet_S14
+  - first:
+      213: 5851967106923639098
+    second: Enemy_GroundGoober_Sheet_S15
+  - first:
+      213: 5232486826227276884
+    second: Enemy_GroundGoober_Sheet_S16
+  - first:
+      213: 6568890585497944457
+    second: Enemy_GroundGoober_Sheet_S17
+  - first:
+      213: 7753757042368561096
+    second: Enemy_GroundGoober_Sheet_S18
+  - first:
+      213: -5353596820950727326
+    second: Enemy_GroundGoober_Sheet_S19
+  - first:
+      213: 6744944085787642431
+    second: Enemy_GroundGoober_Sheet_S20
+  - first:
+      213: 356911272010842134
+    second: Enemy_GroundGoober_Sheet_S21
+  - first:
+      213: -1909680044652216945
+    second: Enemy_GroundGoober_Sheet_S22
+  - first:
+      213: 2058798456128422156
+    second: Enemy_GroundGoober_Sheet_S23
+  - first:
+      213: -7945309895426914761
+    second: Enemy_GroundGoober_Sheet_S24
+  - first:
+      213: 1765373694574707000
+    second: Enemy_GroundGoober_Sheet_S25
+  - first:
+      213: 881246455250842316
+    second: Enemy_GroundGoober_Sheet_S26
+  - first:
+      213: 7840665071755418719
+    second: Enemy_GroundGoober_Sheet_S27
+  - first:
+      213: 2023188594147793507
+    second: Enemy_GroundGoober_Sheet_S28
+  - first:
+      213: -1244116144569261126
+    second: Enemy_GroundGoober_Sheet_S29
+  - first:
+      213: 7506984413336258787
+    second: Enemy_GroundGoober_Sheet_S30
+  - first:
+      213: 6926318549039828723
+    second: Enemy_GroundGoober_Sheet_S31
+  - first:
+      213: 4154823391464772687
+    second: Enemy_GroundGoober_Sheet_S32
+  - first:
+      213: -8697577735775546780
+    second: Enemy_GroundGoober_Sheet_S33
+  - first:
+      213: -723475130010513481
+    second: Enemy_GroundGoober_Sheet_S34
+  - first:
+      213: 4800189986517064629
+    second: Enemy_GroundGoober_Sheet_S35
+  - first:
+      213: 1212531263260588931
+    second: Enemy_GroundGoober_Sheet_S36
+  - first:
+      213: 8296758364310868795
+    second: Enemy_GroundGoober_Sheet_S37
+  - first:
+      213: 1585241844084768654
+    second: Enemy_GroundGoober_Sheet_S38
+  - first:
+      213: -4889867549301423566
+    second: Enemy_GroundGoober_Sheet_S39
+  - first:
+      213: 7487692496262348370
+    second: Enemy_GroundGoober_Sheet_S40
+  - first:
+      213: 7157265769320788995
+    second: Enemy_GroundGoober_Sheet_S41
+  - first:
+      213: -5373522515891559542
+    second: Enemy_GroundGoober_Sheet_S42
+  - first:
+      213: -1805329732436599134
+    second: Enemy_GroundGoober_Sheet_S43
+  - first:
+      213: -8461854500558469916
+    second: Enemy_GroundGoober_Sheet_S44
+  - first:
+      213: 3099408489360197160
+    second: Enemy_GroundGoober_Sheet_S45
+  - first:
+      213: 7159906565034022632
+    second: Enemy_GroundGoober_Sheet_S46
+  - first:
+      213: -2160587084175929871
+    second: Enemy_GroundGoober_Sheet_S47
+  - first:
+      213: -2008778407655747153
+    second: Enemy_GroundGoober_Sheet_S48
+  - first:
+      213: 740731122151711415
+    second: Enemy_GroundGoober_Sheet_S49
+  - first:
+      213: -6127753330285803582
+    second: Enemy_GroundGoober_Sheet_S50
+  - first:
+      213: -5609500073841461514
+    second: Enemy_GroundGoober_Sheet_S51
+  - first:
+      213: 7252046800848266824
+    second: Enemy_GroundGoober_Sheet_S52
+  - first:
+      213: -7280891836457113094
+    second: Enemy_GroundGoober_Sheet_S53
+  - first:
+      213: -4550825152514507258
+    second: Enemy_GroundGoober_Sheet_S54
+  - first:
+      213: -7407866928544085358
+    second: Enemy_GroundGoober_Sheet_S55
+  - first:
+      213: 3114180214434233462
+    second: Enemy_GroundGoober_Sheet_S56
+  - first:
+      213: -8736415045703667719
+    second: Enemy_GroundGoober_Sheet_S57
+  - first:
+      213: 5893418980352087624
+    second: Enemy_GroundGoober_Sheet_S58
+  - first:
+      213: 7604170020354342451
+    second: Enemy_GroundGoober_Sheet_S59
+  - first:
+      213: 3147178810304956498
+    second: Enemy_GroundGoober_Sheet_S60
+  - first:
+      213: 6612238275862814584
+    second: Enemy_GroundGoober_Sheet_S61
+  - first:
+      213: -9218205444652790155
+    second: Enemy_GroundGoober_Sheet_S62
+  - first:
+      213: -1457754581402474838
+    second: Enemy_GroundGoober_Sheet_S63
+  - first:
+      213: -5912044081114099858
+    second: Enemy_GroundGoober_Sheet_S64
+  - first:
+      213: 7800033700458427488
+    second: Enemy_GroundGoober_Sheet_S65
+  - first:
+      213: -5684230916885118278
+    second: Enemy_GroundGoober_Sheet_S66
+  - first:
+      213: -2576330474092683292
+    second: Enemy_GroundGoober_Sheet_S67
+  - first:
+      213: -1907601918451113233
+    second: Enemy_GroundGoober_Sheet_S68
+  - first:
+      213: 5876155239847775204
+    second: Enemy_GroundGoober_Sheet_S69
+  - first:
+      213: -6290985206003146198
+    second: Enemy_GroundGoober_Sheet_S70
+  - first:
+      213: -2139995619385048205
+    second: Enemy_GroundGoober_Sheet_S71
+  - first:
+      213: 5693799012417841436
+    second: Enemy_GroundGoober_Sheet_S72
+  - first:
+      213: -5356981805670707161
+    second: Enemy_GroundGoober_Sheet_S73
+  - first:
+      213: 6418696684464109161
+    second: Enemy_GroundGoober_Sheet_S74
+  - first:
+      213: 654713179624306583
+    second: Enemy_GroundGoober_Sheet_S75
+  - first:
+      213: 1856899025995189973
+    second: Enemy_GroundGoober_Sheet_S76
+  - first:
+      213: 7464621424008548128
+    second: Enemy_GroundGoober_Sheet_S77
+  - first:
+      213: -8542210083053318302
+    second: Enemy_GroundGoober_Sheet_S78
+  - first:
+      213: 9055263499132519408
+    second: Enemy_GroundGoober_Sheet_S79
+  - first:
+      213: -8593823016022115782
+    second: Enemy_GroundGoober_Sheet_S80
+  - first:
+      213: -6711730324309743548
+    second: Enemy_GroundGoober_Sheet_S81
+  - first:
+      213: -6321845235381125070
+    second: Enemy_GroundGoober_Sheet_S82
+  - first:
+      213: -7755943891169754639
+    second: Enemy_GroundGoober_Sheet_S83
+  - first:
+      213: -3036385013454793516
+    second: Enemy_GroundGoober_Sheet_S84
+  - first:
+      213: -1848284405217543248
+    second: Enemy_GroundGoober_Sheet_S85
+  - first:
+      213: 1294254248808027952
+    second: Enemy_GroundGoober_Sheet_S86
+  - first:
+      213: -8052923352848885378
+    second: Enemy_GroundGoober_Sheet_S87
+  - first:
+      213: 5707512763848553328
+    second: Enemy_GroundGoober_Sheet_S88
+  - first:
+      213: 8061565227328559914
+    second: Enemy_GroundGoober_Sheet_S89
+  - first:
+      213: -5064383650717729862
+    second: Enemy_GroundGoober_Sheet_S90
+  - first:
+      213: -6286563036835585702
+    second: Enemy_GroundGoober_Sheet_S91
+  - first:
+      213: 3577961728614468209
+    second: Enemy_GroundGoober_Sheet_S92
+  - first:
+      213: -6141092701576211752
+    second: Enemy_GroundGoober_Sheet_S93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 764
+        width: 182
+        height: 190
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2aeeaefea30b1f60800000000000000
+      internalID: 8005996812713257517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 764
+        width: 187
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661b156bf4bd28eb0800000000000000
+      internalID: -4718968324123152026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 764
+        width: 187
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888c763f0a1044b40800000000000000
+      internalID: 5423461642050979976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 764
+        width: 161
+        height: 122
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f887f107b5bf220800000000000000
+      internalID: 2520708953566383900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 764
+        width: 145
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d00eb2dc1b37f8e0800000000000000
+      internalID: -1659792942681947947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 764
+        width: 148
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19b8a1dc90c64b30800000000000000
+      internalID: 4271313076372420891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 547
+        width: 172
+        height: 225
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b88cbf6f2d52230800000000000000
+      internalID: 3613526234262702998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 548
+        width: 190
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feae14ed6b1a6b5f0800000000000000
+      internalID: -741227281870886161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 547
+        width: 180
+        height: 225
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6800fbc6a211d0b0800000000000000
+      internalID: -5705758745306331027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 547
+        width: 151
+        height: 225
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cb70c161a0158f0800000000000000
+      internalID: -553650189114033088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 547
+        width: 150
+        height: 225
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5121a56467b8050800000000000000
+      internalID: 5803862589327939062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 548
+        width: 147
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c2a2e87a1b56b00800000000000000
+      internalID: 821257840267766879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 336
+        width: 151
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3b1f32d8b89bda0800000000000000
+      internalID: -5928553996146854932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 336
+        width: 184
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c9f06de9558c490800000000000000
+      internalID: -7725831020069544943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 332
+        width: 164
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a313475241d563150800000000000000
+      internalID: 5851967106923639098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 252
+        width: 172
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c1039ab078d9840800000000000000
+      internalID: 5232486826227276884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 333
+        width: 190
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981430d1f23692b50800000000000000
+      internalID: 6568890585497944457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 333
+        width: 226
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfbf09e2f0ea9b60800000000000000
+      internalID: 7753757042368561096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 112
+        width: 163
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26542905e0434b5b0800000000000000
+      internalID: -5353596820950727326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 111
+        width: 172
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a8e37e8eada9d50800000000000000
+      internalID: 6744944085787642431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 109
+        width: 171
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6100a8039e004f400800000000000000
+      internalID: 356911272010842134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 104
+        width: 226
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d3ad70e147f75e0800000000000000
+      internalID: -1909680044652216945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 103
+        width: 204
+        height: 107
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0148a1b942529c10800000000000000
+      internalID: 2058798456128422156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundGoober_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 108
+        width: 208
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736cea40fb69cb190800000000000000
+      internalID: -7945309895426914761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_GroundGoober_Sheet_0: -8950554850205254188
+      Enemy_GroundGoober_Sheet_F01_R1_C1: -1140682369523604218
+      Enemy_GroundGoober_Sheet_F02_R1_C2: -1247925625151194414
+      Enemy_GroundGoober_Sheet_F03_R1_C3: -4586213078232020025
+      Enemy_GroundGoober_Sheet_F04_R1_C4: 6081014434893636489
+      Enemy_GroundGoober_Sheet_F05_R1_C5: 3837017188758496129
+      Enemy_GroundGoober_Sheet_F06_R1_C6: -7375982871091289477
+      Enemy_GroundGoober_Sheet_F07_R2_C1: 8501624854820526272
+      Enemy_GroundGoober_Sheet_F08_R2_C2: 4426037150837790073
+      Enemy_GroundGoober_Sheet_F09_R2_C3: 735978678656583162
+      Enemy_GroundGoober_Sheet_F10_R2_C4: 2199800133093310633
+      Enemy_GroundGoober_Sheet_F11_R2_C5: -1535580926604089220
+      Enemy_GroundGoober_Sheet_F12_R2_C6: -3235156150602036550
+      Enemy_GroundGoober_Sheet_F13_R3_C1: 137230779370032796
+      Enemy_GroundGoober_Sheet_F14_R3_C2: -8218494518164131590
+      Enemy_GroundGoober_Sheet_F15_R3_C3: -8626966867286652671
+      Enemy_GroundGoober_Sheet_F16_R3_C4: 7521274697587332318
+      Enemy_GroundGoober_Sheet_F17_R3_C5: -6672369691422085705
+      Enemy_GroundGoober_Sheet_F18_R3_C6: 1477436876004009025
+      Enemy_GroundGoober_Sheet_F19_R4_C1: -8350208497645231268
+      Enemy_GroundGoober_Sheet_F20_R4_C2: -8784132196751656553
+      Enemy_GroundGoober_Sheet_F21_R4_C3: 6514451116607707211
+      Enemy_GroundGoober_Sheet_F22_R4_C4: 5275638546719387967
+      Enemy_GroundGoober_Sheet_F23_R4_C5: -1927693278919377055
+      Enemy_GroundGoober_Sheet_F24_R4_C6: -3784634182454696625
+      Enemy_GroundGoober_Sheet_S01: 8005996812713257517
+      Enemy_GroundGoober_Sheet_S02: -4718968324123152026
+      Enemy_GroundGoober_Sheet_S03: 5423461642050979976
+      Enemy_GroundGoober_Sheet_S04: 2520708953566383900
+      Enemy_GroundGoober_Sheet_S05: -1659792942681947947
+      Enemy_GroundGoober_Sheet_S06: 4271313076372420891
+      Enemy_GroundGoober_Sheet_S07: 3613526234262702998
+      Enemy_GroundGoober_Sheet_S08: -741227281870886161
+      Enemy_GroundGoober_Sheet_S09: -5705758745306331027
+      Enemy_GroundGoober_Sheet_S10: -553650189114033088
+      Enemy_GroundGoober_Sheet_S11: 5803862589327939062
+      Enemy_GroundGoober_Sheet_S12: 821257840267766879
+      Enemy_GroundGoober_Sheet_S13: -5928553996146854932
+      Enemy_GroundGoober_Sheet_S14: -7725831020069544943
+      Enemy_GroundGoober_Sheet_S15: 5851967106923639098
+      Enemy_GroundGoober_Sheet_S16: 5232486826227276884
+      Enemy_GroundGoober_Sheet_S17: 6568890585497944457
+      Enemy_GroundGoober_Sheet_S18: 7753757042368561096
+      Enemy_GroundGoober_Sheet_S19: -5353596820950727326
+      Enemy_GroundGoober_Sheet_S20: 6744944085787642431
+      Enemy_GroundGoober_Sheet_S21: 356911272010842134
+      Enemy_GroundGoober_Sheet_S22: -1909680044652216945
+      Enemy_GroundGoober_Sheet_S23: 2058798456128422156
+      Enemy_GroundGoober_Sheet_S24: -7945309895426914761
+      Enemy_GroundGoober_Sheet_S25: 1765373694574707000
+      Enemy_GroundGoober_Sheet_S26: 881246455250842316
+      Enemy_GroundGoober_Sheet_S27: 7840665071755418719
+      Enemy_GroundGoober_Sheet_S28: 2023188594147793507
+      Enemy_GroundGoober_Sheet_S29: -1244116144569261126
+      Enemy_GroundGoober_Sheet_S30: 7506984413336258787
+      Enemy_GroundGoober_Sheet_S31: 6926318549039828723
+      Enemy_GroundGoober_Sheet_S32: 4154823391464772687
+      Enemy_GroundGoober_Sheet_S33: -8697577735775546780
+      Enemy_GroundGoober_Sheet_S34: -723475130010513481
+      Enemy_GroundGoober_Sheet_S35: 4800189986517064629
+      Enemy_GroundGoober_Sheet_S36: 1212531263260588931
+      Enemy_GroundGoober_Sheet_S37: 8296758364310868795
+      Enemy_GroundGoober_Sheet_S38: 1585241844084768654
+      Enemy_GroundGoober_Sheet_S39: -4889867549301423566
+      Enemy_GroundGoober_Sheet_S40: 7487692496262348370
+      Enemy_GroundGoober_Sheet_S41: 7157265769320788995
+      Enemy_GroundGoober_Sheet_S42: -5373522515891559542
+      Enemy_GroundGoober_Sheet_S43: -1805329732436599134
+      Enemy_GroundGoober_Sheet_S44: -8461854500558469916
+      Enemy_GroundGoober_Sheet_S45: 3099408489360197160
+      Enemy_GroundGoober_Sheet_S46: 7159906565034022632
+      Enemy_GroundGoober_Sheet_S47: -2160587084175929871
+      Enemy_GroundGoober_Sheet_S48: -2008778407655747153
+      Enemy_GroundGoober_Sheet_S49: 740731122151711415
+      Enemy_GroundGoober_Sheet_S50: -6127753330285803582
+      Enemy_GroundGoober_Sheet_S51: -5609500073841461514
+      Enemy_GroundGoober_Sheet_S52: 7252046800848266824
+      Enemy_GroundGoober_Sheet_S53: -7280891836457113094
+      Enemy_GroundGoober_Sheet_S54: -4550825152514507258
+      Enemy_GroundGoober_Sheet_S55: -7407866928544085358
+      Enemy_GroundGoober_Sheet_S56: 3114180214434233462
+      Enemy_GroundGoober_Sheet_S57: -8736415045703667719
+      Enemy_GroundGoober_Sheet_S58: 5893418980352087624
+      Enemy_GroundGoober_Sheet_S59: 7604170020354342451
+      Enemy_GroundGoober_Sheet_S60: 3147178810304956498
+      Enemy_GroundGoober_Sheet_S61: 6612238275862814584
+      Enemy_GroundGoober_Sheet_S62: -9218205444652790155
+      Enemy_GroundGoober_Sheet_S63: -1457754581402474838
+      Enemy_GroundGoober_Sheet_S64: -5912044081114099858
+      Enemy_GroundGoober_Sheet_S65: 7800033700458427488
+      Enemy_GroundGoober_Sheet_S66: -5684230916885118278
+      Enemy_GroundGoober_Sheet_S67: -2576330474092683292
+      Enemy_GroundGoober_Sheet_S68: -1907601918451113233
+      Enemy_GroundGoober_Sheet_S69: 5876155239847775204
+      Enemy_GroundGoober_Sheet_S70: -6290985206003146198
+      Enemy_GroundGoober_Sheet_S71: -2139995619385048205
+      Enemy_GroundGoober_Sheet_S72: 5693799012417841436
+      Enemy_GroundGoober_Sheet_S73: -5356981805670707161
+      Enemy_GroundGoober_Sheet_S74: 6418696684464109161
+      Enemy_GroundGoober_Sheet_S75: 654713179624306583
+      Enemy_GroundGoober_Sheet_S76: 1856899025995189973
+      Enemy_GroundGoober_Sheet_S77: 7464621424008548128
+      Enemy_GroundGoober_Sheet_S78: -8542210083053318302
+      Enemy_GroundGoober_Sheet_S79: 9055263499132519408
+      Enemy_GroundGoober_Sheet_S80: -8593823016022115782
+      Enemy_GroundGoober_Sheet_S81: -6711730324309743548
+      Enemy_GroundGoober_Sheet_S82: -6321845235381125070
+      Enemy_GroundGoober_Sheet_S83: -7755943891169754639
+      Enemy_GroundGoober_Sheet_S84: -3036385013454793516
+      Enemy_GroundGoober_Sheet_S85: -1848284405217543248
+      Enemy_GroundGoober_Sheet_S86: 1294254248808027952
+      Enemy_GroundGoober_Sheet_S87: -8052923352848885378
+      Enemy_GroundGoober_Sheet_S88: 5707512763848553328
+      Enemy_GroundGoober_Sheet_S89: 8061565227328559914
+      Enemy_GroundGoober_Sheet_S90: -5064383650717729862
+      Enemy_GroundGoober_Sheet_S91: -6286563036835585702
+      Enemy_GroundGoober_Sheet_S92: 3577961728614468209
+      Enemy_GroundGoober_Sheet_S93: -6141092701576211752
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

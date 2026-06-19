@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5639596868988095406
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3304463231596147824}
+  - component: {fileID: 2057456190376939570}
+  - component: {fileID: 3513223730973397987}
+  m_Layer: 0
+  m_Name: PoolManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3304463231596147824
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5639596868988095406}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2057456190376939570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5639596868988095406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e53453816878954408a60a63309432d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.PoolManager
+  pools:
+  - key: PlayerBullet
+    prefab: {fileID: 6558714411977266594, guid: e217eb403ac16b7468008b346ad7be13, type: 3}
+    prewarm: 60
+  - key: EnemyBullet
+    prefab: {fileID: 7504163007802385020, guid: dc77cf3a3c5223743a9f7c84b93e04b0, type: 3}
+    prewarm: 80
+  - key: BossProjectile
+    prefab: {fileID: 3870748462665348042, guid: 3e6e932116fbe2a46812b17d63be5eb0, type: 3}
+    prewarm: 60
+--- !u!114 &3513223730973397987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5639596868988095406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 689276a557f150d48b885818fc1b5b6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.ProjectilePool
+  poolManager: {fileID: 2057456190376939570}
+  defaultPlayerKey: PlayerBullet
+  defaultEnemyKey: EnemyBullet
+  defaultBossKey: BossProjectile

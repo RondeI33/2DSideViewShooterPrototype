@@ -1,0 +1,1198 @@
+fileFormatVersion: 2
+guid: 5cd083059f922aa4587920512ad250c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3161113158747695569
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_0
+  - first:
+      213: 5915815187361229732
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_1
+  - first:
+      213: 8684338771052037076
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_2
+  - first:
+      213: 5655761764577447799
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_3
+  - first:
+      213: -6598709458455178063
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_4
+  - first:
+      213: 7282186128270510721
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_5
+  - first:
+      213: 806966164327958120
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_6
+  - first:
+      213: 8672932707656696023
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_7
+  - first:
+      213: -6768272051033103118
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_8
+  - first:
+      213: 7684586014299593391
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_9
+  - first:
+      213: -146891648137977547
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_10
+  - first:
+      213: 2025285928412135986
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_11
+  - first:
+      213: -5321105145901584808
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_12
+  - first:
+      213: 7347062024871870195
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_13
+  - first:
+      213: -2322264355907231131
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_14
+  - first:
+      213: 2450112143439020847
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_15
+  - first:
+      213: 5366144324939101250
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_16
+  - first:
+      213: 8662924895797779534
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_17
+  - first:
+      213: -3101197932433462876
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_18
+  - first:
+      213: -3636343076902410833
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_19
+  - first:
+      213: -3067845027126462904
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_20
+  - first:
+      213: 8593851963544106806
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_21
+  - first:
+      213: 478247825558441385
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_22
+  - first:
+      213: 1504063903092444314
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_23
+  - first:
+      213: -5530516910088356078
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_24
+  - first:
+      213: 4029198005010789901
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_25
+  - first:
+      213: -5755742387358291523
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_26
+  - first:
+      213: -5907095296249997384
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_27
+  - first:
+      213: 7188374942125804605
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_28
+  - first:
+      213: -2321301190018132549
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_29
+  - first:
+      213: 7389016476194260929
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_30
+  - first:
+      213: -551407531232063313
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_31
+  - first:
+      213: 1310580834169466345
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_32
+  - first:
+      213: -820392778194501793
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_33
+  - first:
+      213: 9095862152055878801
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_34
+  - first:
+      213: 3730708296885884267
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_35
+  - first:
+      213: 636804848251773292
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_36
+  - first:
+      213: 2863947080618038981
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_37
+  - first:
+      213: 396464118658169963
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_38
+  - first:
+      213: 8310673874604882389
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_39
+  - first:
+      213: -7067251613766787360
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_40
+  - first:
+      213: 5707747542301877733
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_41
+  - first:
+      213: 5554856157894010024
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_42
+  - first:
+      213: 4071568174751382622
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_43
+  - first:
+      213: -2466007545050448145
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_44
+  - first:
+      213: -4324873125441816389
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_45
+  - first:
+      213: 7689695670283588386
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_46
+  - first:
+      213: 5562571735267461051
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_47
+  - first:
+      213: -567132998978348420
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_48
+  - first:
+      213: 1106049668869911409
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_49
+  - first:
+      213: 482479857616892180
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_50
+  - first:
+      213: 5757084756157469455
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_51
+  - first:
+      213: -8760111283704188121
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_52
+  - first:
+      213: -4555904061226523298
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_53
+  - first:
+      213: -8090653476936005743
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_54
+  - first:
+      213: 7588712739511550864
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_55
+  - first:
+      213: 8766579885257513819
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_56
+  - first:
+      213: 579241135719332283
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_57
+  - first:
+      213: -5661293906868914419
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_58
+  - first:
+      213: -3021229802855128583
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_59
+  - first:
+      213: 1896978545811928277
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_60
+  - first:
+      213: 5778679673828039997
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_61
+  - first:
+      213: 1541318550677721489
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_62
+  - first:
+      213: -7241378981080153052
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_63
+  - first:
+      213: -5925407503008879431
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_64
+  - first:
+      213: 4348447449348889502
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_65
+  - first:
+      213: 1795709835284847690
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_66
+  - first:
+      213: 6832873461020887849
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_67
+  - first:
+      213: -139140713487490062
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_68
+  - first:
+      213: -6923288575601053570
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_69
+  - first:
+      213: 2743468000523137465
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_70
+  - first:
+      213: 8036995607888828010
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_71
+  - first:
+      213: -5408313377936049699
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_72
+  - first:
+      213: 1922086363823024097
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_73
+  - first:
+      213: -5768729739734786086
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_74
+  - first:
+      213: -8403920829597176777
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_75
+  - first:
+      213: 1973773804750209909
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_76
+  - first:
+      213: 6307775178475415167
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_77
+  - first:
+      213: -9193907048111381969
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_78
+  - first:
+      213: 687508242253183917
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_79
+  - first:
+      213: 8473507472004306201
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_80
+  - first:
+      213: -2445085568369550881
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_81
+  - first:
+      213: -409525123692006443
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_82
+  - first:
+      213: -8663370481865087730
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_83
+  - first:
+      213: -4163905913772762787
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_84
+  - first:
+      213: 652704903375842091
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_85
+  - first:
+      213: 6809001510052748085
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_86
+  - first:
+      213: -8838130450799528639
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F01_R1_C1
+  - first:
+      213: 1556031916598357146
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F02_R1_C2
+  - first:
+      213: -6359110780324858154
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F03_R1_C3
+  - first:
+      213: -7799457045776070780
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F04_R1_C4
+  - first:
+      213: 1645373747340840340
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F05_R1_C5
+  - first:
+      213: 2249505065899149871
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F06_R1_C6
+  - first:
+      213: -6786350794307561859
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F07_R2_C1
+  - first:
+      213: 8085869627576833560
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F08_R2_C2
+  - first:
+      213: -2528187082371101716
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F09_R2_C3
+  - first:
+      213: -8820229038300284488
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F10_R2_C4
+  - first:
+      213: -1460784236490663500
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F11_R2_C5
+  - first:
+      213: 7769408064118509637
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F12_R2_C6
+  - first:
+      213: 1196354128167371518
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F13_R3_C1
+  - first:
+      213: 5094398502080223304
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F14_R3_C2
+  - first:
+      213: 3114510072755298320
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F15_R3_C3
+  - first:
+      213: -8392227015527240351
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F16_R3_C4
+  - first:
+      213: -8257627223842868679
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F17_R3_C5
+  - first:
+      213: -1237635678181059212
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F18_R3_C6
+  - first:
+      213: 2509490016205306607
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F19_R4_C1
+  - first:
+      213: 7051211552564181904
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F20_R4_C2
+  - first:
+      213: -8456703610440973344
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F21_R4_C3
+  - first:
+      213: -6473951290239559592
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F22_R4_C4
+  - first:
+      213: 7746725950076588490
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F23_R4_C5
+  - first:
+      213: -7290517933049236534
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_F24_R4_C6
+  - first:
+      213: 5853842027939414512
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S01
+  - first:
+      213: 2957791731956121020
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S02
+  - first:
+      213: -8822536682377932829
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S03
+  - first:
+      213: -3343391720816725875
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S04
+  - first:
+      213: 7341714300152952057
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S05
+  - first:
+      213: 6932278730339840573
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S06
+  - first:
+      213: 2887868038446058483
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S07
+  - first:
+      213: -7211187330907876087
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S08
+  - first:
+      213: -9106234012303801898
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S09
+  - first:
+      213: 4663994618585311830
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S10
+  - first:
+      213: -6519798966905533599
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S11
+  - first:
+      213: -5628712273755882066
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S12
+  - first:
+      213: -7843075675165043703
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S13
+  - first:
+      213: 1228757960552957064
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S14
+  - first:
+      213: -3294743455068231934
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S15
+  - first:
+      213: -4146181629582741461
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S16
+  - first:
+      213: 6321285558930936363
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S17
+  - first:
+      213: 8539437659592095593
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S18
+  - first:
+      213: 6037320352007776555
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S19
+  - first:
+      213: 6121173563270492215
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S20
+  - first:
+      213: 1146869713266600297
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S21
+  - first:
+      213: 6313471493928381808
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S22
+  - first:
+      213: 3507363894767288381
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S23
+  - first:
+      213: -1417837173847821153
+    second: Player_SpecialStates_GroundPound_BallDeath_Sheet_S24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 803
+        width: 168
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1c4963f460d3150800000000000000
+      internalID: 5853842027939414512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 802
+        width: 150
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdf4deb8ef2c0920800000000000000
+      internalID: 2957791731956121020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 801
+        width: 147
+        height: 188
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef820591ad009580800000000000000
+      internalID: -8822536682377932829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 801
+        width: 227
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80bcb7a1f2e991d0800000000000000
+      internalID: -3343391720816725875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 798
+        width: 231
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4b507024203e560800000000000000
+      internalID: 7341714300152952057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 799
+        width: 193
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32f6e5c6c6643060800000000000000
+      internalID: 6932278730339840573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 508
+        width: 214
+        height: 198
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb08cd2ea4c31820800000000000000
+      internalID: 2887868038446058483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 508
+        width: 196
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905507c3457bceb90800000000000000
+      internalID: -7211187330907876087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 508
+        width: 136
+        height: 244
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d14d07a96820a180800000000000000
+      internalID: -9106234012303801898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 508
+        width: 255
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a6c1b0566d9b040800000000000000
+      internalID: 4663994618585311830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 508
+        width: 182
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b03aa02650585a0800000000000000
+      internalID: -6519798966905533599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 508
+        width: 177
+        height: 234
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead36eb520cc2e1b0800000000000000
+      internalID: -5628712273755882066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 261
+        width: 170
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904d7435a3cc72390800000000000000
+      internalID: -7843075675165043703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 261
+        width: 210
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88441b9dadc6d0110800000000000000
+      internalID: 1228757960552957064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 263
+        width: 182
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2076d9ea848b642d0800000000000000
+      internalID: -3294743455068231934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 256
+        width: 157
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20787a76cdc576c0800000000000000
+      internalID: -4146181629582741461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 255
+        width: 253
+        height: 261
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2292e769b7b9b750800000000000000
+      internalID: 6321285558930936363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 254
+        width: 165
+        height: 262
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9677499be4d228670800000000000000
+      internalID: 8539437659592095593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 60
+        width: 201
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29e8a08fded8c350800000000000000
+      internalID: 6037320352007776555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 59
+        width: 184
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730ff37ace6c2f450800000000000000
+      internalID: 6121173563270492215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 59
+        width: 208
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969e8e68def7aef00800000000000000
+      internalID: 1146869713266600297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 54
+        width: 252
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07de72f9fd4fd9750800000000000000
+      internalID: 6313471493928381808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 45
+        width: 264
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3082a521e8aca030800000000000000
+      internalID: 3507363894767288381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_SpecialStates_GroundPound_BallDeath_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 48
+        width: 228
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94f4773a94d25ce0800000000000000
+      internalID: -1417837173847821153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_0: 3161113158747695569
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_1: 5915815187361229732
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_10: -146891648137977547
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_11: 2025285928412135986
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_12: -5321105145901584808
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_13: 7347062024871870195
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_14: -2322264355907231131
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_15: 2450112143439020847
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_16: 5366144324939101250
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_17: 8662924895797779534
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_18: -3101197932433462876
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_19: -3636343076902410833
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_2: 8684338771052037076
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_20: -3067845027126462904
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_21: 8593851963544106806
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_22: 478247825558441385
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_23: 1504063903092444314
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_24: -5530516910088356078
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_25: 4029198005010789901
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_26: -5755742387358291523
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_27: -5907095296249997384
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_28: 7188374942125804605
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_29: -2321301190018132549
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_3: 5655761764577447799
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_30: 7389016476194260929
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_31: -551407531232063313
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_32: 1310580834169466345
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_33: -820392778194501793
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_34: 9095862152055878801
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_35: 3730708296885884267
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_36: 636804848251773292
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_37: 2863947080618038981
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_38: 396464118658169963
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_39: 8310673874604882389
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_4: -6598709458455178063
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_40: -7067251613766787360
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_41: 5707747542301877733
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_42: 5554856157894010024
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_43: 4071568174751382622
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_44: -2466007545050448145
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_45: -4324873125441816389
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_46: 7689695670283588386
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_47: 5562571735267461051
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_48: -567132998978348420
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_49: 1106049668869911409
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_5: 7282186128270510721
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_50: 482479857616892180
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_51: 5757084756157469455
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_52: -8760111283704188121
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_53: -4555904061226523298
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_54: -8090653476936005743
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_55: 7588712739511550864
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_56: 8766579885257513819
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_57: 579241135719332283
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_58: -5661293906868914419
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_59: -3021229802855128583
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_6: 806966164327958120
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_60: 1896978545811928277
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_61: 5778679673828039997
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_62: 1541318550677721489
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_63: -7241378981080153052
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_64: -5925407503008879431
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_65: 4348447449348889502
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_66: 1795709835284847690
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_67: 6832873461020887849
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_68: -139140713487490062
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_69: -6923288575601053570
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_7: 8672932707656696023
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_70: 2743468000523137465
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_71: 8036995607888828010
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_72: -5408313377936049699
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_73: 1922086363823024097
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_74: -5768729739734786086
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_75: -8403920829597176777
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_76: 1973773804750209909
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_77: 6307775178475415167
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_78: -9193907048111381969
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_79: 687508242253183917
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_8: -6768272051033103118
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_80: 8473507472004306201
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_81: -2445085568369550881
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_82: -409525123692006443
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_83: -8663370481865087730
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_84: -4163905913772762787
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_85: 652704903375842091
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_86: 6809001510052748085
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_9: 7684586014299593391
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F01_R1_C1: -8838130450799528639
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F02_R1_C2: 1556031916598357146
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F03_R1_C3: -6359110780324858154
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F04_R1_C4: -7799457045776070780
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F05_R1_C5: 1645373747340840340
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F06_R1_C6: 2249505065899149871
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F07_R2_C1: -6786350794307561859
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F08_R2_C2: 8085869627576833560
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F09_R2_C3: -2528187082371101716
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F10_R2_C4: -8820229038300284488
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F11_R2_C5: -1460784236490663500
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F12_R2_C6: 7769408064118509637
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F13_R3_C1: 1196354128167371518
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F14_R3_C2: 5094398502080223304
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F15_R3_C3: 3114510072755298320
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F16_R3_C4: -8392227015527240351
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F17_R3_C5: -8257627223842868679
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F18_R3_C6: -1237635678181059212
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F19_R4_C1: 2509490016205306607
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F20_R4_C2: 7051211552564181904
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F21_R4_C3: -8456703610440973344
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F22_R4_C4: -6473951290239559592
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F23_R4_C5: 7746725950076588490
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_F24_R4_C6: -7290517933049236534
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S01: 5853842027939414512
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S02: 2957791731956121020
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S03: -8822536682377932829
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S04: -3343391720816725875
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S05: 7341714300152952057
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S06: 6932278730339840573
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S07: 2887868038446058483
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S08: -7211187330907876087
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S09: -9106234012303801898
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S10: 4663994618585311830
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S11: -6519798966905533599
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S12: -5628712273755882066
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S13: -7843075675165043703
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S14: 1228757960552957064
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S15: -3294743455068231934
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S16: -4146181629582741461
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S17: 6321285558930936363
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S18: 8539437659592095593
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S19: 6037320352007776555
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S20: 6121173563270492215
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S21: 1146869713266600297
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S22: 6313471493928381808
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S23: 3507363894767288381
+      Player_SpecialStates_GroundPound_BallDeath_Sheet_S24: -1417837173847821153
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

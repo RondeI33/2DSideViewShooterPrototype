@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: 70290631c5c44ff43a6414c7ca104d80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4779185506741390547
+    second: Enemy_FlyingBlob_Sheet_0
+  - first:
+      213: 7278113630858124580
+    second: Enemy_FlyingBlob_Sheet_1
+  - first:
+      213: 1345621262226780310
+    second: Enemy_FlyingBlob_Sheet_2
+  - first:
+      213: -5292210410335692096
+    second: Enemy_FlyingBlob_Sheet_3
+  - first:
+      213: 2754517992314624461
+    second: Enemy_FlyingBlob_Sheet_4
+  - first:
+      213: -5526040574884722511
+    second: Enemy_FlyingBlob_Sheet_5
+  - first:
+      213: -5981906454389271788
+    second: Enemy_FlyingBlob_Sheet_6
+  - first:
+      213: 549096498203373933
+    second: Enemy_FlyingBlob_Sheet_7
+  - first:
+      213: 7378935816403010093
+    second: Enemy_FlyingBlob_Sheet_8
+  - first:
+      213: 5625183008277021883
+    second: Enemy_FlyingBlob_Sheet_9
+  - first:
+      213: -4567329725681986097
+    second: Enemy_FlyingBlob_Sheet_10
+  - first:
+      213: 7709019116813686037
+    second: Enemy_FlyingBlob_Sheet_11
+  - first:
+      213: 5751958796207703554
+    second: Enemy_FlyingBlob_Sheet_12
+  - first:
+      213: -4560496487800647323
+    second: Enemy_FlyingBlob_Sheet_13
+  - first:
+      213: -7904062183804073956
+    second: Enemy_FlyingBlob_Sheet_14
+  - first:
+      213: 6495453918596036148
+    second: Enemy_FlyingBlob_Sheet_15
+  - first:
+      213: -8469234956016998547
+    second: Enemy_FlyingBlob_Sheet_16
+  - first:
+      213: -4327867181809176304
+    second: Enemy_FlyingBlob_Sheet_17
+  - first:
+      213: 575097762338371061
+    second: Enemy_FlyingBlob_Sheet_18
+  - first:
+      213: -4503662020676020911
+    second: Enemy_FlyingBlob_Sheet_19
+  - first:
+      213: 4354409357387819191
+    second: Enemy_FlyingBlob_Sheet_20
+  - first:
+      213: 1388590779345640086
+    second: Enemy_FlyingBlob_Sheet_21
+  - first:
+      213: 7653120976330846260
+    second: Enemy_FlyingBlob_Sheet_22
+  - first:
+      213: -8576778881774281118
+    second: Enemy_FlyingBlob_Sheet_23
+  - first:
+      213: 1698258551718491076
+    second: Enemy_FlyingBlob_Sheet_24
+  - first:
+      213: -7352427944282560967
+    second: Enemy_FlyingBlob_Sheet_25
+  - first:
+      213: -7231470568123400377
+    second: Enemy_FlyingBlob_Sheet_26
+  - first:
+      213: -8528622163727126930
+    second: Enemy_FlyingBlob_Sheet_27
+  - first:
+      213: 6125173918940946236
+    second: Enemy_FlyingBlob_Sheet_28
+  - first:
+      213: -4225600065460747331
+    second: Enemy_FlyingBlob_Sheet_29
+  - first:
+      213: 5319699440484218456
+    second: Enemy_FlyingBlob_Sheet_30
+  - first:
+      213: 4727675946210202276
+    second: Enemy_FlyingBlob_Sheet_31
+  - first:
+      213: -8372172568941066206
+    second: Enemy_FlyingBlob_Sheet_32
+  - first:
+      213: -3670970985016860009
+    second: Enemy_FlyingBlob_Sheet_33
+  - first:
+      213: 8496720062946945137
+    second: Enemy_FlyingBlob_Sheet_34
+  - first:
+      213: -8190813571531466209
+    second: Enemy_FlyingBlob_Sheet_35
+  - first:
+      213: 8418665124550568598
+    second: Enemy_FlyingBlob_Sheet_36
+  - first:
+      213: 479696812411817751
+    second: Enemy_FlyingBlob_Sheet_37
+  - first:
+      213: -2099696641851707673
+    second: Enemy_FlyingBlob_Sheet_38
+  - first:
+      213: 1207291649700695382
+    second: Enemy_FlyingBlob_Sheet_39
+  - first:
+      213: -6429059000281204790
+    second: Enemy_FlyingBlob_Sheet_40
+  - first:
+      213: -7433783312196767154
+    second: Enemy_FlyingBlob_Sheet_41
+  - first:
+      213: 4731929069303362031
+    second: Enemy_FlyingBlob_Sheet_42
+  - first:
+      213: -6947833062375826961
+    second: Enemy_FlyingBlob_Sheet_43
+  - first:
+      213: 8337441413718063763
+    second: Enemy_FlyingBlob_Sheet_44
+  - first:
+      213: -36603254635026523
+    second: Enemy_FlyingBlob_Sheet_45
+  - first:
+      213: -5754874152319408486
+    second: Enemy_FlyingBlob_Sheet_F01_R1_C1
+  - first:
+      213: -52435989016075169
+    second: Enemy_FlyingBlob_Sheet_F02_R1_C2
+  - first:
+      213: 4326908980572177639
+    second: Enemy_FlyingBlob_Sheet_F03_R1_C3
+  - first:
+      213: -5031235750659962423
+    second: Enemy_FlyingBlob_Sheet_F04_R1_C4
+  - first:
+      213: 5495974981816492778
+    second: Enemy_FlyingBlob_Sheet_F05_R1_C5
+  - first:
+      213: -4068178118041141831
+    second: Enemy_FlyingBlob_Sheet_F06_R1_C6
+  - first:
+      213: 5812654655451767240
+    second: Enemy_FlyingBlob_Sheet_F07_R2_C1
+  - first:
+      213: -1706041600862955150
+    second: Enemy_FlyingBlob_Sheet_F08_R2_C2
+  - first:
+      213: -5937033819296115825
+    second: Enemy_FlyingBlob_Sheet_F09_R2_C3
+  - first:
+      213: 6319216308301938631
+    second: Enemy_FlyingBlob_Sheet_F10_R2_C4
+  - first:
+      213: 3762908543958013383
+    second: Enemy_FlyingBlob_Sheet_F11_R2_C5
+  - first:
+      213: 7507160167137875335
+    second: Enemy_FlyingBlob_Sheet_F12_R2_C6
+  - first:
+      213: 3424886157760978320
+    second: Enemy_FlyingBlob_Sheet_F13_R3_C1
+  - first:
+      213: -2029294240132828675
+    second: Enemy_FlyingBlob_Sheet_F14_R3_C2
+  - first:
+      213: -4506806560464948253
+    second: Enemy_FlyingBlob_Sheet_F15_R3_C3
+  - first:
+      213: -8757129446857834209
+    second: Enemy_FlyingBlob_Sheet_F16_R3_C4
+  - first:
+      213: -5466471633596086020
+    second: Enemy_FlyingBlob_Sheet_F17_R3_C5
+  - first:
+      213: -6772264687333129760
+    second: Enemy_FlyingBlob_Sheet_F18_R3_C6
+  - first:
+      213: 520863012258090817
+    second: Enemy_FlyingBlob_Sheet_F19_R4_C1
+  - first:
+      213: 2565978630619589293
+    second: Enemy_FlyingBlob_Sheet_F20_R4_C2
+  - first:
+      213: -1887453412491823808
+    second: Enemy_FlyingBlob_Sheet_F21_R4_C3
+  - first:
+      213: -7584720182262552590
+    second: Enemy_FlyingBlob_Sheet_F22_R4_C4
+  - first:
+      213: -5127984904380378349
+    second: Enemy_FlyingBlob_Sheet_F23_R4_C5
+  - first:
+      213: 5956063523335327799
+    second: Enemy_FlyingBlob_Sheet_F24_R4_C6
+  - first:
+      213: -6669917880356208140
+    second: Enemy_FlyingBlob_Sheet_S01
+  - first:
+      213: -3740765255907794029
+    second: Enemy_FlyingBlob_Sheet_S02
+  - first:
+      213: -8068051993270543896
+    second: Enemy_FlyingBlob_Sheet_S03
+  - first:
+      213: 2312870029700814190
+    second: Enemy_FlyingBlob_Sheet_S04
+  - first:
+      213: 989870404614642767
+    second: Enemy_FlyingBlob_Sheet_S05
+  - first:
+      213: 4384537313101504173
+    second: Enemy_FlyingBlob_Sheet_S06
+  - first:
+      213: -7859488012611498237
+    second: Enemy_FlyingBlob_Sheet_S07
+  - first:
+      213: -8680052852753126054
+    second: Enemy_FlyingBlob_Sheet_S08
+  - first:
+      213: -3671353639938318434
+    second: Enemy_FlyingBlob_Sheet_S09
+  - first:
+      213: -6615790414334837483
+    second: Enemy_FlyingBlob_Sheet_S10
+  - first:
+      213: -3237569142287062670
+    second: Enemy_FlyingBlob_Sheet_S11
+  - first:
+      213: 1365866408306807643
+    second: Enemy_FlyingBlob_Sheet_S12
+  - first:
+      213: -2950928064529241373
+    second: Enemy_FlyingBlob_Sheet_S13
+  - first:
+      213: 2809440609641821710
+    second: Enemy_FlyingBlob_Sheet_S14
+  - first:
+      213: 4357476172178510662
+    second: Enemy_FlyingBlob_Sheet_S15
+  - first:
+      213: 5453828083909253120
+    second: Enemy_FlyingBlob_Sheet_S16
+  - first:
+      213: -124786712051102457
+    second: Enemy_FlyingBlob_Sheet_S17
+  - first:
+      213: 7213946426591926992
+    second: Enemy_FlyingBlob_Sheet_S18
+  - first:
+      213: -5359160573600893552
+    second: Enemy_FlyingBlob_Sheet_S19
+  - first:
+      213: -5900356564175339548
+    second: Enemy_FlyingBlob_Sheet_S20
+  - first:
+      213: 2004318452456970588
+    second: Enemy_FlyingBlob_Sheet_S21
+  - first:
+      213: -6053184461579748867
+    second: Enemy_FlyingBlob_Sheet_S22
+  - first:
+      213: 3083400738742747754
+    second: Enemy_FlyingBlob_Sheet_S23
+  - first:
+      213: -8363652706784445740
+    second: Enemy_FlyingBlob_Sheet_S24
+  - first:
+      213: 4105070104535114798
+    second: Enemy_FlyingBlob_Sheet_S25
+  - first:
+      213: -2065515053933450458
+    second: Enemy_FlyingBlob_Sheet_S26
+  - first:
+      213: -5177078762088974430
+    second: Enemy_FlyingBlob_Sheet_S27
+  - first:
+      213: 4937080594870734420
+    second: Enemy_FlyingBlob_Sheet_S28
+  - first:
+      213: 8878973011428843994
+    second: Enemy_FlyingBlob_Sheet_S29
+  - first:
+      213: 3527760903739079062
+    second: Enemy_FlyingBlob_Sheet_S30
+  - first:
+      213: -1634767757309071447
+    second: Enemy_FlyingBlob_Sheet_S31
+  - first:
+      213: -2009950126077068706
+    second: Enemy_FlyingBlob_Sheet_S32
+  - first:
+      213: 1233725458202081620
+    second: Enemy_FlyingBlob_Sheet_S33
+  - first:
+      213: 1800796656969193005
+    second: Enemy_FlyingBlob_Sheet_S34
+  - first:
+      213: 7834584921269075245
+    second: Enemy_FlyingBlob_Sheet_S35
+  - first:
+      213: -7794182834158900687
+    second: Enemy_FlyingBlob_Sheet_S36
+  - first:
+      213: -4943191212068783195
+    second: Enemy_FlyingBlob_Sheet_S37
+  - first:
+      213: -6135857945459982139
+    second: Enemy_FlyingBlob_Sheet_S38
+  - first:
+      213: -859589238495246892
+    second: Enemy_FlyingBlob_Sheet_S39
+  - first:
+      213: -5928728294300965284
+    second: Enemy_FlyingBlob_Sheet_S40
+  - first:
+      213: -6569723762737233454
+    second: Enemy_FlyingBlob_Sheet_S41
+  - first:
+      213: 6372318390111281170
+    second: Enemy_FlyingBlob_Sheet_S42
+  - first:
+      213: 6688116950139562627
+    second: Enemy_FlyingBlob_Sheet_S43
+  - first:
+      213: 8304419446968219200
+    second: Enemy_FlyingBlob_Sheet_S44
+  - first:
+      213: 6903599265806687486
+    second: Enemy_FlyingBlob_Sheet_S45
+  - first:
+      213: -6136615197707892947
+    second: Enemy_FlyingBlob_Sheet_S46
+  - first:
+      213: 994184785126250734
+    second: Enemy_FlyingBlob_Sheet_S47
+  - first:
+      213: -825961401563750047
+    second: Enemy_FlyingBlob_Sheet_S48
+  - first:
+      213: -6716434635803738117
+    second: Enemy_FlyingBlob_Sheet_S49
+  - first:
+      213: -8532488351115766332
+    second: Enemy_FlyingBlob_Sheet_S50
+  - first:
+      213: 4893474855637643097
+    second: Enemy_FlyingBlob_Sheet_S51
+  - first:
+      213: 6444864082422337998
+    second: Enemy_FlyingBlob_Sheet_S52
+  - first:
+      213: -3504513692433150146
+    second: Enemy_FlyingBlob_Sheet_S53
+  - first:
+      213: -1655582567064474237
+    second: Enemy_FlyingBlob_Sheet_S54
+  - first:
+      213: -2974709872569106167
+    second: Enemy_FlyingBlob_Sheet_S55
+  - first:
+      213: 1583340159825426178
+    second: Enemy_FlyingBlob_Sheet_S56
+  - first:
+      213: -3605878532136208905
+    second: Enemy_FlyingBlob_Sheet_S57
+  - first:
+      213: -1225763417773050077
+    second: Enemy_FlyingBlob_Sheet_S58
+  - first:
+      213: 8580426433615191489
+    second: Enemy_FlyingBlob_Sheet_S59
+  - first:
+      213: -2419725752779446843
+    second: Enemy_FlyingBlob_Sheet_S60
+  - first:
+      213: -1937409839653564375
+    second: Enemy_FlyingBlob_Sheet_S61
+  - first:
+      213: -8530331572809612381
+    second: Enemy_FlyingBlob_Sheet_S62
+  - first:
+      213: -4970995484535011894
+    second: Enemy_FlyingBlob_Sheet_S63
+  - first:
+      213: 7146542212625722474
+    second: Enemy_FlyingBlob_Sheet_S64
+  - first:
+      213: -5830830571490226226
+    second: Enemy_FlyingBlob_Sheet_S65
+  - first:
+      213: 7488229843674212863
+    second: Enemy_FlyingBlob_Sheet_S66
+  - first:
+      213: 1222601228601527983
+    second: Enemy_FlyingBlob_Sheet_S67
+  - first:
+      213: -1573834266385283438
+    second: Enemy_FlyingBlob_Sheet_S68
+  - first:
+      213: 7594368199674881874
+    second: Enemy_FlyingBlob_Sheet_S69
+  - first:
+      213: -1944866072646308477
+    second: Enemy_FlyingBlob_Sheet_S70
+  - first:
+      213: 8274112822977202573
+    second: Enemy_FlyingBlob_Sheet_S71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 764
+        width: 181
+        height: 213
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1875cc601bf63a0800000000000000
+      internalID: -6669917880356208140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 764
+        width: 224
+        height: 196
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3932e75b1d1261cc0800000000000000
+      internalID: -3740765255907794029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 764
+        width: 261
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e91abf5575880090800000000000000
+      internalID: -8068051993270543896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 773
+        width: 197
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65d6f3b907f81020800000000000000
+      internalID: 2312870029700814190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 773
+        width: 187
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c5ab073e9bcbd00800000000000000
+      internalID: 989870404614642767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 774
+        width: 181
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae5cdbb47109dc30800000000000000
+      internalID: 4384537313101504173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 541
+        width: 182
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fc9db3b4d7de290800000000000000
+      internalID: -7859488012611498237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 540
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5da8085be14a8780800000000000000
+      internalID: -8680052852753126054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 540
+        width: 195
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f93aee05bbc0dc0800000000000000
+      internalID: -3671353639938318434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 540
+        width: 178
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d332d8badff24a0800000000000000
+      internalID: -6615790414334837483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 540
+        width: 172
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279a63ab408d113d0800000000000000
+      internalID: -3237569142287062670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 540
+        width: 182
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5314cdf24884f210800000000000000
+      internalID: 1365866408306807643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 322
+        width: 184
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eae00c5f823c07d0800000000000000
+      internalID: -2950928064529241373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 325
+        width: 176
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06f14379532df620800000000000000
+      internalID: 2809440609641821710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 325
+        width: 189
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643ddefdd7dd87c30800000000000000
+      internalID: 4357476172178510662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 325
+        width: 211
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008d5772fb3efab40800000000000000
+      internalID: 5453828083909253120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 322
+        width: 209
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d4183852ba44ef0800000000000000
+      internalID: -124786712051102457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 325
+        width: 162
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dad5b9cd061d1460800000000000000
+      internalID: 7213946426591926992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 108
+        width: 197
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0957d343adf60a5b0800000000000000
+      internalID: -5359160573600893552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 103
+        width: 179
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef3f2067f8bd1ea0800000000000000
+      internalID: -5900356564175339548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 95
+        width: 212
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59557f5305c0db10800000000000000
+      internalID: 2004318452456970588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 80
+        width: 232
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9ff97adc4cefba0800000000000000
+      internalID: -6053184461579748867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 83
+        width: 209
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6240f4a2a07aca20800000000000000
+      internalID: 3083400738742747754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_FlyingBlob_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 80
+        width: 212
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daf06bfc265eeb80800000000000000
+      internalID: -8363652706784445740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_FlyingBlob_Sheet_0: 4779185506741390547
+      Enemy_FlyingBlob_Sheet_1: 7278113630858124580
+      Enemy_FlyingBlob_Sheet_10: -4567329725681986097
+      Enemy_FlyingBlob_Sheet_11: 7709019116813686037
+      Enemy_FlyingBlob_Sheet_12: 5751958796207703554
+      Enemy_FlyingBlob_Sheet_13: -4560496487800647323
+      Enemy_FlyingBlob_Sheet_14: -7904062183804073956
+      Enemy_FlyingBlob_Sheet_15: 6495453918596036148
+      Enemy_FlyingBlob_Sheet_16: -8469234956016998547
+      Enemy_FlyingBlob_Sheet_17: -4327867181809176304
+      Enemy_FlyingBlob_Sheet_18: 575097762338371061
+      Enemy_FlyingBlob_Sheet_19: -4503662020676020911
+      Enemy_FlyingBlob_Sheet_2: 1345621262226780310
+      Enemy_FlyingBlob_Sheet_20: 4354409357387819191
+      Enemy_FlyingBlob_Sheet_21: 1388590779345640086
+      Enemy_FlyingBlob_Sheet_22: 7653120976330846260
+      Enemy_FlyingBlob_Sheet_23: -8576778881774281118
+      Enemy_FlyingBlob_Sheet_24: 1698258551718491076
+      Enemy_FlyingBlob_Sheet_25: -7352427944282560967
+      Enemy_FlyingBlob_Sheet_26: -7231470568123400377
+      Enemy_FlyingBlob_Sheet_27: -8528622163727126930
+      Enemy_FlyingBlob_Sheet_28: 6125173918940946236
+      Enemy_FlyingBlob_Sheet_29: -4225600065460747331
+      Enemy_FlyingBlob_Sheet_3: -5292210410335692096
+      Enemy_FlyingBlob_Sheet_30: 5319699440484218456
+      Enemy_FlyingBlob_Sheet_31: 4727675946210202276
+      Enemy_FlyingBlob_Sheet_32: -8372172568941066206
+      Enemy_FlyingBlob_Sheet_33: -3670970985016860009
+      Enemy_FlyingBlob_Sheet_34: 8496720062946945137
+      Enemy_FlyingBlob_Sheet_35: -8190813571531466209
+      Enemy_FlyingBlob_Sheet_36: 8418665124550568598
+      Enemy_FlyingBlob_Sheet_37: 479696812411817751
+      Enemy_FlyingBlob_Sheet_38: -2099696641851707673
+      Enemy_FlyingBlob_Sheet_39: 1207291649700695382
+      Enemy_FlyingBlob_Sheet_4: 2754517992314624461
+      Enemy_FlyingBlob_Sheet_40: -6429059000281204790
+      Enemy_FlyingBlob_Sheet_41: -7433783312196767154
+      Enemy_FlyingBlob_Sheet_42: 4731929069303362031
+      Enemy_FlyingBlob_Sheet_43: -6947833062375826961
+      Enemy_FlyingBlob_Sheet_44: 8337441413718063763
+      Enemy_FlyingBlob_Sheet_45: -36603254635026523
+      Enemy_FlyingBlob_Sheet_5: -5526040574884722511
+      Enemy_FlyingBlob_Sheet_6: -5981906454389271788
+      Enemy_FlyingBlob_Sheet_7: 549096498203373933
+      Enemy_FlyingBlob_Sheet_8: 7378935816403010093
+      Enemy_FlyingBlob_Sheet_9: 5625183008277021883
+      Enemy_FlyingBlob_Sheet_F01_R1_C1: -5754874152319408486
+      Enemy_FlyingBlob_Sheet_F02_R1_C2: -52435989016075169
+      Enemy_FlyingBlob_Sheet_F03_R1_C3: 4326908980572177639
+      Enemy_FlyingBlob_Sheet_F04_R1_C4: -5031235750659962423
+      Enemy_FlyingBlob_Sheet_F05_R1_C5: 5495974981816492778
+      Enemy_FlyingBlob_Sheet_F06_R1_C6: -4068178118041141831
+      Enemy_FlyingBlob_Sheet_F07_R2_C1: 5812654655451767240
+      Enemy_FlyingBlob_Sheet_F08_R2_C2: -1706041600862955150
+      Enemy_FlyingBlob_Sheet_F09_R2_C3: -5937033819296115825
+      Enemy_FlyingBlob_Sheet_F10_R2_C4: 6319216308301938631
+      Enemy_FlyingBlob_Sheet_F11_R2_C5: 3762908543958013383
+      Enemy_FlyingBlob_Sheet_F12_R2_C6: 7507160167137875335
+      Enemy_FlyingBlob_Sheet_F13_R3_C1: 3424886157760978320
+      Enemy_FlyingBlob_Sheet_F14_R3_C2: -2029294240132828675
+      Enemy_FlyingBlob_Sheet_F15_R3_C3: -4506806560464948253
+      Enemy_FlyingBlob_Sheet_F16_R3_C4: -8757129446857834209
+      Enemy_FlyingBlob_Sheet_F17_R3_C5: -5466471633596086020
+      Enemy_FlyingBlob_Sheet_F18_R3_C6: -6772264687333129760
+      Enemy_FlyingBlob_Sheet_F19_R4_C1: 520863012258090817
+      Enemy_FlyingBlob_Sheet_F20_R4_C2: 2565978630619589293
+      Enemy_FlyingBlob_Sheet_F21_R4_C3: -1887453412491823808
+      Enemy_FlyingBlob_Sheet_F22_R4_C4: -7584720182262552590
+      Enemy_FlyingBlob_Sheet_F23_R4_C5: -5127984904380378349
+      Enemy_FlyingBlob_Sheet_F24_R4_C6: 5956063523335327799
+      Enemy_FlyingBlob_Sheet_S01: -6669917880356208140
+      Enemy_FlyingBlob_Sheet_S02: -3740765255907794029
+      Enemy_FlyingBlob_Sheet_S03: -8068051993270543896
+      Enemy_FlyingBlob_Sheet_S04: 2312870029700814190
+      Enemy_FlyingBlob_Sheet_S05: 989870404614642767
+      Enemy_FlyingBlob_Sheet_S06: 4384537313101504173
+      Enemy_FlyingBlob_Sheet_S07: -7859488012611498237
+      Enemy_FlyingBlob_Sheet_S08: -8680052852753126054
+      Enemy_FlyingBlob_Sheet_S09: -3671353639938318434
+      Enemy_FlyingBlob_Sheet_S10: -6615790414334837483
+      Enemy_FlyingBlob_Sheet_S11: -3237569142287062670
+      Enemy_FlyingBlob_Sheet_S12: 1365866408306807643
+      Enemy_FlyingBlob_Sheet_S13: -2950928064529241373
+      Enemy_FlyingBlob_Sheet_S14: 2809440609641821710
+      Enemy_FlyingBlob_Sheet_S15: 4357476172178510662
+      Enemy_FlyingBlob_Sheet_S16: 5453828083909253120
+      Enemy_FlyingBlob_Sheet_S17: -124786712051102457
+      Enemy_FlyingBlob_Sheet_S18: 7213946426591926992
+      Enemy_FlyingBlob_Sheet_S19: -5359160573600893552
+      Enemy_FlyingBlob_Sheet_S20: -5900356564175339548
+      Enemy_FlyingBlob_Sheet_S21: 2004318452456970588
+      Enemy_FlyingBlob_Sheet_S22: -6053184461579748867
+      Enemy_FlyingBlob_Sheet_S23: 3083400738742747754
+      Enemy_FlyingBlob_Sheet_S24: -8363652706784445740
+      Enemy_FlyingBlob_Sheet_S25: 4105070104535114798
+      Enemy_FlyingBlob_Sheet_S26: -2065515053933450458
+      Enemy_FlyingBlob_Sheet_S27: -5177078762088974430
+      Enemy_FlyingBlob_Sheet_S28: 4937080594870734420
+      Enemy_FlyingBlob_Sheet_S29: 8878973011428843994
+      Enemy_FlyingBlob_Sheet_S30: 3527760903739079062
+      Enemy_FlyingBlob_Sheet_S31: -1634767757309071447
+      Enemy_FlyingBlob_Sheet_S32: -2009950126077068706
+      Enemy_FlyingBlob_Sheet_S33: 1233725458202081620
+      Enemy_FlyingBlob_Sheet_S34: 1800796656969193005
+      Enemy_FlyingBlob_Sheet_S35: 7834584921269075245
+      Enemy_FlyingBlob_Sheet_S36: -7794182834158900687
+      Enemy_FlyingBlob_Sheet_S37: -4943191212068783195
+      Enemy_FlyingBlob_Sheet_S38: -6135857945459982139
+      Enemy_FlyingBlob_Sheet_S39: -859589238495246892
+      Enemy_FlyingBlob_Sheet_S40: -5928728294300965284
+      Enemy_FlyingBlob_Sheet_S41: -6569723762737233454
+      Enemy_FlyingBlob_Sheet_S42: 6372318390111281170
+      Enemy_FlyingBlob_Sheet_S43: 6688116950139562627
+      Enemy_FlyingBlob_Sheet_S44: 8304419446968219200
+      Enemy_FlyingBlob_Sheet_S45: 6903599265806687486
+      Enemy_FlyingBlob_Sheet_S46: -6136615197707892947
+      Enemy_FlyingBlob_Sheet_S47: 994184785126250734
+      Enemy_FlyingBlob_Sheet_S48: -825961401563750047
+      Enemy_FlyingBlob_Sheet_S49: -6716434635803738117
+      Enemy_FlyingBlob_Sheet_S50: -8532488351115766332
+      Enemy_FlyingBlob_Sheet_S51: 4893474855637643097
+      Enemy_FlyingBlob_Sheet_S52: 6444864082422337998
+      Enemy_FlyingBlob_Sheet_S53: -3504513692433150146
+      Enemy_FlyingBlob_Sheet_S54: -1655582567064474237
+      Enemy_FlyingBlob_Sheet_S55: -2974709872569106167
+      Enemy_FlyingBlob_Sheet_S56: 1583340159825426178
+      Enemy_FlyingBlob_Sheet_S57: -3605878532136208905
+      Enemy_FlyingBlob_Sheet_S58: -1225763417773050077
+      Enemy_FlyingBlob_Sheet_S59: 8580426433615191489
+      Enemy_FlyingBlob_Sheet_S60: -2419725752779446843
+      Enemy_FlyingBlob_Sheet_S61: -1937409839653564375
+      Enemy_FlyingBlob_Sheet_S62: -8530331572809612381
+      Enemy_FlyingBlob_Sheet_S63: -4970995484535011894
+      Enemy_FlyingBlob_Sheet_S64: 7146542212625722474
+      Enemy_FlyingBlob_Sheet_S65: -5830830571490226226
+      Enemy_FlyingBlob_Sheet_S66: 7488229843674212863
+      Enemy_FlyingBlob_Sheet_S67: 1222601228601527983
+      Enemy_FlyingBlob_Sheet_S68: -1573834266385283438
+      Enemy_FlyingBlob_Sheet_S69: 7594368199674881874
+      Enemy_FlyingBlob_Sheet_S70: -1944866072646308477
+      Enemy_FlyingBlob_Sheet_S71: 8274112822977202573
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

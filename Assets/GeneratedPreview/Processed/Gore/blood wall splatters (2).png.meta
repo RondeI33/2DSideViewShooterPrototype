@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 40ec6478e3f0ac642844a6d0d6e5a91f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1713610421285125702
+    second: blood wall splatters (2)_0
+  - first:
+      213: -5020733237040767456
+    second: blood wall splatters (2)_1
+  - first:
+      213: -9046524315704552674
+    second: blood wall splatters (2)_2
+  - first:
+      213: 189069852775084149
+    second: blood wall splatters (2)_3
+  - first:
+      213: -2688338090939891915
+    second: blood wall splatters (2)_4
+  - first:
+      213: -1443151960484560421
+    second: blood wall splatters (2)_5
+  - first:
+      213: 5115037478273630972
+    second: blood wall splatters (2)_6
+  - first:
+      213: -4541382349936825778
+    second: blood wall splatters (2)_7
+  - first:
+      213: 4064241226872569086
+    second: blood wall splatters (2)_8
+  - first:
+      213: -6007848778009727228
+    second: blood wall splatters (2)_9
+  - first:
+      213: -764038379405153493
+    second: blood wall splatters (2)_10
+  - first:
+      213: -2617547307777163872
+    second: blood wall splatters (2)_11
+  - first:
+      213: 174696985274257991
+    second: blood wall splatters (2)_12
+  - first:
+      213: -8053126975299715894
+    second: blood wall splatters (2)_13
+  - first:
+      213: 5317896811229274303
+    second: blood wall splatters (2)_14
+  - first:
+      213: -2346886440031344198
+    second: blood wall splatters (2)_15
+  - first:
+      213: -7827342806336587973
+    second: blood wall splatters (2)_16
+  - first:
+      213: -8611395105226922015
+    second: blood wall splatters (2)_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blood wall splatters (2)_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 157
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab184e3a6680838e0800000000000000
+      internalID: -1713610421285125702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 160
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e103ec8b5c25ab0800000000000000
+      internalID: -5020733237040767456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 155
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e131f7eb01a447280800000000000000
+      internalID: -9046524315704552674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_3
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 152
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570f4648706bf9200800000000000000
+      internalID: 189069852775084149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 145
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f306defba11bad0800000000000000
+      internalID: -2688338090939891915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 38
+        width: 131
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1c86620f4e8fbe0800000000000000
+      internalID: -1443151960484560421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_6
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 133
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf24f416c734cf640800000000000000
+      internalID: 5115037478273630972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_7
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 114
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a69c260d4c9f0c0800000000000000
+      internalID: -4541382349936825778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 109
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcbc31dcd5176830800000000000000
+      internalID: 4064241226872569086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_9
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 105
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f277a0e55df9ca0800000000000000
+      internalID: -6007848778009727228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_10
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 94
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b6ac854279565f0800000000000000
+      internalID: -764038379405153493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_11
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 70
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad7929879a9cabd0800000000000000
+      internalID: -2617547307777163872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_12
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 68
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7429a968bf5ac6200800000000000000
+      internalID: 174696985274257991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_13
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 37
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accf42aeeab8d3090800000000000000
+      internalID: -8053126975299715894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_14
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 14
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0e08179f6fcc940800000000000000
+      internalID: 5317896811229274303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_15
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 13
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab920c5973f2e6fd0800000000000000
+      internalID: -2346886440031344198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_16
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 33
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37391d4031bf5390800000000000000
+      internalID: -7827342806336587973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood wall splatters (2)_17
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 22
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e76964e6cd2e7880800000000000000
+      internalID: -8611395105226922015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blood wall splatters (2)_0: -1713610421285125702
+      blood wall splatters (2)_1: -5020733237040767456
+      blood wall splatters (2)_10: -764038379405153493
+      blood wall splatters (2)_11: -2617547307777163872
+      blood wall splatters (2)_12: 174696985274257991
+      blood wall splatters (2)_13: -8053126975299715894
+      blood wall splatters (2)_14: 5317896811229274303
+      blood wall splatters (2)_15: -2346886440031344198
+      blood wall splatters (2)_16: -7827342806336587973
+      blood wall splatters (2)_17: -8611395105226922015
+      blood wall splatters (2)_2: -9046524315704552674
+      blood wall splatters (2)_3: 189069852775084149
+      blood wall splatters (2)_4: -2688338090939891915
+      blood wall splatters (2)_5: -1443151960484560421
+      blood wall splatters (2)_6: 5115037478273630972
+      blood wall splatters (2)_7: -4541382349936825778
+      blood wall splatters (2)_8: 4064241226872569086
+      blood wall splatters (2)_9: -6007848778009727228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

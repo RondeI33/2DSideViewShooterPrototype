@@ -1,0 +1,1462 @@
+fileFormatVersion: 2
+guid: 29b6e1e925ef49545afba4f9818b2834
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7214724333513749308
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_0
+  - first:
+      213: -5017417355596619735
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_1
+  - first:
+      213: -3718555073896990287
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F01_R1_C1
+  - first:
+      213: -2233574208204498130
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F02_R1_C2
+  - first:
+      213: -2285603852526151061
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F03_R1_C3
+  - first:
+      213: -6485150480353052520
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F04_R1_C4
+  - first:
+      213: 827578672811768777
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F05_R1_C5
+  - first:
+      213: 4002872399438926342
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F06_R1_C6
+  - first:
+      213: -6910235538106335139
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F07_R1_C7
+  - first:
+      213: 3804105028961628162
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F08_R1_C8
+  - first:
+      213: -6134139877122421219
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F09_R1_C9
+  - first:
+      213: 3789371053666834013
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F10_R2_C1
+  - first:
+      213: 5768757035091435116
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F11_R2_C2
+  - first:
+      213: 493197137982945785
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F12_R2_C3
+  - first:
+      213: -8420877851041740902
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F13_R2_C4
+  - first:
+      213: -5724469636495078248
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F14_R2_C5
+  - first:
+      213: -8492821276534715539
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F15_R2_C6
+  - first:
+      213: -617402136898680874
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F16_R2_C7
+  - first:
+      213: -7997925357457075722
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F17_R2_C8
+  - first:
+      213: -7886761654311126663
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F18_R2_C9
+  - first:
+      213: -4946483924296061867
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F19_R3_C1
+  - first:
+      213: 5778904200896421831
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F20_R3_C2
+  - first:
+      213: 1872198148150590586
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F21_R3_C3
+  - first:
+      213: -1177395538818740846
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F22_R3_C4
+  - first:
+      213: -5251847550296557030
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F23_R3_C5
+  - first:
+      213: -3108424900922828749
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F24_R3_C6
+  - first:
+      213: 9003901583195509332
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F25_R3_C7
+  - first:
+      213: 183163655942601152
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F26_R3_C8
+  - first:
+      213: -9048962673360658313
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F27_R3_C9
+  - first:
+      213: -7424688544794203858
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F28_R4_C1
+  - first:
+      213: -4885293069583810449
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F29_R4_C2
+  - first:
+      213: -1553856966311009805
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F30_R4_C3
+  - first:
+      213: 8715882867356379003
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F31_R4_C4
+  - first:
+      213: 371224836345010136
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F32_R4_C5
+  - first:
+      213: -8754061631599739655
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F33_R4_C6
+  - first:
+      213: -5970008252439651361
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F34_R4_C7
+  - first:
+      213: -747057201162307231
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F35_R4_C8
+  - first:
+      213: -3934181613881817327
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_F36_R4_C9
+  - first:
+      213: -8606339605548905678
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S01
+  - first:
+      213: 2576298223179105154
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S02
+  - first:
+      213: -3953037938709522429
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S03
+  - first:
+      213: 8017988932407753466
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S04
+  - first:
+      213: 4729179085395313900
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S05
+  - first:
+      213: -5525412124192003666
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S06
+  - first:
+      213: 2316213759824929596
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S07
+  - first:
+      213: -4659092533073701676
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S08
+  - first:
+      213: 5300705053825832542
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S09
+  - first:
+      213: 3828779968297920656
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S10
+  - first:
+      213: 338152934477288618
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S11
+  - first:
+      213: 7176424002092208937
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S12
+  - first:
+      213: 1375754984567339331
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S13
+  - first:
+      213: -2409395328911342077
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S14
+  - first:
+      213: -7116789206560515336
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S15
+  - first:
+      213: 8835640005777670362
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S16
+  - first:
+      213: 8081933785569070250
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S17
+  - first:
+      213: -1741592845626275539
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S18
+  - first:
+      213: 7581067930938865875
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S19
+  - first:
+      213: -4990984275608354182
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S20
+  - first:
+      213: 4669591827439601520
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S21
+  - first:
+      213: 802990074362519463
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S22
+  - first:
+      213: -8023999164844524747
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S23
+  - first:
+      213: -3897715035968845875
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S24
+  - first:
+      213: -1824663789107649281
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S25
+  - first:
+      213: 3966738721477348180
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S26
+  - first:
+      213: -5660508628167510269
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S27
+  - first:
+      213: 6101467065699070957
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S28
+  - first:
+      213: -2871608340733350875
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S29
+  - first:
+      213: -5035707546016155771
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S30
+  - first:
+      213: 5929283689905398515
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S31
+  - first:
+      213: 3463196482063632917
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S32
+  - first:
+      213: 4968152447151755852
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S33
+  - first:
+      213: -589183156378389853
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S34
+  - first:
+      213: 9034121505319355498
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S35
+  - first:
+      213: 7241255345276183630
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S36
+  - first:
+      213: -289614902418768071
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S37
+  - first:
+      213: 7167051155022674334
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S38
+  - first:
+      213: -1867898454257021308
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S39
+  - first:
+      213: -7597961611014806938
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S40
+  - first:
+      213: 8409314163942290458
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S41
+  - first:
+      213: 6534915997532531352
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S42
+  - first:
+      213: -6148571844150612908
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S43
+  - first:
+      213: -9007038916693304053
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S44
+  - first:
+      213: 8749857299506395365
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S45
+  - first:
+      213: 7972381274449196856
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S46
+  - first:
+      213: -807862050594599710
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S47
+  - first:
+      213: 8703618318699557801
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S48
+  - first:
+      213: -4018983725213112473
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S49
+  - first:
+      213: -1873759421077056155
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S50
+  - first:
+      213: -7855860257070793908
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S51
+  - first:
+      213: -2065983447731036457
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S52
+  - first:
+      213: 4707152667975249811
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S53
+  - first:
+      213: 918510621155614399
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S54
+  - first:
+      213: -6164986717156734476
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S55
+  - first:
+      213: 1976431346326478454
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S56
+  - first:
+      213: 6797979230186004877
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S57
+  - first:
+      213: 7242355472536297101
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S58
+  - first:
+      213: 4547541338778819528
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S59
+  - first:
+      213: -7935446776787650562
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S60
+  - first:
+      213: -1729210469575811316
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S61
+  - first:
+      213: 2423295109707635376
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S62
+  - first:
+      213: -851696955734239121
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S63
+  - first:
+      213: 9029207833570011483
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S64
+  - first:
+      213: -1446328728603992470
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S65
+  - first:
+      213: 8958089188758928198
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S66
+  - first:
+      213: 8402932289355154926
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S67
+  - first:
+      213: 716526186566600857
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S68
+  - first:
+      213: -9174393618193858940
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S69
+  - first:
+      213: -619165524973199105
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S70
+  - first:
+      213: -8420289214481685092
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S71
+  - first:
+      213: 8154416746726894505
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S72
+  - first:
+      213: -3962808378366237566
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S73
+  - first:
+      213: 9193787696523880563
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S74
+  - first:
+      213: 7878818494483972687
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S75
+  - first:
+      213: -447214281769876728
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S76
+  - first:
+      213: -7216679441735066299
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S77
+  - first:
+      213: 5600692070181305884
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S78
+  - first:
+      213: 3181012394243009251
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S79
+  - first:
+      213: -510538081183115980
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S80
+  - first:
+      213: -5773837625605555543
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S81
+  - first:
+      213: -3795557757670788882
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S82
+  - first:
+      213: 2868659724601237471
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S83
+  - first:
+      213: -6724693492548253063
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S84
+  - first:
+      213: 4984816706539865099
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S85
+  - first:
+      213: 299020305382682263
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S86
+  - first:
+      213: -898508688958386287
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S87
+  - first:
+      213: 6780314510409726413
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S88
+  - first:
+      213: 5444275449662891475
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S89
+  - first:
+      213: 4064575440644096373
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S90
+  - first:
+      213: 2739288521177443518
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S91
+  - first:
+      213: -2954624431054159354
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S92
+  - first:
+      213: -1748971752600533119
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S93
+  - first:
+      213: 1057665731817187916
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S94
+  - first:
+      213: -2135681271644587960
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S95
+  - first:
+      213: -7511690676929108531
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S96
+  - first:
+      213: -1915217784817110679
+    second: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 623
+        width: 169
+        height: 175
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bc1e22ab3209880800000000000000
+      internalID: -8606339605548905678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 623
+        width: 170
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2838f0c8599d0c320800000000000000
+      internalID: 2576298223179105154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 623
+        width: 166
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308939750fcf329c0800000000000000
+      internalID: -3953037938709522429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 623
+        width: 168
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa7d21f37e954f60800000000000000
+      internalID: 8017988932407753466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 623
+        width: 176
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4c138625b61a140800000000000000
+      internalID: 4729179085395313900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 623
+        width: 171
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea926eba2fac153b0800000000000000
+      internalID: -5525412124192003666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 623
+        width: 170
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33ac3a8428d42020800000000000000
+      internalID: 2316213759824929596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 623
+        width: 167
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4977ea604975fb0800000000000000
+      internalID: -4659092533073701676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 623
+        width: 165
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5618608923ef8940800000000000000
+      internalID: 5300705053825832542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 414
+        width: 163
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098678d681f822530800000000000000
+      internalID: 3828779968297920656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 414
+        width: 160
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa456436d4c51b400800000000000000
+      internalID: 338152934477288618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 414
+        width: 163
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9231b4a8b97c79360800000000000000
+      internalID: 7176424002092208937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 414
+        width: 162
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349fb119ed9a71310800000000000000
+      internalID: 1375754984567339331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 414
+        width: 160
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30601c0c6bb109ed0800000000000000
+      internalID: -2409395328911342077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 414
+        width: 160
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa50a94ce51c3d90800000000000000
+      internalID: -7116789206560515336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 414
+        width: 162
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0cb93a5cf7e9a70800000000000000
+      internalID: 8835640005777670362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 414
+        width: 160
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac821345fbc82070800000000000000
+      internalID: 8081933785569070250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 414
+        width: 161
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d298515c88e94d7e0800000000000000
+      internalID: -1741592845626275539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 205
+        width: 146
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d877b1fd1d553960800000000000000
+      internalID: 7581067930938865875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 250
+        width: 146
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72cdc4ae367cbab0800000000000000
+      internalID: -4990984275608354182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 205
+        width: 163
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077ca98c609bdc040800000000000000
+      internalID: 4669591827439601520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 243
+        width: 154
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afda8cd73bc42b00800000000000000
+      internalID: 802990074362519463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 205
+        width: 156
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b3965c54705a090800000000000000
+      internalID: -8023999164844524747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 253
+        width: 162
+        height: 169
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7c06563d888e9c0800000000000000
+      internalID: -3897715035968845875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S25
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 247
+        width: 164
+        height: 175
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff468b783fd7da6e0800000000000000
+      internalID: -1824663789107649281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S26
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 242
+        width: 160
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bc17ab9dfac0730800000000000000
+      internalID: 3966738721477348180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S27
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 243
+        width: 158
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307ba02b465d171b0800000000000000
+      internalID: -5660508628167510269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 29
+        width: 175
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3fcb328f3cca450800000000000000
+      internalID: 6101467065699070957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S29
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 36
+        width: 170
+        height: 174
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c2a84bd6ff528d0800000000000000
+      internalID: -2871608340733350875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S30
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 35
+        width: 184
+        height: 178
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587f3fecaa29d1ab0800000000000000
+      internalID: -5035707546016155771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S31
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 38
+        width: 178
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2245de91c094250800000000000000
+      internalID: 5929283689905398515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S32
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 33
+        width: 177
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a09c40adebf0030800000000000000
+      internalID: 3463196482063632917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S33
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 33
+        width: 171
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42d77a045c62f440800000000000000
+      internalID: 4968152447151755852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S34
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 41
+        width: 175
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a23c687a0dc2d7f0800000000000000
+      internalID: -589183156378389853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S35
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 40
+        width: 173
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64074ee4a5af5d70800000000000000
+      internalID: 9034121505319355498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpgradeIcons_All_PreferredStrict9Theme_Sheet_S36
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 40
+        width: 177
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44e517ee5b1e7460800000000000000
+      internalID: 7241255345276183630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_0: -7214724333513749308
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_1: -5017417355596619735
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F01_R1_C1: -3718555073896990287
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F02_R1_C2: -2233574208204498130
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F03_R1_C3: -2285603852526151061
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F04_R1_C4: -6485150480353052520
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F05_R1_C5: 827578672811768777
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F06_R1_C6: 4002872399438926342
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F07_R1_C7: -6910235538106335139
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F08_R1_C8: 3804105028961628162
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F09_R1_C9: -6134139877122421219
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F10_R2_C1: 3789371053666834013
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F11_R2_C2: 5768757035091435116
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F12_R2_C3: 493197137982945785
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F13_R2_C4: -8420877851041740902
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F14_R2_C5: -5724469636495078248
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F15_R2_C6: -8492821276534715539
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F16_R2_C7: -617402136898680874
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F17_R2_C8: -7997925357457075722
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F18_R2_C9: -7886761654311126663
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F19_R3_C1: -4946483924296061867
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F20_R3_C2: 5778904200896421831
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F21_R3_C3: 1872198148150590586
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F22_R3_C4: -1177395538818740846
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F23_R3_C5: -5251847550296557030
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F24_R3_C6: -3108424900922828749
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F25_R3_C7: 9003901583195509332
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F26_R3_C8: 183163655942601152
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F27_R3_C9: -9048962673360658313
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F28_R4_C1: -7424688544794203858
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F29_R4_C2: -4885293069583810449
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F30_R4_C3: -1553856966311009805
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F31_R4_C4: 8715882867356379003
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F32_R4_C5: 371224836345010136
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F33_R4_C6: -8754061631599739655
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F34_R4_C7: -5970008252439651361
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F35_R4_C8: -747057201162307231
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_F36_R4_C9: -3934181613881817327
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S01: -8606339605548905678
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S02: 2576298223179105154
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S03: -3953037938709522429
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S04: 8017988932407753466
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S05: 4729179085395313900
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S06: -5525412124192003666
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S07: 2316213759824929596
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S08: -4659092533073701676
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S09: 5300705053825832542
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S10: 3828779968297920656
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S11: 338152934477288618
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S12: 7176424002092208937
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S13: 1375754984567339331
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S14: -2409395328911342077
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S15: -7116789206560515336
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S16: 8835640005777670362
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S17: 8081933785569070250
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S18: -1741592845626275539
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S19: 7581067930938865875
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S20: -4990984275608354182
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S21: 4669591827439601520
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S22: 802990074362519463
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S23: -8023999164844524747
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S24: -3897715035968845875
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S25: -1824663789107649281
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S26: 3966738721477348180
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S27: -5660508628167510269
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S28: 6101467065699070957
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S29: -2871608340733350875
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S30: -5035707546016155771
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S31: 5929283689905398515
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S32: 3463196482063632917
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S33: 4968152447151755852
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S34: -589183156378389853
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S35: 9034121505319355498
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S36: 7241255345276183630
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S37: -289614902418768071
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S38: 7167051155022674334
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S39: -1867898454257021308
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S40: -7597961611014806938
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S41: 8409314163942290458
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S42: 6534915997532531352
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S43: -6148571844150612908
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S44: -9007038916693304053
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S45: 8749857299506395365
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S46: 7972381274449196856
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S47: -807862050594599710
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S48: 8703618318699557801
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S49: -4018983725213112473
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S50: -1873759421077056155
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S51: -7855860257070793908
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S52: -2065983447731036457
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S53: 4707152667975249811
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S54: 918510621155614399
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S55: -6164986717156734476
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S56: 1976431346326478454
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S57: 6797979230186004877
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S58: 7242355472536297101
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S59: 4547541338778819528
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S60: -7935446776787650562
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S61: -1729210469575811316
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S62: 2423295109707635376
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S63: -851696955734239121
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S64: 9029207833570011483
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S65: -1446328728603992470
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S66: 8958089188758928198
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S67: 8402932289355154926
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S68: 716526186566600857
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S69: -9174393618193858940
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S70: -619165524973199105
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S71: -8420289214481685092
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S72: 8154416746726894505
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S73: -3962808378366237566
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S74: 9193787696523880563
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S75: 7878818494483972687
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S76: -447214281769876728
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S77: -7216679441735066299
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S78: 5600692070181305884
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S79: 3181012394243009251
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S80: -510538081183115980
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S81: -5773837625605555543
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S82: -3795557757670788882
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S83: 2868659724601237471
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S84: -6724693492548253063
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S85: 4984816706539865099
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S86: 299020305382682263
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S87: -898508688958386287
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S88: 6780314510409726413
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S89: 5444275449662891475
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S90: 4064575440644096373
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S91: 2739288521177443518
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S92: -2954624431054159354
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S93: -1748971752600533119
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S94: 1057665731817187916
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S95: -2135681271644587960
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S96: -7511690676929108531
+      UpgradeIcons_All_PreferredStrict9Theme_Sheet_S97: -1915217784817110679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

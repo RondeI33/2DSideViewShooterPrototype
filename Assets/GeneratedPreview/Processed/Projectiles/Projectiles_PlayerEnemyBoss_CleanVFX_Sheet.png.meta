@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: 370864859bfa2764daa46c532fb2e677
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6758910110199927926
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_0
+  - first:
+      213: 8558707445787049432
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_1
+  - first:
+      213: -1209445764405649529
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_2
+  - first:
+      213: -2692953663021183654
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_3
+  - first:
+      213: -3091270616989389586
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_4
+  - first:
+      213: -1064220774963253626
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_5
+  - first:
+      213: -1718386321756701743
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_6
+  - first:
+      213: -6009309950615131345
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_7
+  - first:
+      213: -5466992827285692830
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_8
+  - first:
+      213: 3386519227833410585
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_9
+  - first:
+      213: 923644563546327082
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_10
+  - first:
+      213: 3235645321237285409
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_11
+  - first:
+      213: -3149569827825217291
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_12
+  - first:
+      213: 214646538070837050
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_13
+  - first:
+      213: -4357288865404151535
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_14
+  - first:
+      213: 8535745481046557481
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_15
+  - first:
+      213: -7134101427047964448
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_16
+  - first:
+      213: 6694074712472115591
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_17
+  - first:
+      213: 6395388030224005467
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_18
+  - first:
+      213: 6564287058897082043
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_19
+  - first:
+      213: -5358256379789307990
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_20
+  - first:
+      213: -2174827695197739818
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_21
+  - first:
+      213: 6793233932872602065
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_22
+  - first:
+      213: 6679215780286744545
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_23
+  - first:
+      213: -1233077602130821708
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_24
+  - first:
+      213: -7888461897412607479
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_25
+  - first:
+      213: 4673673298187499774
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_26
+  - first:
+      213: -2701654665186613268
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_27
+  - first:
+      213: -10489390145462407
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_28
+  - first:
+      213: 2182981741931095778
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_29
+  - first:
+      213: -513002722060472190
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_30
+  - first:
+      213: -5735306483268788700
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_31
+  - first:
+      213: 3906163002455356366
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_32
+  - first:
+      213: -2490177769687401699
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_33
+  - first:
+      213: -6475732676031595887
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_34
+  - first:
+      213: 1127016070998878152
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_35
+  - first:
+      213: -7013688418738104683
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_36
+  - first:
+      213: 8986306927524132068
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_37
+  - first:
+      213: 6059429703185188237
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_38
+  - first:
+      213: 3168033643829314387
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_39
+  - first:
+      213: -2109146383353278243
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_40
+  - first:
+      213: 7750906011652800459
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_41
+  - first:
+      213: -3591686350573233771
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_42
+  - first:
+      213: -1860360161953548848
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_43
+  - first:
+      213: -3890436591034604364
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_44
+  - first:
+      213: -6167021552943191881
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_45
+  - first:
+      213: -3068566769061129782
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_46
+  - first:
+      213: 1908567284400305732
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_47
+  - first:
+      213: -955919394632646240
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_48
+  - first:
+      213: -5368512287657545044
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_49
+  - first:
+      213: 700231171949528258
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_50
+  - first:
+      213: -5994586771725090751
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_51
+  - first:
+      213: -3118284964461003523
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_52
+  - first:
+      213: -7449575672467691006
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_53
+  - first:
+      213: 1147238178427526254
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_54
+  - first:
+      213: -7330803950945621369
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_55
+  - first:
+      213: -6268495185918811407
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_56
+  - first:
+      213: -4334088837688986058
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_57
+  - first:
+      213: 8527749319117947996
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_58
+  - first:
+      213: 3896750924787846327
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_59
+  - first:
+      213: -4680460928539488485
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_60
+  - first:
+      213: 6609421466951808816
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_61
+  - first:
+      213: -5501284050042263859
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_62
+  - first:
+      213: 2142127406770495532
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_63
+  - first:
+      213: -6160311635275760781
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_64
+  - first:
+      213: 8003132611957365391
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_65
+  - first:
+      213: 3243938431959087766
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_66
+  - first:
+      213: 8704893501819248538
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_67
+  - first:
+      213: -4265875200587834857
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_68
+  - first:
+      213: 3554718715701026464
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_69
+  - first:
+      213: -350509085758082603
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_70
+  - first:
+      213: 4984848717870895252
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_71
+  - first:
+      213: 3936934695154870209
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_72
+  - first:
+      213: 692980469685625574
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_73
+  - first:
+      213: 8374941672624303541
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_74
+  - first:
+      213: 351950346267036456
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_75
+  - first:
+      213: -7609103027623596320
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_76
+  - first:
+      213: -5110795336037696408
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_77
+  - first:
+      213: -192514155055490668
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_78
+  - first:
+      213: 5453969997648608542
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_79
+  - first:
+      213: -1158405414138196452
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_80
+  - first:
+      213: -3785331322047681221
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_81
+  - first:
+      213: 3902714205772812510
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_82
+  - first:
+      213: -7087628374976779236
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_83
+  - first:
+      213: 9133990249810222599
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_84
+  - first:
+      213: 7428766820759255922
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_85
+  - first:
+      213: -3054923352414496031
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_86
+  - first:
+      213: 1372200712499066265
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_87
+  - first:
+      213: 3820739869526356360
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_88
+  - first:
+      213: -4787217281540147578
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_89
+  - first:
+      213: -2752253376576192963
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_90
+  - first:
+      213: -8562267004434941377
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_91
+  - first:
+      213: 4122608884027333892
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_92
+  - first:
+      213: 6832186237272628695
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_93
+  - first:
+      213: 1412429495008913055
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_94
+  - first:
+      213: 704742493371153586
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_95
+  - first:
+      213: -3415633545547503830
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_96
+  - first:
+      213: -5660515556343325901
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_97
+  - first:
+      213: 7667786068562313131
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_98
+  - first:
+      213: -4996382601664524260
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_99
+  - first:
+      213: -4686088172440774422
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_100
+  - first:
+      213: 5160729329546134956
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_101
+  - first:
+      213: -7651479673991279797
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_102
+  - first:
+      213: 5063799025751833856
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_103
+  - first:
+      213: 8045052731806090675
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_104
+  - first:
+      213: 1546026860254001578
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_105
+  - first:
+      213: 2610604335438021724
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_106
+  - first:
+      213: 2209828481047679125
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_107
+  - first:
+      213: 6241621438997134986
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_108
+  - first:
+      213: 5551046734913459671
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_109
+  - first:
+      213: -3785149923437254208
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_110
+  - first:
+      213: -5888775966351290941
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_111
+  - first:
+      213: -6174796970600365868
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_112
+  - first:
+      213: 571296090726256835
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_113
+  - first:
+      213: 5804230456873607671
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_114
+  - first:
+      213: 996090825519280687
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_115
+  - first:
+      213: -5038223076715537253
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_116
+  - first:
+      213: -5958436434648369898
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_117
+  - first:
+      213: 413086373140604116
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_118
+  - first:
+      213: -7858101434301113322
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_119
+  - first:
+      213: -3560810074479569591
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_120
+  - first:
+      213: 864252436896959782
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_121
+  - first:
+      213: 6507962766166348219
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_122
+  - first:
+      213: -3877313981728555392
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_123
+  - first:
+      213: -7713950007432320393
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_124
+  - first:
+      213: -4335823021298304156
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_125
+  - first:
+      213: 7517081921657869633
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_126
+  - first:
+      213: 768921755760235395
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_127
+  - first:
+      213: 1607451201707445860
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_128
+  - first:
+      213: -4223977538118968014
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_129
+  - first:
+      213: 6580550496567822213
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_130
+  - first:
+      213: 9029477785358639078
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_131
+  - first:
+      213: -1364821020812648810
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_132
+  - first:
+      213: 7331197859904807179
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_133
+  - first:
+      213: -4894088406491331185
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_134
+  - first:
+      213: -4244852742327377855
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_135
+  - first:
+      213: -664631116126103880
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_136
+  - first:
+      213: 1108137277726608384
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_137
+  - first:
+      213: -3914094706395076735
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_138
+  - first:
+      213: 7996203313893703811
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_139
+  - first:
+      213: -5374051665768854775
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_140
+  - first:
+      213: 1489195075948753181
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_141
+  - first:
+      213: -1094795379570114142
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_142
+  - first:
+      213: 7733898655673779658
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_143
+  - first:
+      213: -1010366293137711229
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_144
+  - first:
+      213: 8950776551062988001
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F01_R1_C1
+  - first:
+      213: 5726645318689300716
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F02_R1_C2
+  - first:
+      213: -1477398209226793266
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F03_R1_C3
+  - first:
+      213: 5171959170608203484
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F04_R1_C4
+  - first:
+      213: -4409825911623124642
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F05_R1_C5
+  - first:
+      213: -6763145073897520453
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F06_R1_C6
+  - first:
+      213: -8876093462633641460
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F07_R2_C1
+  - first:
+      213: -5445963059670809730
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F08_R2_C2
+  - first:
+      213: -4327921872160461884
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F09_R2_C3
+  - first:
+      213: -3210085328408753974
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F10_R2_C4
+  - first:
+      213: -2503162790973875123
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F11_R2_C5
+  - first:
+      213: 6129523262827836543
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F12_R2_C6
+  - first:
+      213: 8668025374218363409
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F13_R3_C1
+  - first:
+      213: -8566147363430746486
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F14_R3_C2
+  - first:
+      213: 5559887711038013690
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F15_R3_C3
+  - first:
+      213: 6907891901969029030
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F16_R3_C4
+  - first:
+      213: 1515911633145766224
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F17_R3_C5
+  - first:
+      213: -7395497956102956055
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F18_R3_C6
+  - first:
+      213: 2697668616186699309
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F19_R4_C1
+  - first:
+      213: -47139718071876279
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F20_R4_C2
+  - first:
+      213: 3483998868198736814
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F21_R4_C3
+  - first:
+      213: 6687348290812363858
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F22_R4_C4
+  - first:
+      213: -7311856721179910861
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F23_R4_C5
+  - first:
+      213: -2516924836500940381
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F24_R4_C6
+  - first:
+      213: -7479068224962769336
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S01
+  - first:
+      213: -8627348130416226475
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S02
+  - first:
+      213: 706199477084516863
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S03
+  - first:
+      213: 4641906598043782185
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S04
+  - first:
+      213: -6966631869938652954
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S05
+  - first:
+      213: -1389486890575455213
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S06
+  - first:
+      213: 6739075286497288765
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S07
+  - first:
+      213: 4887252256567843906
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S08
+  - first:
+      213: 5440322984478752666
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S09
+  - first:
+      213: 8607691622377286573
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S10
+  - first:
+      213: -2472809892206457173
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S11
+  - first:
+      213: -2301295384425334975
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S12
+  - first:
+      213: -435792601811359951
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S13
+  - first:
+      213: 5566777795352264494
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S14
+  - first:
+      213: 8622952489335488521
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S15
+  - first:
+      213: 1894578265139822390
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S16
+  - first:
+      213: 1809215215848975406
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S17
+  - first:
+      213: 7829995407364967862
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S18
+  - first:
+      213: -6415256708773058499
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S19
+  - first:
+      213: 2911567667185531814
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S20
+  - first:
+      213: 7426282407417305673
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S21
+  - first:
+      213: -6278691732918079098
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S22
+  - first:
+      213: -5398914259011991741
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S23
+  - first:
+      213: 5689465705689294864
+    second: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 841
+        width: 200
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ece204313053890800000000000000
+      internalID: -7479068224962769336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 841
+        width: 264
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f09e4c590854880800000000000000
+      internalID: -8627348130416226475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 842
+        width: 258
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1703cceacecc900800000000000000
+      internalID: 706199477084516863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 840
+        width: 224
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c01f0057d5b6040800000000000000
+      internalID: 4641906598043782185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 821
+        width: 264
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8246f993d815f90800000000000000
+      internalID: -6966631869938652954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 838
+        width: 209
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c103be80d87bce0800000000000000
+      internalID: -1389486890575455213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 508
+        width: 221
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32e8469441068d50800000000000000
+      internalID: 6739075286497288765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 508
+        width: 264
+        height: 234
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cd378980203d340800000000000000
+      internalID: 4887252256567843906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 508
+        width: 264
+        height: 245
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fbf392ee8ef7b40800000000000000
+      internalID: 5440322984478752666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 508
+        width: 264
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab67efcce9a47770800000000000000
+      internalID: 8607691622377286573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 508
+        width: 264
+        height: 196
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae46f92180deadd0800000000000000
+      internalID: -2472809892206457173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 508
+        width: 209
+        height: 227
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147f4186a082010e0800000000000000
+      internalID: -2301295384425334975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 259
+        width: 228
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1376a4500f0c3f9f0800000000000000
+      internalID: -435792601811359951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 252
+        width: 264
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ff08b29ea214d40800000000000000
+      internalID: 5566777795352264494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 264
+        width: 237
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90089e94a91eaa770800000000000000
+      internalID: 8622952489335488521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 252
+        width: 221
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fb5dce4e4ea4a10800000000000000
+      internalID: 1894578265139822390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 252
+        width: 264
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ce8e637af9b1910800000000000000
+      internalID: 1809215215848975406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 252
+        width: 227
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdcde0865bb9ac60800000000000000
+      internalID: 7829995407364967862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 68
+        width: 225
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38e3aa430e68f6a0800000000000000
+      internalID: -6415256708773058499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 66
+        width: 264
+        height: 194
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab3b1efd57f76820800000000000000
+      internalID: 2911567667185531814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 72
+        width: 228
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a57dfd0847f0760800000000000000
+      internalID: 7426282407417305673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 71
+        width: 209
+        height: 189
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6817c35822b9dd8a0800000000000000
+      internalID: -6278691732918079098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 70
+        width: 264
+        height: 190
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3478cca06143315b0800000000000000
+      internalID: -5398914259011991741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 98
+        width: 227
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018a06d4aea05fe40800000000000000
+      internalID: 5689465705689294864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_0: -6758910110199927926
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_1: 8558707445787049432
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_10: 923644563546327082
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_100: -4686088172440774422
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_101: 5160729329546134956
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_102: -7651479673991279797
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_103: 5063799025751833856
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_104: 8045052731806090675
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_105: 1546026860254001578
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_106: 2610604335438021724
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_107: 2209828481047679125
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_108: 6241621438997134986
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_109: 5551046734913459671
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_11: 3235645321237285409
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_110: -3785149923437254208
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_111: -5888775966351290941
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_112: -6174796970600365868
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_113: 571296090726256835
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_114: 5804230456873607671
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_115: 996090825519280687
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_116: -5038223076715537253
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_117: -5958436434648369898
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_118: 413086373140604116
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_119: -7858101434301113322
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_12: -3149569827825217291
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_120: -3560810074479569591
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_121: 864252436896959782
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_122: 6507962766166348219
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_123: -3877313981728555392
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_124: -7713950007432320393
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_125: -4335823021298304156
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_126: 7517081921657869633
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_127: 768921755760235395
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_128: 1607451201707445860
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_129: -4223977538118968014
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_13: 214646538070837050
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_130: 6580550496567822213
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_131: 9029477785358639078
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_132: -1364821020812648810
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_133: 7331197859904807179
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_134: -4894088406491331185
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_135: -4244852742327377855
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_136: -664631116126103880
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_137: 1108137277726608384
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_138: -3914094706395076735
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_139: 7996203313893703811
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_14: -4357288865404151535
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_140: -5374051665768854775
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_141: 1489195075948753181
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_142: -1094795379570114142
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_143: 7733898655673779658
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_144: -1010366293137711229
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_15: 8535745481046557481
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_16: -7134101427047964448
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_17: 6694074712472115591
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_18: 6395388030224005467
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_19: 6564287058897082043
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_2: -1209445764405649529
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_20: -5358256379789307990
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_21: -2174827695197739818
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_22: 6793233932872602065
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_23: 6679215780286744545
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_24: -1233077602130821708
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_25: -7888461897412607479
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_26: 4673673298187499774
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_27: -2701654665186613268
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_28: -10489390145462407
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_29: 2182981741931095778
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_3: -2692953663021183654
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_30: -513002722060472190
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_31: -5735306483268788700
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_32: 3906163002455356366
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_33: -2490177769687401699
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_34: -6475732676031595887
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_35: 1127016070998878152
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_36: -7013688418738104683
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_37: 8986306927524132068
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_38: 6059429703185188237
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_39: 3168033643829314387
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_4: -3091270616989389586
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_40: -2109146383353278243
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_41: 7750906011652800459
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_42: -3591686350573233771
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_43: -1860360161953548848
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_44: -3890436591034604364
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_45: -6167021552943191881
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_46: -3068566769061129782
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_47: 1908567284400305732
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_48: -955919394632646240
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_49: -5368512287657545044
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_5: -1064220774963253626
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_50: 700231171949528258
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_51: -5994586771725090751
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_52: -3118284964461003523
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_53: -7449575672467691006
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_54: 1147238178427526254
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_55: -7330803950945621369
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_56: -6268495185918811407
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_57: -4334088837688986058
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_58: 8527749319117947996
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_59: 3896750924787846327
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_6: -1718386321756701743
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_60: -4680460928539488485
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_61: 6609421466951808816
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_62: -5501284050042263859
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_63: 2142127406770495532
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_64: -6160311635275760781
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_65: 8003132611957365391
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_66: 3243938431959087766
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_67: 8704893501819248538
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_68: -4265875200587834857
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_69: 3554718715701026464
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_7: -6009309950615131345
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_70: -350509085758082603
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_71: 4984848717870895252
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_72: 3936934695154870209
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_73: 692980469685625574
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_74: 8374941672624303541
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_75: 351950346267036456
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_76: -7609103027623596320
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_77: -5110795336037696408
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_78: -192514155055490668
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_79: 5453969997648608542
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_8: -5466992827285692830
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_80: -1158405414138196452
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_81: -3785331322047681221
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_82: 3902714205772812510
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_83: -7087628374976779236
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_84: 9133990249810222599
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_85: 7428766820759255922
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_86: -3054923352414496031
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_87: 1372200712499066265
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_88: 3820739869526356360
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_89: -4787217281540147578
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_9: 3386519227833410585
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_90: -2752253376576192963
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_91: -8562267004434941377
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_92: 4122608884027333892
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_93: 6832186237272628695
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_94: 1412429495008913055
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_95: 704742493371153586
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_96: -3415633545547503830
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_97: -5660515556343325901
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_98: 7667786068562313131
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_99: -4996382601664524260
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F01_R1_C1: 8950776551062988001
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F02_R1_C2: 5726645318689300716
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F03_R1_C3: -1477398209226793266
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F04_R1_C4: 5171959170608203484
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F05_R1_C5: -4409825911623124642
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F06_R1_C6: -6763145073897520453
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F07_R2_C1: -8876093462633641460
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F08_R2_C2: -5445963059670809730
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F09_R2_C3: -4327921872160461884
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F10_R2_C4: -3210085328408753974
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F11_R2_C5: -2503162790973875123
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F12_R2_C6: 6129523262827836543
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F13_R3_C1: 8668025374218363409
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F14_R3_C2: -8566147363430746486
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F15_R3_C3: 5559887711038013690
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F16_R3_C4: 6907891901969029030
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F17_R3_C5: 1515911633145766224
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F18_R3_C6: -7395497956102956055
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F19_R4_C1: 2697668616186699309
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F20_R4_C2: -47139718071876279
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F21_R4_C3: 3483998868198736814
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F22_R4_C4: 6687348290812363858
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F23_R4_C5: -7311856721179910861
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_F24_R4_C6: -2516924836500940381
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S01: -7479068224962769336
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S02: -8627348130416226475
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S03: 706199477084516863
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S04: 4641906598043782185
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S05: -6966631869938652954
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S06: -1389486890575455213
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S07: 6739075286497288765
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S08: 4887252256567843906
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S09: 5440322984478752666
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S10: 8607691622377286573
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S11: -2472809892206457173
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S12: -2301295384425334975
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S13: -435792601811359951
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S14: 5566777795352264494
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S15: 8622952489335488521
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S16: 1894578265139822390
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S17: 1809215215848975406
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S18: 7829995407364967862
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S19: -6415256708773058499
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S20: 2911567667185531814
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S21: 7426282407417305673
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S22: -6278691732918079098
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S23: -5398914259011991741
+      Projectiles_PlayerEnemyBoss_CleanVFX_Sheet_S24: 5689465705689294864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

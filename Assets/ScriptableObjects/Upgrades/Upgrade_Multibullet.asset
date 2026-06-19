@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2cb4e0760486614081a14ec1bbfaf89, type: 3}
+  m_Name: Upgrade_Multibullet
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.UpgradeDefinition
+  type: 3
+  displayName: Multibullet Upgrade
+  description: Side Shots
+  icon: {fileID: 21300000, guid: 003d9b85a7bd505468f8b1a7e848526f, type: 3}
+  pickupIcon: {fileID: 21300000, guid: 5584c8b1eb093d246982e9754dee5978, type: 3}
+  inventoryIcon: {fileID: 21300000, guid: 003d9b85a7bd505468f8b1a7e848526f, type: 3}
+  pickupColor: {r: 0.6, g: 1, b: 0.35, a: 1}
+  maxEffectiveStacks: 5
+  floatingText: Side Shots
+  collectClip: {fileID: 0}

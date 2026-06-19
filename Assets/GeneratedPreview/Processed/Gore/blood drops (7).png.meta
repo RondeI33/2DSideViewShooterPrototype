@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: fadd0a63ad2d25a4da2e593647085835
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3297464413269445833
+    second: blood drops (7)_0
+  - first:
+      213: -6542015250788165755
+    second: blood drops (7)_1
+  - first:
+      213: 1344851307938689653
+    second: blood drops (7)_2
+  - first:
+      213: 5203589467983807806
+    second: blood drops (7)_3
+  - first:
+      213: 5581785845448395417
+    second: blood drops (7)_4
+  - first:
+      213: -2522476582367461044
+    second: blood drops (7)_5
+  - first:
+      213: 544891832777097735
+    second: blood drops (7)_6
+  - first:
+      213: -129007807934721824
+    second: blood drops (7)_7
+  - first:
+      213: 5829175537128166419
+    second: blood drops (7)_8
+  - first:
+      213: 386657663375894311
+    second: blood drops (7)_9
+  - first:
+      213: 568322271541122597
+    second: blood drops (7)_10
+  - first:
+      213: -6812421467048493596
+    second: blood drops (7)_11
+  - first:
+      213: -3926391455902715798
+    second: blood drops (7)_12
+  - first:
+      213: 7519328666679174535
+    second: blood drops (7)_13
+  - first:
+      213: -9038705018938086924
+    second: blood drops (7)_14
+  - first:
+      213: -8889013094677218145
+    second: blood drops (7)_15
+  - first:
+      213: -7887398828234984230
+    second: blood drops (7)_16
+  - first:
+      213: -3617929974346714015
+    second: blood drops (7)_17
+  - first:
+      213: -5216777557219732582
+    second: blood drops (7)_18
+  - first:
+      213: 6240941551457925333
+    second: blood drops (7)_19
+  - first:
+      213: 4182678592306346933
+    second: blood drops (7)_20
+  - first:
+      213: -4104407218083780481
+    second: blood drops (7)_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blood drops (7)_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 117
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733359b369d0d32d0800000000000000
+      internalID: -3297464413269445833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 132
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587559d5ac71635a0800000000000000
+      internalID: -6542015250788165755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 109
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572b765a32fd9a210800000000000000
+      internalID: 1344851307938689653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_3
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 51
+        width: 19
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3583242d0dd63840800000000000000
+      internalID: 5203589467983807806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 114
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a414227ac767d40800000000000000
+      internalID: 5581785845448395417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_5
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c410fb9b9ec5efcd0800000000000000
+      internalID: -2522476582367461044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_6
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 102
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702c0b52c38df8700800000000000000
+      internalID: 544891832777097735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 98
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e09cca051ca53ef0800000000000000
+      internalID: -129007807934721824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_8
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 51
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314dbe7444465e050800000000000000
+      internalID: 5829175537128166419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_9
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 82
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727e333a81fad5500800000000000000
+      internalID: 386657663375894311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 76
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526d629481613e700800000000000000
+      internalID: 568322271541122597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 87
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed345cf4ca6571a0800000000000000
+      internalID: -6812421467048493596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_12
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 75
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a603ac516c7a289c0800000000000000
+      internalID: -3926391455902715798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_13
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 65
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785e2de45950a5860800000000000000
+      internalID: 7519328666679174535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 58
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9a7a4aca1109280800000000000000
+      internalID: -9038705018938086924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_15
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 69
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cf7f7bfa1e3a480800000000000000
+      internalID: -8889013094677218145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_16
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 46
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4b8311e845a8290800000000000000
+      internalID: -7887398828234984230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_17
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 43
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16473d06bd78acdc0800000000000000
+      internalID: -3617929974346714015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 43
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9310bd83784a97b0800000000000000
+      internalID: -5216777557219732582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_19
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 52
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8ff9e66474c9650800000000000000
+      internalID: 6240941551457925333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 43
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbfc08d40cdb0a30800000000000000
+      internalID: 4182678592306346933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood drops (7)_21
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 44
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78219891673a07c0800000000000000
+      internalID: -4104407218083780481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blood drops (7)_0: -3297464413269445833
+      blood drops (7)_1: -6542015250788165755
+      blood drops (7)_10: 568322271541122597
+      blood drops (7)_11: -6812421467048493596
+      blood drops (7)_12: -3926391455902715798
+      blood drops (7)_13: 7519328666679174535
+      blood drops (7)_14: -9038705018938086924
+      blood drops (7)_15: -8889013094677218145
+      blood drops (7)_16: -7887398828234984230
+      blood drops (7)_17: -3617929974346714015
+      blood drops (7)_18: -5216777557219732582
+      blood drops (7)_19: 6240941551457925333
+      blood drops (7)_2: 1344851307938689653
+      blood drops (7)_20: 4182678592306346933
+      blood drops (7)_21: -4104407218083780481
+      blood drops (7)_3: 5203589467983807806
+      blood drops (7)_4: 5581785845448395417
+      blood drops (7)_5: -2522476582367461044
+      blood drops (7)_6: 544891832777097735
+      blood drops (7)_7: -129007807934721824
+      blood drops (7)_8: 5829175537128166419
+      blood drops (7)_9: 386657663375894311
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

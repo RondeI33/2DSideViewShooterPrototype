@@ -1,0 +1,1090 @@
+fileFormatVersion: 2
+guid: 5cbb8a8bb5b9d6749b99785d7c39f4c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4718329088606939320
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_0
+  - first:
+      213: 4648420973402393575
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_1
+  - first:
+      213: -3217099910794920427
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_2
+  - first:
+      213: -3147647633381666957
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_3
+  - first:
+      213: -203570902149207066
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_4
+  - first:
+      213: 3877422206837709361
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_5
+  - first:
+      213: 2781294150297176237
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_6
+  - first:
+      213: -3637432398200347607
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_7
+  - first:
+      213: -8829463190731035664
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_8
+  - first:
+      213: 1283344188507993946
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_9
+  - first:
+      213: 8905366539126327683
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_10
+  - first:
+      213: -6684671618880464708
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_11
+  - first:
+      213: 2515557608621906960
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_12
+  - first:
+      213: -5917218347353982205
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_13
+  - first:
+      213: 6983777763647053214
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_14
+  - first:
+      213: -7243836468466946582
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_15
+  - first:
+      213: -5739039355344269713
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_16
+  - first:
+      213: -5471110461596834250
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_17
+  - first:
+      213: 4924920200021749778
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_18
+  - first:
+      213: 8802837823677420855
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_19
+  - first:
+      213: 889949378684441589
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_20
+  - first:
+      213: -692847284546494634
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_21
+  - first:
+      213: -4138128481242819553
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_22
+  - first:
+      213: 8614808852371033557
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_23
+  - first:
+      213: -7212700243452600697
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_24
+  - first:
+      213: 2527368845216043007
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_25
+  - first:
+      213: -4868206610459252041
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_26
+  - first:
+      213: -5867384898318444584
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_27
+  - first:
+      213: 8482341879168479945
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_28
+  - first:
+      213: -2961329175871794942
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_29
+  - first:
+      213: 3976459518522807580
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_30
+  - first:
+      213: -8308128122836270079
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_31
+  - first:
+      213: 7024882289947285130
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_32
+  - first:
+      213: 18404910576827389
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_33
+  - first:
+      213: 2337325978360730826
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_34
+  - first:
+      213: 7491703690520130648
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_35
+  - first:
+      213: -5516313050026979566
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_36
+  - first:
+      213: -2521840318690273407
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_37
+  - first:
+      213: 5238472358339612622
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_38
+  - first:
+      213: 6301159136828960382
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_39
+  - first:
+      213: -6846235959830975899
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_40
+  - first:
+      213: -7603240195222929662
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_41
+  - first:
+      213: -9151147268664101589
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_42
+  - first:
+      213: 7530167851432463145
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_43
+  - first:
+      213: -4646885365908805337
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_44
+  - first:
+      213: -5203942452863710088
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_45
+  - first:
+      213: -1002510873588250584
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_46
+  - first:
+      213: 2583948892646403269
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_47
+  - first:
+      213: -7957045033582189763
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_48
+  - first:
+      213: -8313881226810412111
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_49
+  - first:
+      213: -721929379775167230
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_50
+  - first:
+      213: -5588849312997024809
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_51
+  - first:
+      213: -1262950214829857558
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_52
+  - first:
+      213: -5230318641862580336
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_53
+  - first:
+      213: -1735005360658539961
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_54
+  - first:
+      213: 8133197405010464962
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_55
+  - first:
+      213: 6931029414220755126
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_56
+  - first:
+      213: 7116190981914592630
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_57
+  - first:
+      213: 7527920862886274265
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_58
+  - first:
+      213: 1778513995125833406
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_59
+  - first:
+      213: -2050865566839718095
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F01_R1_C1
+  - first:
+      213: 95874287648137656
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F02_R1_C2
+  - first:
+      213: -5510850409806028838
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F03_R1_C3
+  - first:
+      213: 6586206519823104276
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F04_R1_C4
+  - first:
+      213: -8716620591613197870
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F05_R1_C5
+  - first:
+      213: -5864304373165277698
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F06_R1_C6
+  - first:
+      213: -9090586623529646247
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F07_R2_C1
+  - first:
+      213: -4437116394982091693
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F08_R2_C2
+  - first:
+      213: -3748174628741150709
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F09_R2_C3
+  - first:
+      213: -4296113729373484476
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F10_R2_C4
+  - first:
+      213: -3922287041975043552
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F11_R2_C5
+  - first:
+      213: -8960723771973514855
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F12_R2_C6
+  - first:
+      213: 3355176338460985126
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F13_R3_C1
+  - first:
+      213: -5135776246235286341
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F14_R3_C2
+  - first:
+      213: -156878015807707852
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F15_R3_C3
+  - first:
+      213: 7761521229699916806
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F16_R3_C4
+  - first:
+      213: 2401163674896558132
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F17_R3_C5
+  - first:
+      213: -8844312463062395063
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F18_R3_C6
+  - first:
+      213: -8738204493787924409
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F19_R4_C1
+  - first:
+      213: 5756746997619501240
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F20_R4_C2
+  - first:
+      213: 7097352810458112319
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F21_R4_C3
+  - first:
+      213: 1886336834517258547
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F22_R4_C4
+  - first:
+      213: -5047999543860471093
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F23_R4_C5
+  - first:
+      213: 8099430181196972077
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F24_R4_C6
+  - first:
+      213: -8215408599664167675
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S01
+  - first:
+      213: -4984759619224957619
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S02
+  - first:
+      213: 1470196519562645019
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S03
+  - first:
+      213: -5061882744797228151
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S04
+  - first:
+      213: 8862708079918456097
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S05
+  - first:
+      213: 1371469168500323683
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S06
+  - first:
+      213: 161186312007030996
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S07
+  - first:
+      213: -8469998846269857186
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S08
+  - first:
+      213: 1665811003705799857
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S09
+  - first:
+      213: 3855434577328512939
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S10
+  - first:
+      213: 8315582692095950499
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S11
+  - first:
+      213: -1783242911117463325
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S12
+  - first:
+      213: 6495878106659266185
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S13
+  - first:
+      213: -523870236157024192
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S14
+  - first:
+      213: 1557850637406481497
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S15
+  - first:
+      213: -3432977970201726762
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S16
+  - first:
+      213: 1909666602131867068
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S17
+  - first:
+      213: -6862317987946179805
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S18
+  - first:
+      213: 6609448946102377540
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S19
+  - first:
+      213: -680756969045782210
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S20
+  - first:
+      213: -2380262364310123669
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S21
+  - first:
+      213: -710018859656655230
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S22
+  - first:
+      213: -986235003691938127
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S23
+  - first:
+      213: 5460209177553281837
+    second: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 764
+        width: 147
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505f35cd7610dfd80800000000000000
+      internalID: -8215408599664167675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 764
+        width: 145
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d8265698392dab0800000000000000
+      internalID: -4984759619224957619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 812
+        width: 146
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e0c82f1ff276410800000000000000
+      internalID: 1470196519562645019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 764
+        width: 143
+        height: 199
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9839ead667490c9b0800000000000000
+      internalID: -5061882744797228151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 764
+        width: 170
+        height: 197
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d1683ca0aaefa70800000000000000
+      internalID: 8862708079918456097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 811
+        width: 160
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365bcd041ff680310800000000000000
+      internalID: 1371469168500323683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 508
+        width: 165
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d895d5c816ac3200800000000000000
+      internalID: 161186312007030996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 508
+        width: 173
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52ed10ece4847a80800000000000000
+      internalID: -8469998846269857186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 508
+        width: 172
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b432d238462e1710800000000000000
+      internalID: 1665811003705799857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 508
+        width: 207
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf9c643251418530800000000000000
+      internalID: 3855434577328512939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 508
+        width: 213
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aef3ce8662e66370800000000000000
+      internalID: 8315582692095950499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 508
+        width: 194
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e03c963506a047e0800000000000000
+      internalID: -1783242911117463325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 259
+        width: 146
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e99aba8bef52a50800000000000000
+      internalID: 6495878106659266185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 259
+        width: 151
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048e579bbc6dab8f0800000000000000
+      internalID: -523870236157024192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 260
+        width: 149
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95caabf96e89e9510800000000000000
+      internalID: 1557850637406481497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 261
+        width: 136
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0726c89bc9b50d0800000000000000
+      internalID: -3432977970201726762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 261
+        width: 141
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb54f7328af708a10800000000000000
+      internalID: 1909666602131867068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 258
+        width: 183
+        height: 258
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323d1b8e52624c0a0800000000000000
+      internalID: -6862317987946179805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 65
+        width: 180
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c13815cca79bb50800000000000000
+      internalID: 6609448946102377540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 67
+        width: 196
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3197a9b4277d86f0800000000000000
+      internalID: -680756969045782210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 65
+        width: 155
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b4017adfb97fed0800000000000000
+      internalID: -2380262364310123669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 60
+        width: 158
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e4656eb918526f0800000000000000
+      internalID: -710018859656655230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 56
+        width: 179
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bec2eb4d703052f0800000000000000
+      internalID: -986235003691938127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 58
+        width: 153
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23246b415f86cb40800000000000000
+      internalID: 5460209177553281837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_0: 4718329088606939320
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_1: 4648420973402393575
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_10: 8905366539126327683
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_11: -6684671618880464708
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_12: 2515557608621906960
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_13: -5917218347353982205
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_14: 6983777763647053214
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_15: -7243836468466946582
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_16: -5739039355344269713
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_17: -5471110461596834250
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_18: 4924920200021749778
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_19: 8802837823677420855
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_2: -3217099910794920427
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_20: 889949378684441589
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_21: -692847284546494634
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_22: -4138128481242819553
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_23: 8614808852371033557
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_24: -7212700243452600697
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_25: 2527368845216043007
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_26: -4868206610459252041
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_27: -5867384898318444584
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_28: 8482341879168479945
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_29: -2961329175871794942
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_3: -3147647633381666957
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_30: 3976459518522807580
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_31: -8308128122836270079
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_32: 7024882289947285130
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_33: 18404910576827389
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_34: 2337325978360730826
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_35: 7491703690520130648
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_36: -5516313050026979566
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_37: -2521840318690273407
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_38: 5238472358339612622
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_39: 6301159136828960382
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_4: -203570902149207066
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_40: -6846235959830975899
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_41: -7603240195222929662
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_42: -9151147268664101589
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_43: 7530167851432463145
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_44: -4646885365908805337
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_45: -5203942452863710088
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_46: -1002510873588250584
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_47: 2583948892646403269
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_48: -7957045033582189763
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_49: -8313881226810412111
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_5: 3877422206837709361
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_50: -721929379775167230
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_51: -5588849312997024809
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_52: -1262950214829857558
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_53: -5230318641862580336
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_54: -1735005360658539961
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_55: 8133197405010464962
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_56: 6931029414220755126
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_57: 7116190981914592630
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_58: 7527920862886274265
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_59: 1778513995125833406
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_6: 2781294150297176237
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_7: -3637432398200347607
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_8: -8829463190731035664
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_9: 1283344188507993946
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F01_R1_C1: -2050865566839718095
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F02_R1_C2: 95874287648137656
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F03_R1_C3: -5510850409806028838
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F04_R1_C4: 6586206519823104276
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F05_R1_C5: -8716620591613197870
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F06_R1_C6: -5864304373165277698
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F07_R2_C1: -9090586623529646247
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F08_R2_C2: -4437116394982091693
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F09_R2_C3: -3748174628741150709
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F10_R2_C4: -4296113729373484476
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F11_R2_C5: -3922287041975043552
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F12_R2_C6: -8960723771973514855
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F13_R3_C1: 3355176338460985126
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F14_R3_C2: -5135776246235286341
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F15_R3_C3: -156878015807707852
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F16_R3_C4: 7761521229699916806
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F17_R3_C5: 2401163674896558132
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F18_R3_C6: -8844312463062395063
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F19_R4_C1: -8738204493787924409
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F20_R4_C2: 5756746997619501240
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F21_R4_C3: 7097352810458112319
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F22_R4_C4: 1886336834517258547
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F23_R4_C5: -5047999543860471093
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_F24_R4_C6: 8099430181196972077
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S01: -8215408599664167675
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S02: -4984759619224957619
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S03: 1470196519562645019
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S04: -5061882744797228151
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S05: 8862708079918456097
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S06: 1371469168500323683
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S07: 161186312007030996
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S08: -8469998846269857186
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S09: 1665811003705799857
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S10: 3855434577328512939
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S11: 8315582692095950499
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S12: -1783242911117463325
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S13: 6495878106659266185
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S14: -523870236157024192
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S15: 1557850637406481497
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S16: -3432977970201726762
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S17: 1909666602131867068
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S18: -6862317987946179805
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S19: 6609448946102377540
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S20: -680756969045782210
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S21: -2380262364310123669
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S22: -710018859656655230
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S23: -986235003691938127
+      Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet_S24: 5460209177553281837
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

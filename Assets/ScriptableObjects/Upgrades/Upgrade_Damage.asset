@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2cb4e0760486614081a14ec1bbfaf89, type: 3}
+  m_Name: Upgrade_Damage
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.UpgradeDefinition
+  type: 0
+  displayName: Damage Upgrade
+  description: Damage Up
+  icon: {fileID: 21300000, guid: bc1296b6090ea1242907bdcc8f190421, type: 3}
+  pickupIcon: {fileID: 21300000, guid: f94d6a9c017ae044c963db30fd7cfffa, type: 3}
+  inventoryIcon: {fileID: 21300000, guid: bc1296b6090ea1242907bdcc8f190421, type: 3}
+  pickupColor: {r: 1, g: 0.22, b: 0.18, a: 1}
+  maxEffectiveStacks: 8
+  floatingText: Damage Up
+  collectClip: {fileID: 0}

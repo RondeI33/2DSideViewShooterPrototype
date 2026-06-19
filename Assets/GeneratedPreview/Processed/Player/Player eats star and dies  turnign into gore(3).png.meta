@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 9a9e9e72a57e5844a9dc07f6431bb4be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 550357389802997585
+    second: Player eats star and dies  turnign into gore(3)_0
+  - first:
+      213: 2650110142437892371
+    second: Player eats star and dies  turnign into gore(3)_1
+  - first:
+      213: 5149623809605116773
+    second: Player eats star and dies  turnign into gore(3)_2
+  - first:
+      213: -4472530482984406750
+    second: Player eats star and dies  turnign into gore(3)_3
+  - first:
+      213: 8250408346932173865
+    second: Player eats star and dies  turnign into gore(3)_4
+  - first:
+      213: 6213298707437740060
+    second: Player eats star and dies  turnign into gore(3)_5
+  - first:
+      213: 6117744351425348449
+    second: Player eats star and dies  turnign into gore(3)_6
+  - first:
+      213: -2328703017185918109
+    second: Player eats star and dies  turnign into gore(3)_7
+  - first:
+      213: 8482235010539570470
+    second: Player eats star and dies  turnign into gore(3)_8
+  - first:
+      213: 6221349350600318475
+    second: Player eats star and dies  turnign into gore(3)_9
+  - first:
+      213: 8365560640538309811
+    second: Player eats star and dies  turnign into gore(3)_10
+  - first:
+      213: 3737612741375369843
+    second: Player eats star and dies  turnign into gore(3)_11
+  - first:
+      213: -696826994360335112
+    second: Player eats star and dies  turnign into gore(3)_12
+  - first:
+      213: 6917453097859449287
+    second: Player eats star and dies  turnign into gore(3)_13
+  - first:
+      213: -2277377777832881841
+    second: Player eats star and dies  turnign into gore(3)_14
+  - first:
+      213: 1537011198838054529
+    second: Player eats star and dies  turnign into gore(3)_15
+  - first:
+      213: -6856314246395149117
+    second: Player eats star and dies  turnign into gore(3)_16
+  - first:
+      213: 4252029006876411558
+    second: Player eats star and dies  turnign into gore(3)_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 188
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15708be412343a700800000000000000
+      internalID: 550357389802997585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 62
+        width: 134
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311aba7322517c420800000000000000
+      internalID: 2650110142437892371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 196
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563286a2293277740800000000000000
+      internalID: 5149623809605116773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_3
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 201
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221bb92e8316ee1c0800000000000000
+      internalID: -4472530482984406750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_4
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 181
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c5fc2dda65f7270800000000000000
+      internalID: 8250408346932173865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 163
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10683441421a3650800000000000000
+      internalID: 6213298707437740060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_6
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 174
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1634c5d031896e450800000000000000
+      internalID: 6117744351425348449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_7
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 148
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363c041a1f8ceafd0800000000000000
+      internalID: -2328703017185918109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_8
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 151
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625c7902dc3f6b570800000000000000
+      internalID: 8482235010539570470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 119
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e9322b54ca65650800000000000000
+      internalID: 6221349350600318475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_10
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 129
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b476467411781470800000000000000
+      internalID: 8365560640538309811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_11
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 119
+        width: 34
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37227ad4cfaaed330800000000000000
+      internalID: 3737612741375369843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 97
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4cf336a8f5456f0800000000000000
+      internalID: -696826994360335112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_13
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1865831fabfff50800000000000000
+      internalID: 6917453097859449287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_14
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 75
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4117e42af02560e0800000000000000
+      internalID: -2277377777832881841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 69
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e1a8aba8f845510800000000000000
+      internalID: 1537011198838054529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_16
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4ca2be48a79d0a0800000000000000
+      internalID: -6856314246395149117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player eats star and dies  turnign into gore(3)_17
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 77
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a686818add320b30800000000000000
+      internalID: 4252029006876411558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player eats star and dies  turnign into gore(3)_0: 550357389802997585
+      Player eats star and dies  turnign into gore(3)_1: 2650110142437892371
+      Player eats star and dies  turnign into gore(3)_10: 8365560640538309811
+      Player eats star and dies  turnign into gore(3)_11: 3737612741375369843
+      Player eats star and dies  turnign into gore(3)_12: -696826994360335112
+      Player eats star and dies  turnign into gore(3)_13: 6917453097859449287
+      Player eats star and dies  turnign into gore(3)_14: -2277377777832881841
+      Player eats star and dies  turnign into gore(3)_15: 1537011198838054529
+      Player eats star and dies  turnign into gore(3)_16: -6856314246395149117
+      Player eats star and dies  turnign into gore(3)_17: 4252029006876411558
+      Player eats star and dies  turnign into gore(3)_2: 5149623809605116773
+      Player eats star and dies  turnign into gore(3)_3: -4472530482984406750
+      Player eats star and dies  turnign into gore(3)_4: 8250408346932173865
+      Player eats star and dies  turnign into gore(3)_5: 6213298707437740060
+      Player eats star and dies  turnign into gore(3)_6: 6117744351425348449
+      Player eats star and dies  turnign into gore(3)_7: -2328703017185918109
+      Player eats star and dies  turnign into gore(3)_8: 8482235010539570470
+      Player eats star and dies  turnign into gore(3)_9: 6221349350600318475
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

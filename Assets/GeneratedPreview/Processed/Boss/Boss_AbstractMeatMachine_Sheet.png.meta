@@ -1,0 +1,1286 @@
+fileFormatVersion: 2
+guid: 9ef8b1c2ad2d98443917ed1994adcea8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4766280437016649108
+    second: Boss_AbstractMeatMachine_Sheet_0
+  - first:
+      213: 6568214483818035658
+    second: Boss_AbstractMeatMachine_Sheet_1
+  - first:
+      213: 7370677975674679783
+    second: Boss_AbstractMeatMachine_Sheet_2
+  - first:
+      213: 1873706897853741541
+    second: Boss_AbstractMeatMachine_Sheet_3
+  - first:
+      213: 2269451418801028864
+    second: Boss_AbstractMeatMachine_Sheet_4
+  - first:
+      213: 3120342680796395690
+    second: Boss_AbstractMeatMachine_Sheet_5
+  - first:
+      213: -1499063615132859917
+    second: Boss_AbstractMeatMachine_Sheet_6
+  - first:
+      213: 5778412675523179695
+    second: Boss_AbstractMeatMachine_Sheet_7
+  - first:
+      213: -1245678510180569842
+    second: Boss_AbstractMeatMachine_Sheet_8
+  - first:
+      213: -6417351703460921228
+    second: Boss_AbstractMeatMachine_Sheet_9
+  - first:
+      213: 6395245308191504526
+    second: Boss_AbstractMeatMachine_Sheet_10
+  - first:
+      213: 183676065436290612
+    second: Boss_AbstractMeatMachine_Sheet_11
+  - first:
+      213: -1263154174074018205
+    second: Boss_AbstractMeatMachine_Sheet_12
+  - first:
+      213: 6628709026096305213
+    second: Boss_AbstractMeatMachine_Sheet_13
+  - first:
+      213: -5341875058069400183
+    second: Boss_AbstractMeatMachine_Sheet_14
+  - first:
+      213: -8139262964562750560
+    second: Boss_AbstractMeatMachine_Sheet_15
+  - first:
+      213: 4680173567589535517
+    second: Boss_AbstractMeatMachine_Sheet_16
+  - first:
+      213: 114744744382629320
+    second: Boss_AbstractMeatMachine_Sheet_17
+  - first:
+      213: -2897280006861691715
+    second: Boss_AbstractMeatMachine_Sheet_18
+  - first:
+      213: 683807451668475175
+    second: Boss_AbstractMeatMachine_Sheet_19
+  - first:
+      213: -8312306033722601220
+    second: Boss_AbstractMeatMachine_Sheet_20
+  - first:
+      213: 2573289916027504429
+    second: Boss_AbstractMeatMachine_Sheet_21
+  - first:
+      213: -5814705331514887465
+    second: Boss_AbstractMeatMachine_Sheet_22
+  - first:
+      213: -3571439226996972303
+    second: Boss_AbstractMeatMachine_Sheet_23
+  - first:
+      213: 6513266135817725559
+    second: Boss_AbstractMeatMachine_Sheet_24
+  - first:
+      213: 6370087732675993066
+    second: Boss_AbstractMeatMachine_Sheet_25
+  - first:
+      213: -3336649734761318499
+    second: Boss_AbstractMeatMachine_Sheet_26
+  - first:
+      213: 2091802569943636763
+    second: Boss_AbstractMeatMachine_Sheet_27
+  - first:
+      213: -1315574156775768590
+    second: Boss_AbstractMeatMachine_Sheet_28
+  - first:
+      213: -5268206647661002591
+    second: Boss_AbstractMeatMachine_Sheet_29
+  - first:
+      213: 2285324289665474294
+    second: Boss_AbstractMeatMachine_Sheet_30
+  - first:
+      213: 5744650181982522401
+    second: Boss_AbstractMeatMachine_Sheet_F01_R1_C1
+  - first:
+      213: 1300321850560154876
+    second: Boss_AbstractMeatMachine_Sheet_F02_R1_C2
+  - first:
+      213: 3197965382727470969
+    second: Boss_AbstractMeatMachine_Sheet_F03_R1_C3
+  - first:
+      213: 2127358227209928407
+    second: Boss_AbstractMeatMachine_Sheet_F04_R1_C4
+  - first:
+      213: 8755716595567852307
+    second: Boss_AbstractMeatMachine_Sheet_F05_R1_C5
+  - first:
+      213: -2024782335535103557
+    second: Boss_AbstractMeatMachine_Sheet_F06_R1_C6
+  - first:
+      213: 5620243061961155298
+    second: Boss_AbstractMeatMachine_Sheet_F07_R2_C1
+  - first:
+      213: -6678614911071714441
+    second: Boss_AbstractMeatMachine_Sheet_F08_R2_C2
+  - first:
+      213: 8852546343353452644
+    second: Boss_AbstractMeatMachine_Sheet_F09_R2_C3
+  - first:
+      213: -8412503612902823941
+    second: Boss_AbstractMeatMachine_Sheet_F10_R2_C4
+  - first:
+      213: 1104600762793022045
+    second: Boss_AbstractMeatMachine_Sheet_F11_R2_C5
+  - first:
+      213: 1015164827196380647
+    second: Boss_AbstractMeatMachine_Sheet_F12_R2_C6
+  - first:
+      213: -4798462310913060113
+    second: Boss_AbstractMeatMachine_Sheet_F13_R3_C1
+  - first:
+      213: -6539748190766579843
+    second: Boss_AbstractMeatMachine_Sheet_F14_R3_C2
+  - first:
+      213: 2188249833244857960
+    second: Boss_AbstractMeatMachine_Sheet_F15_R3_C3
+  - first:
+      213: 5432409197675839027
+    second: Boss_AbstractMeatMachine_Sheet_F16_R3_C4
+  - first:
+      213: 7039760653476538046
+    second: Boss_AbstractMeatMachine_Sheet_F17_R3_C5
+  - first:
+      213: 6816797034820678347
+    second: Boss_AbstractMeatMachine_Sheet_F18_R3_C6
+  - first:
+      213: -2527943709980944433
+    second: Boss_AbstractMeatMachine_Sheet_F19_R4_C1
+  - first:
+      213: 1964633381940153781
+    second: Boss_AbstractMeatMachine_Sheet_F20_R4_C2
+  - first:
+      213: 6775915099571262463
+    second: Boss_AbstractMeatMachine_Sheet_F21_R4_C3
+  - first:
+      213: 8818609981409274532
+    second: Boss_AbstractMeatMachine_Sheet_F22_R4_C4
+  - first:
+      213: 7121105987650540937
+    second: Boss_AbstractMeatMachine_Sheet_F23_R4_C5
+  - first:
+      213: 6042123085023004357
+    second: Boss_AbstractMeatMachine_Sheet_F24_R4_C6
+  - first:
+      213: -4333298571576925443
+    second: Boss_AbstractMeatMachine_Sheet_S01
+  - first:
+      213: -2574673392005117649
+    second: Boss_AbstractMeatMachine_Sheet_S02
+  - first:
+      213: -6927073918786841623
+    second: Boss_AbstractMeatMachine_Sheet_S03
+  - first:
+      213: -5040484204757664676
+    second: Boss_AbstractMeatMachine_Sheet_S04
+  - first:
+      213: -4795004306126786002
+    second: Boss_AbstractMeatMachine_Sheet_S05
+  - first:
+      213: -2127036621628092354
+    second: Boss_AbstractMeatMachine_Sheet_S06
+  - first:
+      213: -5909857998796672997
+    second: Boss_AbstractMeatMachine_Sheet_S07
+  - first:
+      213: -8325341168750982540
+    second: Boss_AbstractMeatMachine_Sheet_S08
+  - first:
+      213: -7617510017078492890
+    second: Boss_AbstractMeatMachine_Sheet_S09
+  - first:
+      213: -3532354732344014884
+    second: Boss_AbstractMeatMachine_Sheet_S10
+  - first:
+      213: -3667683764753746474
+    second: Boss_AbstractMeatMachine_Sheet_S11
+  - first:
+      213: 5910756253102661723
+    second: Boss_AbstractMeatMachine_Sheet_S12
+  - first:
+      213: -9018240785951539981
+    second: Boss_AbstractMeatMachine_Sheet_S13
+  - first:
+      213: -2790062850323033033
+    second: Boss_AbstractMeatMachine_Sheet_S14
+  - first:
+      213: -2016027530196493889
+    second: Boss_AbstractMeatMachine_Sheet_S15
+  - first:
+      213: -350758210119615102
+    second: Boss_AbstractMeatMachine_Sheet_S16
+  - first:
+      213: -2102390651643018440
+    second: Boss_AbstractMeatMachine_Sheet_S17
+  - first:
+      213: -7079423462306119600
+    second: Boss_AbstractMeatMachine_Sheet_S18
+  - first:
+      213: -4328622319627127469
+    second: Boss_AbstractMeatMachine_Sheet_S19
+  - first:
+      213: 6919906537912957403
+    second: Boss_AbstractMeatMachine_Sheet_S20
+  - first:
+      213: -1533284578112466468
+    second: Boss_AbstractMeatMachine_Sheet_S21
+  - first:
+      213: -8853180879359779764
+    second: Boss_AbstractMeatMachine_Sheet_S22
+  - first:
+      213: 3026880369227441558
+    second: Boss_AbstractMeatMachine_Sheet_S23
+  - first:
+      213: -3009279876915683390
+    second: Boss_AbstractMeatMachine_Sheet_S24
+  - first:
+      213: 5515551989438964057
+    second: Boss_AbstractMeatMachine_Sheet_S25
+  - first:
+      213: 388543159037198061
+    second: Boss_AbstractMeatMachine_Sheet_S26
+  - first:
+      213: 2764916472532237178
+    second: Boss_AbstractMeatMachine_Sheet_S27
+  - first:
+      213: -257183933677649844
+    second: Boss_AbstractMeatMachine_Sheet_S28
+  - first:
+      213: 2590838929021252515
+    second: Boss_AbstractMeatMachine_Sheet_S29
+  - first:
+      213: -2879622502904897518
+    second: Boss_AbstractMeatMachine_Sheet_S30
+  - first:
+      213: 3716355432063581109
+    second: Boss_AbstractMeatMachine_Sheet_S31
+  - first:
+      213: 6650901784526739879
+    second: Boss_AbstractMeatMachine_Sheet_S32
+  - first:
+      213: 37141304634631892
+    second: Boss_AbstractMeatMachine_Sheet_S33
+  - first:
+      213: 7983190216843492274
+    second: Boss_AbstractMeatMachine_Sheet_S34
+  - first:
+      213: -1484504809144347682
+    second: Boss_AbstractMeatMachine_Sheet_S35
+  - first:
+      213: 8492623170387462416
+    second: Boss_AbstractMeatMachine_Sheet_S36
+  - first:
+      213: -8321557765805182581
+    second: Boss_AbstractMeatMachine_Sheet_S37
+  - first:
+      213: 3896177201556995979
+    second: Boss_AbstractMeatMachine_Sheet_S38
+  - first:
+      213: 3177793076067290436
+    second: Boss_AbstractMeatMachine_Sheet_S39
+  - first:
+      213: 8025602126965830471
+    second: Boss_AbstractMeatMachine_Sheet_S40
+  - first:
+      213: -5781070523198409140
+    second: Boss_AbstractMeatMachine_Sheet_S41
+  - first:
+      213: -8956811433873745547
+    second: Boss_AbstractMeatMachine_Sheet_S42
+  - first:
+      213: 6674242428402688422
+    second: Boss_AbstractMeatMachine_Sheet_S43
+  - first:
+      213: -7681699200183574752
+    second: Boss_AbstractMeatMachine_Sheet_S44
+  - first:
+      213: 6195237330665605817
+    second: Boss_AbstractMeatMachine_Sheet_S45
+  - first:
+      213: 684915121705694924
+    second: Boss_AbstractMeatMachine_Sheet_S46
+  - first:
+      213: 4130184268731524175
+    second: Boss_AbstractMeatMachine_Sheet_S47
+  - first:
+      213: -8604318556368990930
+    second: Boss_AbstractMeatMachine_Sheet_S48
+  - first:
+      213: -6892726631711253112
+    second: Boss_AbstractMeatMachine_Sheet_S49
+  - first:
+      213: -6345621040138027701
+    second: Boss_AbstractMeatMachine_Sheet_S50
+  - first:
+      213: -4841648139339601508
+    second: Boss_AbstractMeatMachine_Sheet_S51
+  - first:
+      213: 2942333681018103149
+    second: Boss_AbstractMeatMachine_Sheet_S52
+  - first:
+      213: 6271972740614105888
+    second: Boss_AbstractMeatMachine_Sheet_S53
+  - first:
+      213: 5933220941612047655
+    second: Boss_AbstractMeatMachine_Sheet_S54
+  - first:
+      213: 1925845429702850451
+    second: Boss_AbstractMeatMachine_Sheet_S55
+  - first:
+      213: -4894146034641181612
+    second: Boss_AbstractMeatMachine_Sheet_S56
+  - first:
+      213: -891169346407841365
+    second: Boss_AbstractMeatMachine_Sheet_S57
+  - first:
+      213: 2729783442788122097
+    second: Boss_AbstractMeatMachine_Sheet_S58
+  - first:
+      213: -3371800226821564794
+    second: Boss_AbstractMeatMachine_Sheet_S59
+  - first:
+      213: 3125624284393968457
+    second: Boss_AbstractMeatMachine_Sheet_S60
+  - first:
+      213: -6342301182610555611
+    second: Boss_AbstractMeatMachine_Sheet_S61
+  - first:
+      213: 6735864720210253660
+    second: Boss_AbstractMeatMachine_Sheet_S62
+  - first:
+      213: -4381499642761337039
+    second: Boss_AbstractMeatMachine_Sheet_S63
+  - first:
+      213: -3299219910782843103
+    second: Boss_AbstractMeatMachine_Sheet_S64
+  - first:
+      213: 7801826775699940709
+    second: Boss_AbstractMeatMachine_Sheet_S65
+  - first:
+      213: 195057884103431362
+    second: Boss_AbstractMeatMachine_Sheet_S66
+  - first:
+      213: 406956978346858511
+    second: Boss_AbstractMeatMachine_Sheet_S67
+  - first:
+      213: 7759399095380595409
+    second: Boss_AbstractMeatMachine_Sheet_S68
+  - first:
+      213: 8166606172302944055
+    second: Boss_AbstractMeatMachine_Sheet_S69
+  - first:
+      213: -7161930603458293593
+    second: Boss_AbstractMeatMachine_Sheet_S70
+  - first:
+      213: -3891706466703750827
+    second: Boss_AbstractMeatMachine_Sheet_S71
+  - first:
+      213: -8068173619599512526
+    second: Boss_AbstractMeatMachine_Sheet_S72
+  - first:
+      213: -7111696212806940805
+    second: Boss_AbstractMeatMachine_Sheet_S73
+  - first:
+      213: 8992557042069034469
+    second: Boss_AbstractMeatMachine_Sheet_S74
+  - first:
+      213: -8977168940167653049
+    second: Boss_AbstractMeatMachine_Sheet_S75
+  - first:
+      213: -7503132669539315182
+    second: Boss_AbstractMeatMachine_Sheet_S76
+  - first:
+      213: 8368600759553243041
+    second: Boss_AbstractMeatMachine_Sheet_S77
+  - first:
+      213: 3328810667962386184
+    second: Boss_AbstractMeatMachine_Sheet_S78
+  - first:
+      213: 1642653263913144551
+    second: Boss_AbstractMeatMachine_Sheet_S79
+  - first:
+      213: 6107914024085156357
+    second: Boss_AbstractMeatMachine_Sheet_S80
+  - first:
+      213: -4491810875989482612
+    second: Boss_AbstractMeatMachine_Sheet_S81
+  - first:
+      213: -8812628934189007034
+    second: Boss_AbstractMeatMachine_Sheet_S82
+  - first:
+      213: -6502150829305954917
+    second: Boss_AbstractMeatMachine_Sheet_S83
+  - first:
+      213: -6283014647022216009
+    second: Boss_AbstractMeatMachine_Sheet_S84
+  - first:
+      213: -2554699135835663640
+    second: Boss_AbstractMeatMachine_Sheet_S85
+  - first:
+      213: -2503232390169135841
+    second: Boss_AbstractMeatMachine_Sheet_S86
+  - first:
+      213: -8816824121398749750
+    second: Boss_AbstractMeatMachine_Sheet_S87
+  - first:
+      213: -1084678305440930573
+    second: Boss_AbstractMeatMachine_Sheet_S88
+  - first:
+      213: 7940442283076295414
+    second: Boss_AbstractMeatMachine_Sheet_S89
+  - first:
+      213: 2632348192686936875
+    second: Boss_AbstractMeatMachine_Sheet_S90
+  - first:
+      213: 1011278326577378183
+    second: Boss_AbstractMeatMachine_Sheet_S91
+  - first:
+      213: 4784910842939985189
+    second: Boss_AbstractMeatMachine_Sheet_S92
+  - first:
+      213: 8279963957083723688
+    second: Boss_AbstractMeatMachine_Sheet_S93
+  - first:
+      213: 8463220362579562047
+    second: Boss_AbstractMeatMachine_Sheet_S94
+  - first:
+      213: 8704619947872319332
+    second: Boss_AbstractMeatMachine_Sheet_S95
+  - first:
+      213: -4392561172559476140
+    second: Boss_AbstractMeatMachine_Sheet_S96
+  - first:
+      213: 2082147754147906022
+    second: Boss_AbstractMeatMachine_Sheet_S97
+  - first:
+      213: 3565010523799107682
+    second: Boss_AbstractMeatMachine_Sheet_S98
+  - first:
+      213: 1314152714018361535
+    second: Boss_AbstractMeatMachine_Sheet_S99
+  - first:
+      213: 1194827155287911070
+    second: Boss_AbstractMeatMachine_Sheet_S100
+  - first:
+      213: -2815286802975807446
+    second: Boss_AbstractMeatMachine_Sheet_S101
+  - first:
+      213: -9052033066265227837
+    second: Boss_AbstractMeatMachine_Sheet_S102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 771
+        width: 233
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2237f68e70dd3c0800000000000000
+      internalID: -4333298571576925443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 770
+        width: 264
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2982e0f03ce44cd0800000000000000
+      internalID: -2574673392005117649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 770
+        width: 264
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e356d9d8f61edf90800000000000000
+      internalID: -6927073918786841623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 770
+        width: 264
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cb377425a9c0ab0800000000000000
+      internalID: -5040484204757664676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 764
+        width: 264
+        height: 241
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2238d41df8b47db0800000000000000
+      internalID: -4795004306126786002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 764
+        width: 228
+        height: 245
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e305c9f467f3b72e0800000000000000
+      internalID: -2127036621628092354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 509
+        width: 236
+        height: 225
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1039bc3677fbfda0800000000000000
+      internalID: -5909857998796672997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 509
+        width: 264
+        height: 226
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a89aa0152767c80800000000000000
+      internalID: -8325341168750982540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 508
+        width: 264
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6218e0faffa294690800000000000000
+      internalID: -7617510017078492890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 508
+        width: 264
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd707fd061e8afec0800000000000000
+      internalID: -3532354732344014884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 508
+        width: 264
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5b2655c05c91dc0800000000000000
+      internalID: -3667683764753746474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 508
+        width: 220
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b506a14ee79370250800000000000000
+      internalID: 5910756253102661723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 269
+        width: 242
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc3b6e29c5c8d280800000000000000
+      internalID: -9018240785951539981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 269
+        width: 264
+        height: 199
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7345b79be94b749d0800000000000000
+      internalID: -2790062850323033033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 269
+        width: 264
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9da3584a1a504e0800000000000000
+      internalID: -2016027530196493889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 269
+        width: 264
+        height: 247
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28db4cb244bd12bf0800000000000000
+      internalID: -350758210119615102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 264
+        width: 264
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83347bd57dec2d2e0800000000000000
+      internalID: -2102390651643018440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 263
+        width: 216
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0508da29ed5d0cd90800000000000000
+      internalID: -7079423462306119600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 41
+        width: 240
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3553ccf2fe4ade3c0800000000000000
+      internalID: -4328622319627127469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 35
+        width: 229
+        height: 199
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9743f3552780060800000000000000
+      internalID: 6919906537912957403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 36
+        width: 264
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd19506cccda8bae0800000000000000
+      internalID: -1533284578112466468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 37
+        width: 264
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cda7975ee232580800000000000000
+      internalID: -8853180879359779764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 37
+        width: 264
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695a761a8a3a10a20800000000000000
+      internalID: 3026880369227441558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_AbstractMeatMachine_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 35
+        width: 219
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf95b255e3ec36d0800000000000000
+      internalID: -3009279876915683390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_AbstractMeatMachine_Sheet_0: 4766280437016649108
+      Boss_AbstractMeatMachine_Sheet_1: 6568214483818035658
+      Boss_AbstractMeatMachine_Sheet_10: 6395245308191504526
+      Boss_AbstractMeatMachine_Sheet_11: 183676065436290612
+      Boss_AbstractMeatMachine_Sheet_12: -1263154174074018205
+      Boss_AbstractMeatMachine_Sheet_13: 6628709026096305213
+      Boss_AbstractMeatMachine_Sheet_14: -5341875058069400183
+      Boss_AbstractMeatMachine_Sheet_15: -8139262964562750560
+      Boss_AbstractMeatMachine_Sheet_16: 4680173567589535517
+      Boss_AbstractMeatMachine_Sheet_17: 114744744382629320
+      Boss_AbstractMeatMachine_Sheet_18: -2897280006861691715
+      Boss_AbstractMeatMachine_Sheet_19: 683807451668475175
+      Boss_AbstractMeatMachine_Sheet_2: 7370677975674679783
+      Boss_AbstractMeatMachine_Sheet_20: -8312306033722601220
+      Boss_AbstractMeatMachine_Sheet_21: 2573289916027504429
+      Boss_AbstractMeatMachine_Sheet_22: -5814705331514887465
+      Boss_AbstractMeatMachine_Sheet_23: -3571439226996972303
+      Boss_AbstractMeatMachine_Sheet_24: 6513266135817725559
+      Boss_AbstractMeatMachine_Sheet_25: 6370087732675993066
+      Boss_AbstractMeatMachine_Sheet_26: -3336649734761318499
+      Boss_AbstractMeatMachine_Sheet_27: 2091802569943636763
+      Boss_AbstractMeatMachine_Sheet_28: -1315574156775768590
+      Boss_AbstractMeatMachine_Sheet_29: -5268206647661002591
+      Boss_AbstractMeatMachine_Sheet_3: 1873706897853741541
+      Boss_AbstractMeatMachine_Sheet_30: 2285324289665474294
+      Boss_AbstractMeatMachine_Sheet_4: 2269451418801028864
+      Boss_AbstractMeatMachine_Sheet_5: 3120342680796395690
+      Boss_AbstractMeatMachine_Sheet_6: -1499063615132859917
+      Boss_AbstractMeatMachine_Sheet_7: 5778412675523179695
+      Boss_AbstractMeatMachine_Sheet_8: -1245678510180569842
+      Boss_AbstractMeatMachine_Sheet_9: -6417351703460921228
+      Boss_AbstractMeatMachine_Sheet_F01_R1_C1: 5744650181982522401
+      Boss_AbstractMeatMachine_Sheet_F02_R1_C2: 1300321850560154876
+      Boss_AbstractMeatMachine_Sheet_F03_R1_C3: 3197965382727470969
+      Boss_AbstractMeatMachine_Sheet_F04_R1_C4: 2127358227209928407
+      Boss_AbstractMeatMachine_Sheet_F05_R1_C5: 8755716595567852307
+      Boss_AbstractMeatMachine_Sheet_F06_R1_C6: -2024782335535103557
+      Boss_AbstractMeatMachine_Sheet_F07_R2_C1: 5620243061961155298
+      Boss_AbstractMeatMachine_Sheet_F08_R2_C2: -6678614911071714441
+      Boss_AbstractMeatMachine_Sheet_F09_R2_C3: 8852546343353452644
+      Boss_AbstractMeatMachine_Sheet_F10_R2_C4: -8412503612902823941
+      Boss_AbstractMeatMachine_Sheet_F11_R2_C5: 1104600762793022045
+      Boss_AbstractMeatMachine_Sheet_F12_R2_C6: 1015164827196380647
+      Boss_AbstractMeatMachine_Sheet_F13_R3_C1: -4798462310913060113
+      Boss_AbstractMeatMachine_Sheet_F14_R3_C2: -6539748190766579843
+      Boss_AbstractMeatMachine_Sheet_F15_R3_C3: 2188249833244857960
+      Boss_AbstractMeatMachine_Sheet_F16_R3_C4: 5432409197675839027
+      Boss_AbstractMeatMachine_Sheet_F17_R3_C5: 7039760653476538046
+      Boss_AbstractMeatMachine_Sheet_F18_R3_C6: 6816797034820678347
+      Boss_AbstractMeatMachine_Sheet_F19_R4_C1: -2527943709980944433
+      Boss_AbstractMeatMachine_Sheet_F20_R4_C2: 1964633381940153781
+      Boss_AbstractMeatMachine_Sheet_F21_R4_C3: 6775915099571262463
+      Boss_AbstractMeatMachine_Sheet_F22_R4_C4: 8818609981409274532
+      Boss_AbstractMeatMachine_Sheet_F23_R4_C5: 7121105987650540937
+      Boss_AbstractMeatMachine_Sheet_F24_R4_C6: 6042123085023004357
+      Boss_AbstractMeatMachine_Sheet_S01: -4333298571576925443
+      Boss_AbstractMeatMachine_Sheet_S02: -2574673392005117649
+      Boss_AbstractMeatMachine_Sheet_S03: -6927073918786841623
+      Boss_AbstractMeatMachine_Sheet_S04: -5040484204757664676
+      Boss_AbstractMeatMachine_Sheet_S05: -4795004306126786002
+      Boss_AbstractMeatMachine_Sheet_S06: -2127036621628092354
+      Boss_AbstractMeatMachine_Sheet_S07: -5909857998796672997
+      Boss_AbstractMeatMachine_Sheet_S08: -8325341168750982540
+      Boss_AbstractMeatMachine_Sheet_S09: -7617510017078492890
+      Boss_AbstractMeatMachine_Sheet_S10: -3532354732344014884
+      Boss_AbstractMeatMachine_Sheet_S100: 1194827155287911070
+      Boss_AbstractMeatMachine_Sheet_S101: -2815286802975807446
+      Boss_AbstractMeatMachine_Sheet_S102: -9052033066265227837
+      Boss_AbstractMeatMachine_Sheet_S11: -3667683764753746474
+      Boss_AbstractMeatMachine_Sheet_S12: 5910756253102661723
+      Boss_AbstractMeatMachine_Sheet_S13: -9018240785951539981
+      Boss_AbstractMeatMachine_Sheet_S14: -2790062850323033033
+      Boss_AbstractMeatMachine_Sheet_S15: -2016027530196493889
+      Boss_AbstractMeatMachine_Sheet_S16: -350758210119615102
+      Boss_AbstractMeatMachine_Sheet_S17: -2102390651643018440
+      Boss_AbstractMeatMachine_Sheet_S18: -7079423462306119600
+      Boss_AbstractMeatMachine_Sheet_S19: -4328622319627127469
+      Boss_AbstractMeatMachine_Sheet_S20: 6919906537912957403
+      Boss_AbstractMeatMachine_Sheet_S21: -1533284578112466468
+      Boss_AbstractMeatMachine_Sheet_S22: -8853180879359779764
+      Boss_AbstractMeatMachine_Sheet_S23: 3026880369227441558
+      Boss_AbstractMeatMachine_Sheet_S24: -3009279876915683390
+      Boss_AbstractMeatMachine_Sheet_S25: 5515551989438964057
+      Boss_AbstractMeatMachine_Sheet_S26: 388543159037198061
+      Boss_AbstractMeatMachine_Sheet_S27: 2764916472532237178
+      Boss_AbstractMeatMachine_Sheet_S28: -257183933677649844
+      Boss_AbstractMeatMachine_Sheet_S29: 2590838929021252515
+      Boss_AbstractMeatMachine_Sheet_S30: -2879622502904897518
+      Boss_AbstractMeatMachine_Sheet_S31: 3716355432063581109
+      Boss_AbstractMeatMachine_Sheet_S32: 6650901784526739879
+      Boss_AbstractMeatMachine_Sheet_S33: 37141304634631892
+      Boss_AbstractMeatMachine_Sheet_S34: 7983190216843492274
+      Boss_AbstractMeatMachine_Sheet_S35: -1484504809144347682
+      Boss_AbstractMeatMachine_Sheet_S36: 8492623170387462416
+      Boss_AbstractMeatMachine_Sheet_S37: -8321557765805182581
+      Boss_AbstractMeatMachine_Sheet_S38: 3896177201556995979
+      Boss_AbstractMeatMachine_Sheet_S39: 3177793076067290436
+      Boss_AbstractMeatMachine_Sheet_S40: 8025602126965830471
+      Boss_AbstractMeatMachine_Sheet_S41: -5781070523198409140
+      Boss_AbstractMeatMachine_Sheet_S42: -8956811433873745547
+      Boss_AbstractMeatMachine_Sheet_S43: 6674242428402688422
+      Boss_AbstractMeatMachine_Sheet_S44: -7681699200183574752
+      Boss_AbstractMeatMachine_Sheet_S45: 6195237330665605817
+      Boss_AbstractMeatMachine_Sheet_S46: 684915121705694924
+      Boss_AbstractMeatMachine_Sheet_S47: 4130184268731524175
+      Boss_AbstractMeatMachine_Sheet_S48: -8604318556368990930
+      Boss_AbstractMeatMachine_Sheet_S49: -6892726631711253112
+      Boss_AbstractMeatMachine_Sheet_S50: -6345621040138027701
+      Boss_AbstractMeatMachine_Sheet_S51: -4841648139339601508
+      Boss_AbstractMeatMachine_Sheet_S52: 2942333681018103149
+      Boss_AbstractMeatMachine_Sheet_S53: 6271972740614105888
+      Boss_AbstractMeatMachine_Sheet_S54: 5933220941612047655
+      Boss_AbstractMeatMachine_Sheet_S55: 1925845429702850451
+      Boss_AbstractMeatMachine_Sheet_S56: -4894146034641181612
+      Boss_AbstractMeatMachine_Sheet_S57: -891169346407841365
+      Boss_AbstractMeatMachine_Sheet_S58: 2729783442788122097
+      Boss_AbstractMeatMachine_Sheet_S59: -3371800226821564794
+      Boss_AbstractMeatMachine_Sheet_S60: 3125624284393968457
+      Boss_AbstractMeatMachine_Sheet_S61: -6342301182610555611
+      Boss_AbstractMeatMachine_Sheet_S62: 6735864720210253660
+      Boss_AbstractMeatMachine_Sheet_S63: -4381499642761337039
+      Boss_AbstractMeatMachine_Sheet_S64: -3299219910782843103
+      Boss_AbstractMeatMachine_Sheet_S65: 7801826775699940709
+      Boss_AbstractMeatMachine_Sheet_S66: 195057884103431362
+      Boss_AbstractMeatMachine_Sheet_S67: 406956978346858511
+      Boss_AbstractMeatMachine_Sheet_S68: 7759399095380595409
+      Boss_AbstractMeatMachine_Sheet_S69: 8166606172302944055
+      Boss_AbstractMeatMachine_Sheet_S70: -7161930603458293593
+      Boss_AbstractMeatMachine_Sheet_S71: -3891706466703750827
+      Boss_AbstractMeatMachine_Sheet_S72: -8068173619599512526
+      Boss_AbstractMeatMachine_Sheet_S73: -7111696212806940805
+      Boss_AbstractMeatMachine_Sheet_S74: 8992557042069034469
+      Boss_AbstractMeatMachine_Sheet_S75: -8977168940167653049
+      Boss_AbstractMeatMachine_Sheet_S76: -7503132669539315182
+      Boss_AbstractMeatMachine_Sheet_S77: 8368600759553243041
+      Boss_AbstractMeatMachine_Sheet_S78: 3328810667962386184
+      Boss_AbstractMeatMachine_Sheet_S79: 1642653263913144551
+      Boss_AbstractMeatMachine_Sheet_S80: 6107914024085156357
+      Boss_AbstractMeatMachine_Sheet_S81: -4491810875989482612
+      Boss_AbstractMeatMachine_Sheet_S82: -8812628934189007034
+      Boss_AbstractMeatMachine_Sheet_S83: -6502150829305954917
+      Boss_AbstractMeatMachine_Sheet_S84: -6283014647022216009
+      Boss_AbstractMeatMachine_Sheet_S85: -2554699135835663640
+      Boss_AbstractMeatMachine_Sheet_S86: -2503232390169135841
+      Boss_AbstractMeatMachine_Sheet_S87: -8816824121398749750
+      Boss_AbstractMeatMachine_Sheet_S88: -1084678305440930573
+      Boss_AbstractMeatMachine_Sheet_S89: 7940442283076295414
+      Boss_AbstractMeatMachine_Sheet_S90: 2632348192686936875
+      Boss_AbstractMeatMachine_Sheet_S91: 1011278326577378183
+      Boss_AbstractMeatMachine_Sheet_S92: 4784910842939985189
+      Boss_AbstractMeatMachine_Sheet_S93: 8279963957083723688
+      Boss_AbstractMeatMachine_Sheet_S94: 8463220362579562047
+      Boss_AbstractMeatMachine_Sheet_S95: 8704619947872319332
+      Boss_AbstractMeatMachine_Sheet_S96: -4392561172559476140
+      Boss_AbstractMeatMachine_Sheet_S97: 2082147754147906022
+      Boss_AbstractMeatMachine_Sheet_S98: 3565010523799107682
+      Boss_AbstractMeatMachine_Sheet_S99: 1314152714018361535
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

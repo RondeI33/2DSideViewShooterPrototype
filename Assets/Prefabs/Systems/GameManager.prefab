@@ -1,0 +1,170 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8449190196605592667
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6963626445003702695}
+  - component: {fileID: 9128448721493586904}
+  - component: {fileID: 4960757838148874464}
+  - component: {fileID: 178831854833901531}
+  - component: {fileID: 9161085355688159768}
+  - component: {fileID: 7726346120524811627}
+  - component: {fileID: 4568302868554314015}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6963626445003702695
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9128448721493586904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12af161b8013fd0409e74d1b2e2d4fc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.SceneFlowManager
+  mainMenuScene: MainMenu
+  demoScene: DemoGame
+--- !u!114 &4960757838148874464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2cdb53b773a36d4cadb75b50ab72327, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.GameManager
+  levelGenerator: {fileID: 0}
+  hud: {fileID: 0}
+  pausePanel: {fileID: 0}
+  settingsPanel: {fileID: 0}
+  deathPanel: {fileID: 0}
+  victoryPanel: {fileID: 0}
+  readySetGoText: {fileID: 0}
+  flow: {fileID: 0}
+  screenShake: {fileID: 0}
+  hitStop: {fileID: 0}
+  invincibleDebug: 0
+  forceUpgradeDrops: 0
+--- !u!114 &178831854833901531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5da838101ef4ff9478b76bb7a7697045, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.PauseController
+  gameManager: {fileID: 4960757838148874464}
+--- !u!114 &9161085355688159768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34b990bce98adb042a4c56791b67a50f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.ScreenShakeController
+  cameraTransform: {fileID: 0}
+  defaultStrength: 0.1
+  maxStrength: 0.12
+  maxDuration: 0.28
+--- !u!114 &7726346120524811627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20501da74b6616449bc10af0f8e96a19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.HitStopController
+--- !u!114 &4568302868554314015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8449190196605592667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1b48429241cb646bb69bceee9d25bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CuteGoreShooter.VfxBootstrap
+  splatPrefab: {fileID: 4519132677890581465, guid: bc9afdacabe9fbb4a8480fdf00635836, type: 3}
+  particlePrefab: {fileID: 8553802878394676460, guid: 073412bd10dec0344b1995c3e415d27d, type: 3}
+  impactSprites: []
+  bloodDropSprites:
+  - {fileID: 21300000, guid: b122afe800e387c439065fa8c3326011, type: 3}
+  - {fileID: 21300000, guid: 49401beb7e3a25d4f9cc45711613e55a, type: 3}
+  - {fileID: 21300000, guid: 149282f50ada8c641b41dcf3fd9146a4, type: 3}
+  - {fileID: 21300000, guid: 53b46f8dc4d863242ae7bdbed8366cb0, type: 3}
+  - {fileID: 21300000, guid: 9370845bada0eca49977ce80115d7e91, type: 3}
+  - {fileID: 21300000, guid: a614f1c97547cdc4daa365c7a7f0cad8, type: 3}
+  - {fileID: 21300000, guid: fadd0a63ad2d25a4da2e593647085835, type: 3}
+  - {fileID: 21300000, guid: f1189e20673dd6846b1aeff998bd8062, type: 3}
+  splatSprites:
+  - {fileID: 21300000, guid: a9a0b8eb49da01d4197d3d44cf00be75, type: 3}
+  - {fileID: 21300000, guid: 40ec6478e3f0ac642844a6d0d6e5a91f, type: 3}
+  - {fileID: 21300000, guid: fceaadd221e420844bbab2e305db78b0, type: 3}
+  - {fileID: 21300000, guid: 980fff25b3ef0a442b12f5e50645dd8a, type: 3}
+  - {fileID: 21300000, guid: ecf39721178d3e841845bb04d6add479, type: 3}
+  - {fileID: 21300000, guid: bf8d4098a499c3e4b9b7a5b239e47391, type: 3}
+  - {fileID: 21300000, guid: 15b2a950afef2fc458e5c3300ba1332d, type: 3}
+  - {fileID: 21300000, guid: 7d22b56289e370043969cdc922c28b7a, type: 3}
+  - {fileID: 21300000, guid: b895b837e20b19a43b1e72ef22491c71, type: 3}
+  - {fileID: 21300000, guid: b47b24672f17d1d418630a7da3b9f8f3, type: 3}
+  - {fileID: 21300000, guid: 7c1e48af49079db4fb3349b6c08e98ee, type: 3}
+  - {fileID: 21300000, guid: 05bc51dd72275a54a98515e4d45b85fd, type: 3}
+  goreSprites:
+  - {fileID: 21300000, guid: 66f8d011bf84cb24fbafa4bef89c6fe1, type: 3}
+  - {fileID: 21300000, guid: c23d94d043d8586488d5c2af05efe9db, type: 3}
+  - {fileID: 21300000, guid: 4c1a105ea816b8a4a8a9224f6af40bd4, type: 3}
+  - {fileID: 21300000, guid: 01caccb555ff65a49be4b64dfde7d628, type: 3}
+  - {fileID: 21300000, guid: 4b07d401500b0cc4c8ee2db57e2eb315, type: 3}
+  - {fileID: 21300000, guid: 3053191a69ae4b4438cb581f25600587, type: 3}
+  - {fileID: 21300000, guid: 1ce585a1badc4e240a6dd61d68d2ff86, type: 3}
+  - {fileID: 21300000, guid: fbdd1a4458c7d8848b7e17a58332ac82, type: 3}
+  - {fileID: 21300000, guid: 32865f45809100448b27369b276bfd77, type: 3}
+  - {fileID: 21300000, guid: a5bf88097c2161c46b702fb407c9a60e, type: 3}
+  - {fileID: 21300000, guid: a43f81d786f9a5f4c9fbd18fa25280f4, type: 3}
+  sparkSprites: []
+  muzzleFlashSprites: []
+  shieldSprite: {fileID: 21300000, guid: 0d2cbe951fae4c94b9c89af5ec3e9d80, type: 3}

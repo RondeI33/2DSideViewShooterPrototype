@@ -1,0 +1,1302 @@
+fileFormatVersion: 2
+guid: 54dceec8886d55d40a767ced97acdc18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5932089310835237201
+    second: Environment_TilesProps_Sheet_0
+  - first:
+      213: -4279188670619641924
+    second: Environment_TilesProps_Sheet_F01_R1_C1
+  - first:
+      213: 7636010361787834066
+    second: Environment_TilesProps_Sheet_F02_R1_C2
+  - first:
+      213: 2328472639281812220
+    second: Environment_TilesProps_Sheet_F03_R1_C3
+  - first:
+      213: 7750875475955512620
+    second: Environment_TilesProps_Sheet_F04_R1_C4
+  - first:
+      213: 9064432829026141840
+    second: Environment_TilesProps_Sheet_F05_R1_C5
+  - first:
+      213: -4633903899582106298
+    second: Environment_TilesProps_Sheet_F06_R1_C6
+  - first:
+      213: -8503030743000344624
+    second: Environment_TilesProps_Sheet_F07_R1_C7
+  - first:
+      213: 6098571664433435399
+    second: Environment_TilesProps_Sheet_F08_R1_C8
+  - first:
+      213: 904770088961159046
+    second: Environment_TilesProps_Sheet_F09_R2_C1
+  - first:
+      213: -1236674665689855675
+    second: Environment_TilesProps_Sheet_F10_R2_C2
+  - first:
+      213: 3697072571258678934
+    second: Environment_TilesProps_Sheet_F11_R2_C3
+  - first:
+      213: 458180373873939135
+    second: Environment_TilesProps_Sheet_F12_R2_C4
+  - first:
+      213: 5685385764876081463
+    second: Environment_TilesProps_Sheet_F13_R2_C5
+  - first:
+      213: 5141478235611673429
+    second: Environment_TilesProps_Sheet_F14_R2_C6
+  - first:
+      213: 4175489422952690592
+    second: Environment_TilesProps_Sheet_F15_R2_C7
+  - first:
+      213: 6049026353386504859
+    second: Environment_TilesProps_Sheet_F16_R2_C8
+  - first:
+      213: 4083884098889569084
+    second: Environment_TilesProps_Sheet_F17_R3_C1
+  - first:
+      213: -2763219828561411385
+    second: Environment_TilesProps_Sheet_F18_R3_C2
+  - first:
+      213: -277591886942508013
+    second: Environment_TilesProps_Sheet_F19_R3_C3
+  - first:
+      213: -7271713092162310601
+    second: Environment_TilesProps_Sheet_F20_R3_C4
+  - first:
+      213: 2161793412905771555
+    second: Environment_TilesProps_Sheet_F21_R3_C5
+  - first:
+      213: 2132694614744433818
+    second: Environment_TilesProps_Sheet_F22_R3_C6
+  - first:
+      213: -5734856512229980580
+    second: Environment_TilesProps_Sheet_F23_R3_C7
+  - first:
+      213: 150102534228222842
+    second: Environment_TilesProps_Sheet_F24_R3_C8
+  - first:
+      213: 1438958144348427195
+    second: Environment_TilesProps_Sheet_F25_R4_C1
+  - first:
+      213: -3184041767580124043
+    second: Environment_TilesProps_Sheet_F26_R4_C2
+  - first:
+      213: 297345648748585351
+    second: Environment_TilesProps_Sheet_F27_R4_C3
+  - first:
+      213: 6401336984095770650
+    second: Environment_TilesProps_Sheet_F28_R4_C4
+  - first:
+      213: -7480036166946316638
+    second: Environment_TilesProps_Sheet_F29_R4_C5
+  - first:
+      213: 5822355639267886989
+    second: Environment_TilesProps_Sheet_F30_R4_C6
+  - first:
+      213: 4738034755621045166
+    second: Environment_TilesProps_Sheet_F31_R4_C7
+  - first:
+      213: -8230446187570069645
+    second: Environment_TilesProps_Sheet_F32_R4_C8
+  - first:
+      213: -9138857383480088081
+    second: Environment_TilesProps_Sheet_S01
+  - first:
+      213: -2957436470106443054
+    second: Environment_TilesProps_Sheet_S02
+  - first:
+      213: -1809626520416065845
+    second: Environment_TilesProps_Sheet_S03
+  - first:
+      213: 3224264469050879261
+    second: Environment_TilesProps_Sheet_S04
+  - first:
+      213: -8747618888913407976
+    second: Environment_TilesProps_Sheet_S05
+  - first:
+      213: -1863012663000855478
+    second: Environment_TilesProps_Sheet_S06
+  - first:
+      213: 3436899867907951319
+    second: Environment_TilesProps_Sheet_S07
+  - first:
+      213: 2298159425020108799
+    second: Environment_TilesProps_Sheet_S08
+  - first:
+      213: -4962087191468245082
+    second: Environment_TilesProps_Sheet_S09
+  - first:
+      213: 7085315850997523050
+    second: Environment_TilesProps_Sheet_S10
+  - first:
+      213: 129345304757960151
+    second: Environment_TilesProps_Sheet_S11
+  - first:
+      213: 7247031877964757787
+    second: Environment_TilesProps_Sheet_S12
+  - first:
+      213: 3279489867562634794
+    second: Environment_TilesProps_Sheet_S13
+  - first:
+      213: -9192155763021853418
+    second: Environment_TilesProps_Sheet_S14
+  - first:
+      213: -6118254980777716487
+    second: Environment_TilesProps_Sheet_S15
+  - first:
+      213: -7330408605892705509
+    second: Environment_TilesProps_Sheet_S16
+  - first:
+      213: -4889819395924310943
+    second: Environment_TilesProps_Sheet_S17
+  - first:
+      213: 7981208835894570736
+    second: Environment_TilesProps_Sheet_S18
+  - first:
+      213: -8064639420430702064
+    second: Environment_TilesProps_Sheet_S19
+  - first:
+      213: -193509253931266550
+    second: Environment_TilesProps_Sheet_S20
+  - first:
+      213: 2273113705433421435
+    second: Environment_TilesProps_Sheet_S21
+  - first:
+      213: -1892620219270287923
+    second: Environment_TilesProps_Sheet_S22
+  - first:
+      213: -3192107010212839699
+    second: Environment_TilesProps_Sheet_S23
+  - first:
+      213: -46050603091790752
+    second: Environment_TilesProps_Sheet_S24
+  - first:
+      213: -156350008393113287
+    second: Environment_TilesProps_Sheet_S25
+  - first:
+      213: 4315696757397317856
+    second: Environment_TilesProps_Sheet_S26
+  - first:
+      213: -2493109724277286081
+    second: Environment_TilesProps_Sheet_S27
+  - first:
+      213: 621934368609066671
+    second: Environment_TilesProps_Sheet_S28
+  - first:
+      213: 8599203885518589577
+    second: Environment_TilesProps_Sheet_S29
+  - first:
+      213: 310845384153429087
+    second: Environment_TilesProps_Sheet_S30
+  - first:
+      213: -2381514122755406539
+    second: Environment_TilesProps_Sheet_S31
+  - first:
+      213: 2007503779242971456
+    second: Environment_TilesProps_Sheet_S32
+  - first:
+      213: 4630521002156209314
+    second: Environment_TilesProps_Sheet_S33
+  - first:
+      213: 9191120109254328267
+    second: Environment_TilesProps_Sheet_S34
+  - first:
+      213: 5065166448444358384
+    second: Environment_TilesProps_Sheet_S35
+  - first:
+      213: 6437308409249529124
+    second: Environment_TilesProps_Sheet_S36
+  - first:
+      213: 3613564778528547977
+    second: Environment_TilesProps_Sheet_S37
+  - first:
+      213: 2914164470471082746
+    second: Environment_TilesProps_Sheet_S38
+  - first:
+      213: 8893521998397630694
+    second: Environment_TilesProps_Sheet_S39
+  - first:
+      213: -35827150228356820
+    second: Environment_TilesProps_Sheet_S40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 795
+        width: 155
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9a6b421a14c2180800000000000000
+      internalID: -9138857383480088081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 795
+        width: 151
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d23589133315f6d0800000000000000
+      internalID: -2957436470106443054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 794
+        width: 153
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6697a744ae2e6e0800000000000000
+      internalID: -1809626520416065845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 793
+        width: 154
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1de0b3a373eebc20800000000000000
+      internalID: 3224264469050879261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 794
+        width: 154
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810b1d7a7f63a9680800000000000000
+      internalID: -8747618888913407976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 794
+        width: 152
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c87c98adf3526e0800000000000000
+      internalID: -1863012663000855478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 794
+        width: 153
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da8d3b683252bf20800000000000000
+      internalID: 3436899867907951319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 793
+        width: 155
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff1a8522d3b4ef10800000000000000
+      internalID: 2298159425020108799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 646
+        width: 221
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aff4085dff132bb0800000000000000
+      internalID: -4962087191468245082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 650
+        width: 142
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62e6241a39145260800000000000000
+      internalID: 7085315850997523050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 654
+        width: 145
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd767f8ed68bc100800000000000000
+      internalID: 129345304757960151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 655
+        width: 157
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b750ab811a29460800000000000000
+      internalID: 7247031877964757787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 631
+        width: 114
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e4098b8a6138d20800000000000000
+      internalID: 3279489867562634794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 632
+        width: 144
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dc5012907ee6080800000000000000
+      internalID: -9192155763021853418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 633
+        width: 120
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4da79c287971ba0800000000000000
+      internalID: -6118254980777716487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 636
+        width: 124
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b138c4b0638254a90800000000000000
+      internalID: -7330408605892705509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 450
+        width: 148
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164cd12ba2fd32cb0800000000000000
+      internalID: -4889819395924310943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 451
+        width: 142
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe64b56623f2ce60800000000000000
+      internalID: 7981208835894570736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 451
+        width: 147
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aad97ec25a41090800000000000000
+      internalID: -8064639420430702064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 452
+        width: 165
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e0daadb54805df0800000000000000
+      internalID: -193509253931266550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 450
+        width: 132
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b765e622fd8bb8f10800000000000000
+      internalID: 2273113705433421435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 450
+        width: 131
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd2ca720ff0cb5e0800000000000000
+      internalID: -1892620219270287923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 451
+        width: 119
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deeba33369b53b3d0800000000000000
+      internalID: -3192107010212839699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 449
+        width: 128
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064750178356c5ff0800000000000000
+      internalID: -46050603091790752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S25
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 286
+        width: 122
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9316919ee7884ddf0800000000000000
+      internalID: -156350008393113287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S26
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 281
+        width: 131
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8e8f6d55f64eb30800000000000000
+      internalID: 4315696757397317856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S27
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 283
+        width: 78
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b51623ae1b66dd0800000000000000
+      internalID: -2493109724277286081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S28
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 286
+        width: 205
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faedc8a530e81a800800000000000000
+      internalID: 621934368609066671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S29
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 295
+        width: 125
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e8e739f52865770800000000000000
+      internalID: 8599203885518589577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S30
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 288
+        width: 138
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54f88eda38505400800000000000000
+      internalID: 310845384153429087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S31
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 280
+        width: 103
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535869de58923fed0800000000000000
+      internalID: -2381514122755406539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S32
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 299
+        width: 167
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041180f0d061cdb10800000000000000
+      internalID: 2007503779242971456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S33
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 55
+        width: 57
+        height: 194
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4b182615ae24040800000000000000
+      internalID: 4630521002156209314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S34
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 92
+        width: 134
+        height: 122
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfbd00fa0b6d8f70800000000000000
+      internalID: 9191120109254328267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S35
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 86
+        width: 139
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0feb0c76c061b4640800000000000000
+      internalID: 5065166448444358384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S36
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 92
+        width: 93
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42df3f254e9e55950800000000000000
+      internalID: 6437308409249529124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S37
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 72
+        width: 185
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984ae054506f52230800000000000000
+      internalID: 3613564778528547977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S38
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 70
+        width: 214
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af24e7f5521317820800000000000000
+      internalID: 2914164470471082746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S39
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 61
+        width: 142
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8ec9c33232c6b70800000000000000
+      internalID: 8893521998397630694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_TilesProps_Sheet_S40
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 74
+        width: 113
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21035d8567b08ff0800000000000000
+      internalID: -35827150228356820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Environment_TilesProps_Sheet_0: 5932089310835237201
+      Environment_TilesProps_Sheet_F01_R1_C1: -4279188670619641924
+      Environment_TilesProps_Sheet_F02_R1_C2: 7636010361787834066
+      Environment_TilesProps_Sheet_F03_R1_C3: 2328472639281812220
+      Environment_TilesProps_Sheet_F04_R1_C4: 7750875475955512620
+      Environment_TilesProps_Sheet_F05_R1_C5: 9064432829026141840
+      Environment_TilesProps_Sheet_F06_R1_C6: -4633903899582106298
+      Environment_TilesProps_Sheet_F07_R1_C7: -8503030743000344624
+      Environment_TilesProps_Sheet_F08_R1_C8: 6098571664433435399
+      Environment_TilesProps_Sheet_F09_R2_C1: 904770088961159046
+      Environment_TilesProps_Sheet_F10_R2_C2: -1236674665689855675
+      Environment_TilesProps_Sheet_F11_R2_C3: 3697072571258678934
+      Environment_TilesProps_Sheet_F12_R2_C4: 458180373873939135
+      Environment_TilesProps_Sheet_F13_R2_C5: 5685385764876081463
+      Environment_TilesProps_Sheet_F14_R2_C6: 5141478235611673429
+      Environment_TilesProps_Sheet_F15_R2_C7: 4175489422952690592
+      Environment_TilesProps_Sheet_F16_R2_C8: 6049026353386504859
+      Environment_TilesProps_Sheet_F17_R3_C1: 4083884098889569084
+      Environment_TilesProps_Sheet_F18_R3_C2: -2763219828561411385
+      Environment_TilesProps_Sheet_F19_R3_C3: -277591886942508013
+      Environment_TilesProps_Sheet_F20_R3_C4: -7271713092162310601
+      Environment_TilesProps_Sheet_F21_R3_C5: 2161793412905771555
+      Environment_TilesProps_Sheet_F22_R3_C6: 2132694614744433818
+      Environment_TilesProps_Sheet_F23_R3_C7: -5734856512229980580
+      Environment_TilesProps_Sheet_F24_R3_C8: 150102534228222842
+      Environment_TilesProps_Sheet_F25_R4_C1: 1438958144348427195
+      Environment_TilesProps_Sheet_F26_R4_C2: -3184041767580124043
+      Environment_TilesProps_Sheet_F27_R4_C3: 297345648748585351
+      Environment_TilesProps_Sheet_F28_R4_C4: 6401336984095770650
+      Environment_TilesProps_Sheet_F29_R4_C5: -7480036166946316638
+      Environment_TilesProps_Sheet_F30_R4_C6: 5822355639267886989
+      Environment_TilesProps_Sheet_F31_R4_C7: 4738034755621045166
+      Environment_TilesProps_Sheet_F32_R4_C8: -8230446187570069645
+      Environment_TilesProps_Sheet_S01: -9138857383480088081
+      Environment_TilesProps_Sheet_S02: -2957436470106443054
+      Environment_TilesProps_Sheet_S03: -1809626520416065845
+      Environment_TilesProps_Sheet_S04: 3224264469050879261
+      Environment_TilesProps_Sheet_S05: -8747618888913407976
+      Environment_TilesProps_Sheet_S06: -1863012663000855478
+      Environment_TilesProps_Sheet_S07: 3436899867907951319
+      Environment_TilesProps_Sheet_S08: 2298159425020108799
+      Environment_TilesProps_Sheet_S09: -4962087191468245082
+      Environment_TilesProps_Sheet_S10: 7085315850997523050
+      Environment_TilesProps_Sheet_S11: 129345304757960151
+      Environment_TilesProps_Sheet_S12: 7247031877964757787
+      Environment_TilesProps_Sheet_S13: 3279489867562634794
+      Environment_TilesProps_Sheet_S14: -9192155763021853418
+      Environment_TilesProps_Sheet_S15: -6118254980777716487
+      Environment_TilesProps_Sheet_S16: -7330408605892705509
+      Environment_TilesProps_Sheet_S17: -4889819395924310943
+      Environment_TilesProps_Sheet_S18: 7981208835894570736
+      Environment_TilesProps_Sheet_S19: -8064639420430702064
+      Environment_TilesProps_Sheet_S20: -193509253931266550
+      Environment_TilesProps_Sheet_S21: 2273113705433421435
+      Environment_TilesProps_Sheet_S22: -1892620219270287923
+      Environment_TilesProps_Sheet_S23: -3192107010212839699
+      Environment_TilesProps_Sheet_S24: -46050603091790752
+      Environment_TilesProps_Sheet_S25: -156350008393113287
+      Environment_TilesProps_Sheet_S26: 4315696757397317856
+      Environment_TilesProps_Sheet_S27: -2493109724277286081
+      Environment_TilesProps_Sheet_S28: 621934368609066671
+      Environment_TilesProps_Sheet_S29: 8599203885518589577
+      Environment_TilesProps_Sheet_S30: 310845384153429087
+      Environment_TilesProps_Sheet_S31: -2381514122755406539
+      Environment_TilesProps_Sheet_S32: 2007503779242971456
+      Environment_TilesProps_Sheet_S33: 4630521002156209314
+      Environment_TilesProps_Sheet_S34: 9191120109254328267
+      Environment_TilesProps_Sheet_S35: 5065166448444358384
+      Environment_TilesProps_Sheet_S36: 6437308409249529124
+      Environment_TilesProps_Sheet_S37: 3613564778528547977
+      Environment_TilesProps_Sheet_S38: 2914164470471082746
+      Environment_TilesProps_Sheet_S39: 8893521998397630694
+      Environment_TilesProps_Sheet_S40: -35827150228356820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

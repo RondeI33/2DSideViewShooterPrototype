@@ -1,0 +1,958 @@
+fileFormatVersion: 2
+guid: e3d3c923c1fc2984590e48529eeeb032
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2001506062375673818
+    second: Player_AimShoot_Sheet_0
+  - first:
+      213: -6923313934530436075
+    second: Player_AimShoot_Sheet_1
+  - first:
+      213: -542538157223382957
+    second: Player_AimShoot_Sheet_2
+  - first:
+      213: 482005297572557875
+    second: Player_AimShoot_Sheet_3
+  - first:
+      213: 509363206950527204
+    second: Player_AimShoot_Sheet_4
+  - first:
+      213: 2572592001957323491
+    second: Player_AimShoot_Sheet_5
+  - first:
+      213: -6808575245070293930
+    second: Player_AimShoot_Sheet_6
+  - first:
+      213: 7532157331797418717
+    second: Player_AimShoot_Sheet_7
+  - first:
+      213: -6824952742693517383
+    second: Player_AimShoot_Sheet_8
+  - first:
+      213: -2164434135127663300
+    second: Player_AimShoot_Sheet_9
+  - first:
+      213: -7073578616220419772
+    second: Player_AimShoot_Sheet_10
+  - first:
+      213: 934901188879036406
+    second: Player_AimShoot_Sheet_11
+  - first:
+      213: -5260443441555986953
+    second: Player_AimShoot_Sheet_12
+  - first:
+      213: 3488513488106194804
+    second: Player_AimShoot_Sheet_13
+  - first:
+      213: 4429240918403916944
+    second: Player_AimShoot_Sheet_14
+  - first:
+      213: 3560006026984774799
+    second: Player_AimShoot_Sheet_15
+  - first:
+      213: -5895889909246108592
+    second: Player_AimShoot_Sheet_16
+  - first:
+      213: 7541759532851604028
+    second: Player_AimShoot_Sheet_17
+  - first:
+      213: -6855188434738116066
+    second: Player_AimShoot_Sheet_18
+  - first:
+      213: -8105853725699999817
+    second: Player_AimShoot_Sheet_19
+  - first:
+      213: -3171336790993561946
+    second: Player_AimShoot_Sheet_20
+  - first:
+      213: -916220901769893909
+    second: Player_AimShoot_Sheet_21
+  - first:
+      213: -7781034350743384969
+    second: Player_AimShoot_Sheet_22
+  - first:
+      213: -8535752394303123339
+    second: Player_AimShoot_Sheet_23
+  - first:
+      213: 2538638969351577930
+    second: Player_AimShoot_Sheet_24
+  - first:
+      213: 5309558379556691976
+    second: Player_AimShoot_Sheet_25
+  - first:
+      213: -3277252995379326227
+    second: Player_AimShoot_Sheet_26
+  - first:
+      213: 6961325942982370296
+    second: Player_AimShoot_Sheet_F01_R1_C1
+  - first:
+      213: -2303514024703111880
+    second: Player_AimShoot_Sheet_F02_R1_C2
+  - first:
+      213: -749792276616650885
+    second: Player_AimShoot_Sheet_F03_R1_C3
+  - first:
+      213: 5539972922763123243
+    second: Player_AimShoot_Sheet_F04_R1_C4
+  - first:
+      213: -1240522136667710969
+    second: Player_AimShoot_Sheet_F05_R1_C5
+  - first:
+      213: -6821677822789357258
+    second: Player_AimShoot_Sheet_F06_R1_C6
+  - first:
+      213: 8440328973911460029
+    second: Player_AimShoot_Sheet_F07_R2_C1
+  - first:
+      213: 5194394458584153132
+    second: Player_AimShoot_Sheet_F08_R2_C2
+  - first:
+      213: 1441268838210474392
+    second: Player_AimShoot_Sheet_F09_R2_C3
+  - first:
+      213: 1437973535909823049
+    second: Player_AimShoot_Sheet_F10_R2_C4
+  - first:
+      213: 7192391934557065957
+    second: Player_AimShoot_Sheet_F11_R2_C5
+  - first:
+      213: -2557451683803596506
+    second: Player_AimShoot_Sheet_F12_R2_C6
+  - first:
+      213: 8971489166871650674
+    second: Player_AimShoot_Sheet_F13_R3_C1
+  - first:
+      213: 6702085950202537010
+    second: Player_AimShoot_Sheet_F14_R3_C2
+  - first:
+      213: 989159951474884347
+    second: Player_AimShoot_Sheet_F15_R3_C3
+  - first:
+      213: 1661971686840076775
+    second: Player_AimShoot_Sheet_F16_R3_C4
+  - first:
+      213: -3269233614293692128
+    second: Player_AimShoot_Sheet_F17_R3_C5
+  - first:
+      213: -5557296172794833006
+    second: Player_AimShoot_Sheet_F18_R3_C6
+  - first:
+      213: -338038590220068608
+    second: Player_AimShoot_Sheet_F19_R4_C1
+  - first:
+      213: 7299724039333197282
+    second: Player_AimShoot_Sheet_F20_R4_C2
+  - first:
+      213: -5306232448662048976
+    second: Player_AimShoot_Sheet_F21_R4_C3
+  - first:
+      213: 4753300965528126506
+    second: Player_AimShoot_Sheet_F22_R4_C4
+  - first:
+      213: 898323034338496968
+    second: Player_AimShoot_Sheet_F23_R4_C5
+  - first:
+      213: -768383939530036365
+    second: Player_AimShoot_Sheet_F24_R4_C6
+  - first:
+      213: 6031795661134141211
+    second: Player_AimShoot_Sheet_S01
+  - first:
+      213: -6174123041808168308
+    second: Player_AimShoot_Sheet_S02
+  - first:
+      213: -6271468981281720494
+    second: Player_AimShoot_Sheet_S03
+  - first:
+      213: -1714254131071861848
+    second: Player_AimShoot_Sheet_S04
+  - first:
+      213: 2211117597377852006
+    second: Player_AimShoot_Sheet_S05
+  - first:
+      213: -7333993959107918299
+    second: Player_AimShoot_Sheet_S06
+  - first:
+      213: -7958625058819453140
+    second: Player_AimShoot_Sheet_S07
+  - first:
+      213: 4153879637611512853
+    second: Player_AimShoot_Sheet_S08
+  - first:
+      213: -8567638904088874043
+    second: Player_AimShoot_Sheet_S09
+  - first:
+      213: 6658347131139730027
+    second: Player_AimShoot_Sheet_S10
+  - first:
+      213: 8085725024653572669
+    second: Player_AimShoot_Sheet_S11
+  - first:
+      213: -2689118126572293017
+    second: Player_AimShoot_Sheet_S12
+  - first:
+      213: 5139525723933733360
+    second: Player_AimShoot_Sheet_S13
+  - first:
+      213: -6830004293766561196
+    second: Player_AimShoot_Sheet_S14
+  - first:
+      213: 7357930426249617250
+    second: Player_AimShoot_Sheet_S15
+  - first:
+      213: 2813429259979309922
+    second: Player_AimShoot_Sheet_S16
+  - first:
+      213: -5754264353543468872
+    second: Player_AimShoot_Sheet_S17
+  - first:
+      213: -3204091864532301444
+    second: Player_AimShoot_Sheet_S18
+  - first:
+      213: -2229916369825991124
+    second: Player_AimShoot_Sheet_S19
+  - first:
+      213: -4607895821291612122
+    second: Player_AimShoot_Sheet_S20
+  - first:
+      213: -6150379576265663164
+    second: Player_AimShoot_Sheet_S21
+  - first:
+      213: -8645601320983072357
+    second: Player_AimShoot_Sheet_S22
+  - first:
+      213: 7080847673795373710
+    second: Player_AimShoot_Sheet_S23
+  - first:
+      213: -8625615465846156129
+    second: Player_AimShoot_Sheet_S24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S01
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 764
+        width: 195
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1794ab223e35b350800000000000000
+      internalID: 6031795661134141211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S02
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 764
+        width: 217
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a487d2ecb115aa0800000000000000
+      internalID: -6174123041808168308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S03
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 764
+        width: 264
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25772de603447f8a0800000000000000
+      internalID: -6271468981281720494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S04
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 764
+        width: 228
+        height: 250
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab37b643feb538e0800000000000000
+      internalID: -1714254131071861848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S05
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 764
+        width: 185
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66272546db77fae10800000000000000
+      internalID: 2211117597377852006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S06
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 764
+        width: 241
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5260382f95b683a90800000000000000
+      internalID: -7333993959107918299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S07
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 542
+        width: 181
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f4b84fca84d8190800000000000000
+      internalID: -7958625058819453140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S08
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 508
+        width: 225
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514009fa58b85a930800000000000000
+      internalID: 4153879637611512853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S09
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 508
+        width: 251
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c337fd5fc1a91980800000000000000
+      internalID: -8567638904088874043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S10
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 508
+        width: 132
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a23d63073376c50800000000000000
+      internalID: 6658347131139730027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S11
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 523
+        width: 230
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a76f5e114463070800000000000000
+      internalID: 8085725024653572669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S12
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 522
+        width: 252
+        height: 250
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764389abf455eaad0800000000000000
+      internalID: -2689118126572293017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S13
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 282
+        width: 199
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f17d016a63435740800000000000000
+      internalID: 5139525723933733360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 281
+        width: 213
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452c6af1843f631a0800000000000000
+      internalID: -6830004293766561196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S15
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 280
+        width: 233
+        height: 236
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f95aa1dbe9c1660800000000000000
+      internalID: 7357930426249617250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S16
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 279
+        width: 191
+        height: 237
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263c1c9710f4b0720800000000000000
+      internalID: 2813429259979309922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S17
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 279
+        width: 165
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8495fce0fb420b0800000000000000
+      internalID: -5754264353543468872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S18
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 279
+        width: 165
+        height: 162
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7945dadc67c883d0800000000000000
+      internalID: -3204091864532301444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S19
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 52
+        width: 191
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2671b150eebd01e0800000000000000
+      internalID: -2229916369825991124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S20
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 52
+        width: 191
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62818e90a277d00c0800000000000000
+      internalID: -4607895821291612122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S21
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 52
+        width: 150
+        height: 202
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d1eda8c5675aaa0800000000000000
+      internalID: -6150379576265663164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S22
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 52
+        width: 199
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91f729a767a40880800000000000000
+      internalID: -8645601320983072357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S23
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 53
+        width: 179
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a69318179344260800000000000000
+      internalID: 7080847673795373710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_AimShoot_Sheet_S24
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 53
+        width: 184
+        height: 162
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94df1d2f68ab4880800000000000000
+      internalID: -8625615465846156129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_AimShoot_Sheet_0: 2001506062375673818
+      Player_AimShoot_Sheet_1: -6923313934530436075
+      Player_AimShoot_Sheet_10: -7073578616220419772
+      Player_AimShoot_Sheet_11: 934901188879036406
+      Player_AimShoot_Sheet_12: -5260443441555986953
+      Player_AimShoot_Sheet_13: 3488513488106194804
+      Player_AimShoot_Sheet_14: 4429240918403916944
+      Player_AimShoot_Sheet_15: 3560006026984774799
+      Player_AimShoot_Sheet_16: -5895889909246108592
+      Player_AimShoot_Sheet_17: 7541759532851604028
+      Player_AimShoot_Sheet_18: -6855188434738116066
+      Player_AimShoot_Sheet_19: -8105853725699999817
+      Player_AimShoot_Sheet_2: -542538157223382957
+      Player_AimShoot_Sheet_20: -3171336790993561946
+      Player_AimShoot_Sheet_21: -916220901769893909
+      Player_AimShoot_Sheet_22: -7781034350743384969
+      Player_AimShoot_Sheet_23: -8535752394303123339
+      Player_AimShoot_Sheet_24: 2538638969351577930
+      Player_AimShoot_Sheet_25: 5309558379556691976
+      Player_AimShoot_Sheet_26: -3277252995379326227
+      Player_AimShoot_Sheet_3: 482005297572557875
+      Player_AimShoot_Sheet_4: 509363206950527204
+      Player_AimShoot_Sheet_5: 2572592001957323491
+      Player_AimShoot_Sheet_6: -6808575245070293930
+      Player_AimShoot_Sheet_7: 7532157331797418717
+      Player_AimShoot_Sheet_8: -6824952742693517383
+      Player_AimShoot_Sheet_9: -2164434135127663300
+      Player_AimShoot_Sheet_F01_R1_C1: 6961325942982370296
+      Player_AimShoot_Sheet_F02_R1_C2: -2303514024703111880
+      Player_AimShoot_Sheet_F03_R1_C3: -749792276616650885
+      Player_AimShoot_Sheet_F04_R1_C4: 5539972922763123243
+      Player_AimShoot_Sheet_F05_R1_C5: -1240522136667710969
+      Player_AimShoot_Sheet_F06_R1_C6: -6821677822789357258
+      Player_AimShoot_Sheet_F07_R2_C1: 8440328973911460029
+      Player_AimShoot_Sheet_F08_R2_C2: 5194394458584153132
+      Player_AimShoot_Sheet_F09_R2_C3: 1441268838210474392
+      Player_AimShoot_Sheet_F10_R2_C4: 1437973535909823049
+      Player_AimShoot_Sheet_F11_R2_C5: 7192391934557065957
+      Player_AimShoot_Sheet_F12_R2_C6: -2557451683803596506
+      Player_AimShoot_Sheet_F13_R3_C1: 8971489166871650674
+      Player_AimShoot_Sheet_F14_R3_C2: 6702085950202537010
+      Player_AimShoot_Sheet_F15_R3_C3: 989159951474884347
+      Player_AimShoot_Sheet_F16_R3_C4: 1661971686840076775
+      Player_AimShoot_Sheet_F17_R3_C5: -3269233614293692128
+      Player_AimShoot_Sheet_F18_R3_C6: -5557296172794833006
+      Player_AimShoot_Sheet_F19_R4_C1: -338038590220068608
+      Player_AimShoot_Sheet_F20_R4_C2: 7299724039333197282
+      Player_AimShoot_Sheet_F21_R4_C3: -5306232448662048976
+      Player_AimShoot_Sheet_F22_R4_C4: 4753300965528126506
+      Player_AimShoot_Sheet_F23_R4_C5: 898323034338496968
+      Player_AimShoot_Sheet_F24_R4_C6: -768383939530036365
+      Player_AimShoot_Sheet_S01: 6031795661134141211
+      Player_AimShoot_Sheet_S02: -6174123041808168308
+      Player_AimShoot_Sheet_S03: -6271468981281720494
+      Player_AimShoot_Sheet_S04: -1714254131071861848
+      Player_AimShoot_Sheet_S05: 2211117597377852006
+      Player_AimShoot_Sheet_S06: -7333993959107918299
+      Player_AimShoot_Sheet_S07: -7958625058819453140
+      Player_AimShoot_Sheet_S08: 4153879637611512853
+      Player_AimShoot_Sheet_S09: -8567638904088874043
+      Player_AimShoot_Sheet_S10: 6658347131139730027
+      Player_AimShoot_Sheet_S11: 8085725024653572669
+      Player_AimShoot_Sheet_S12: -2689118126572293017
+      Player_AimShoot_Sheet_S13: 5139525723933733360
+      Player_AimShoot_Sheet_S14: -6830004293766561196
+      Player_AimShoot_Sheet_S15: 7357930426249617250
+      Player_AimShoot_Sheet_S16: 2813429259979309922
+      Player_AimShoot_Sheet_S17: -5754264353543468872
+      Player_AimShoot_Sheet_S18: -3204091864532301444
+      Player_AimShoot_Sheet_S19: -2229916369825991124
+      Player_AimShoot_Sheet_S20: -4607895821291612122
+      Player_AimShoot_Sheet_S21: -6150379576265663164
+      Player_AimShoot_Sheet_S22: -8645601320983072357
+      Player_AimShoot_Sheet_S23: 7080847673795373710
+      Player_AimShoot_Sheet_S24: -8625615465846156129
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
