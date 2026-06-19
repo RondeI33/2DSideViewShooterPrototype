@@ -1,0 +1,345 @@
+PROMPT 1 — ASSET / DESIGN / PREVIEW PHASE ONLY
+
+You are working inside my linked Unity project. The target Unity version is Unity 6000.3.9f1. This is a 2D side-scrolling shooter demo. Use Unity MCP and inspect the actual project files/settings before making assumptions. Check the renderer, input setup, folder structure, packages, current scenes, audio setup, sprite import settings, and UI setup. If the project already has relevant settings, respect them and adapt.
+
+You have access to image generation. Use it to generate the game’s first-pass sprite sheets, UI art, icons, environment textures, VFX sprites, and concept previews. Do not hallucinate generated files, tests, tools, or project contents. If you create a file, it must actually exist in the project. If something cannot be created, say so clearly.
+
+IMPORTANT PHASE RULE:
+This prompt is only for asset generation, planning, and previews. Do NOT write gameplay code yet. Do NOT implement the full game yet. First create the visual/audio/design foundation, then stop and wait for my approval.
+
+The goal is to build a polished, complete-feeling 2D side-view shooter demo with a cute minimal art style contrasted by exaggerated gore. The final game will be implemented in Prompt 2, but now you must prepare all the needed assets, sprite sheets, UI visuals, VFX assets, audio assets or audio-generation plan, prefab plan, and implementation plan.
+
+PROJECT STYLE:
+The game should look cute, minimalistic, mostly outlines and solid colors. Avoid the obvious AI-generated image look. Keep shapes simple, iconic, readable, and animation-friendly. It should look like clean cartoon game art, not over-rendered. Main character should be a Kirby-like round creature with psychedelic swirly eyes. The overall world and enemies should be cute and cartoony, but gore effects after death should be exaggerated and disgusting in a funny Newgrounds/Carrion-inspired way.
+
+Use the attached/reference images if available:
+
+* Kirby-like reference: use for player body charm, roundness, idle greeting pose.
+* Pizza Tower screenshot: use only for energy/readability/cartoon motion, but make the art much more minimal.
+* UI sketch/reference: use for HUD layout intent with hearts, bottom progress/boss bar, skull, and right-side upgrade inventory.
+
+VISUAL DIRECTION:
+
+* Cute, clean, minimal 2D.
+* Mostly flat colors, thick outlines, solid shapes.
+* Slight psychedelic/weird tone.
+* Gore is the contrast: blood, meat chunks, splats, particles, wall stains, ground remains.
+* No overcomplicated textures.
+* No generic AI detail soup.
+* Make everything cohesive as one game style.
+* Target presentation should support 1920x1080 or higher.
+
+PLAYER CHARACTER ASSETS:
+Generate a main character sprite sheet set for a round cute Kirby-like creature with always-visible psychedelic swirly eyes. It should be readable at gameplay scale. Generate sprite sheets or properly organized image sequences for:
+
+* idle
+* idle greeting/wave toward the player
+* run/move left/right
+* jump
+* fall
+* crouch with smaller body shape
+* aim poses
+* shoot poses
+* hurt
+* invincibility blink/feedback concept
+* death where the character loses its head, falls over, and dies
+* ground pound start
+* ball transformation
+* ball mode rolling/bouncing
+* bounce-launch after ground pound
+* landing/recovery
+* pickup absorption reaction
+* shield bubble visual
+
+The character should change pose/look depending on aim direction and shooting state. It does not need every single animation frame to look perfect in isolation; prioritize strong key poses and readable animation.
+
+PLAYER MECHANICS TO DESIGN FOR:
+The code will be made later, but assets must support these mechanics:
+
+* move left/right
+* fixed instant jump, not hold-to-jump-higher
+* crouch with smaller collider, can shoot while crouching
+* 8-direction aim mode based on movement direction
+* free aim mode using mouse/right stick
+* shooting with glowing bullets and trails
+* drop through half platforms by Down + Jump
+* ground pound by pressing Down in air
+* bounce launch only if Jump is pressed shortly after ground-pound impact
+* ball mode with invincibility, wall bounce, enemy splatter, player-colored goo/paint wall splats
+* ball mode kills normal enemies instantly but does not damage the boss; it only bounces the player off the boss
+* 1.33 second cooldown before another ground pound can start, and no re-entry while already in ball mode
+
+ENEMY ASSETS:
+Create at least two enemy sprite sets.
+
+Enemy 1: Flying cute enemy
+
+* cute before death
+* flies in from the right with a spawn/entrance animation
+* idle/fly animation
+* shoot animation
+* hurt animation
+* death/gore animation
+* projectile visuals for 3-bullet spread volley
+
+Enemy 2: Standard ground goober enemy
+
+* cute before death
+* teleport-in spawn effect
+* idle animation
+* shoot animation
+* hurt animation
+* death/gore animation
+* projectile visuals for delayed 3-shot volley
+* its shots should visually imply upper-center height so the player can crouch under them
+
+Enemy death gore assets:
+
+* blood splatter sprites
+* meat chunk sprites
+* wall splat decals
+* ground gore remains
+* impact burst VFX
+* tiny meat particle sprites
+* cartoon blood droplets
+* gore should contrast with cute enemies, but still match the simple flat art style
+
+BOSS ASSETS:
+Create the boss visual direction and first-pass boss assets.
+Boss:
+
+* abstract meat machine
+* emerges from the right wall / occupies the whole right side of the screen
+* one phase only
+* no minion spawning
+* attacks and temporary dodge platforms are allowed, but no extra enemies
+* must be readable, fair, and telegraphed
+* generate:
+
+  * boss idle/active concept
+  * boss intro/emerge frames
+  * boss attack warning/telegraph visuals
+  * boss damage feedback
+  * boss death/explosion/gore sequence
+  * boss projectile/attack visuals
+  * temporary platform visuals if needed
+  * red angry/skull UI version for boss fight
+
+WORLD / ENVIRONMENT ASSETS:
+Generate minimal cohesive environment art and texture assets for:
+
+* floors
+* same-sized room/chunk tiles
+* solid platforms
+* half platforms / semisolid platforms
+* crates
+* bullet-blocking crates
+* decorative props
+* lamps
+* simple functional 2D light prefab visuals
+* background shapes/layers
+* simple wall/floor textures
+* transition/end boss wall area
+* environmental decals
+* invisible/safe boundaries visual plan if needed
+
+Important:
+
+* The final level will be generated as a straight line of same-sized room/chunk prefabs.
+* There should be no pits and no falling off the map.
+* Floors must connect safely with no visible void.
+* Create art that supports 5 premade room/chunk prefabs.
+* Chunks should be expandable so I can add more room prefabs later.
+
+UI / HUD ASSETS:
+Generate UI assets for:
+
+* 3-heart health display
+* bottom progress bar showing distance to boss
+* skull icon at the end of the progress bar
+* animated angry/red-eyed skull version for when boss fight starts
+* boss HP bar version of the same bottom bar
+* right-side thick inventory panel
+* 6 initial upgrade slots
+* dynamically shrink/reflow inventory slot style for more than 6 upgrades
+* upgrade icon slot visual
+* main menu
+* pause menu
+* settings menu
+* victory screen
+* death/restart screen
+* button states
+* slider visuals
+* resolution/fullscreen/VSync toggles
+* sound sliders: master/global, SFX, music
+* “Ready / Set / Go” intro text sequence
+
+UI should be in English. Black UI panels should not look dead-flat; create subtle shader/background visual ideas with slow floating shapes in 2D space.
+
+UPGRADE ICONS / PICKUP ASSETS:
+Generate pickup and icon art for these upgrades:
+
+1. Damage Upgrade
+2. Shot Delay Upgrade
+3. One-Time Shield
+4. Multibullet Upgrade
+5. Bounce Upgrade
+6. Pierce Upgrade
+7. ExtraShot Upgrade
+
+Also invent exactly 3 additional simple, readable, juicy upgrades. They must be easy to implement and test later. Avoid complicated systems. Good directions include projectile speed, knockback, splat burst, crit-like visual pop, temporary glow, or simple bullet behavior changes.
+
+For each upgrade create:
+
+* pickup sprite
+* inventory icon
+* floating text style
+* pickup trail/glow visual
+* collection burst effect
+* short description of what it does
+* stacking visual concept if stackable
+
+Required upgrade behavior for later implementation:
+
+* Damage: increases bullet size and heaviness; each stack reduces normal enemy hits-to-kill by 1, minimum 1 hit.
+* Shot Delay: faster fire rate, no reload mechanic.
+* One-Time Shield: one extra hit, represented by bubble; does not stack.
+* Multibullet: adds angled side shots; stackable, but cap effective extra projectile count at +5.
+* Bounce: bullets bounce off walls once per stack.
+* Pierce: bullets pierce one enemy per stack.
+* ExtraShot: adds parallel straight shots; stackable, but cap effective extra projectile count at +5.
+
+PROJECTILE / VFX ASSETS:
+Generate:
+
+* player bullet sprite
+* heavier damage bullet variants
+* enemy bullet sprite
+* flying enemy spread bullet
+* standard enemy bullet
+* boss projectile visuals
+* glow/trail sprites
+* gradient transparent trail assets
+* impact sparks
+* bullet hit effect
+* shield hit effect
+* pickup magnet/follow effect
+* player-colored goo/paint splat
+* blood splats
+* meat particle VFX
+* CRT overlay concept
+* screen bulge/curvature shader concept
+* background floating-shape shader concept
+* projectile glow shader concept
+* pickup glow shader concept
+
+AUDIO / MUSIC ASSET PHASE:
+Create or plan procedural .wav generation for:
+
+* player shoot
+* heavier upgraded shoot
+* jump
+* landing
+* crouch
+* ground pound start
+* ground-pound impact
+* ball bounce
+* enemy hit
+* enemy death gore splat
+* pickup hover
+* pickup collect
+* upgrade equip
+* shield activate/break
+* player hurt
+* player death
+* enemy shooting
+* boss intro
+* boss attacks
+* boss damage
+* boss death
+* UI navigate
+* UI confirm
+* pause
+* victory
+* Ready / Set / Go sequence
+
+If possible in this environment, create actual procedural .wav files now and import them into the project. They should be exposed/replacable later via serialized fields. If not possible, create a clear audio-generation script plan and exact file list.
+
+Music:
+Prepare a procedural chiptune-style music direction:
+
+* normal gameplay loop
+* boss version
+* smooth transition from normal to boss music
+* menu loop if reasonable
+  Do not make it annoying. It should feel like a real game loop, not random beeps.
+
+SHADERS / POST EFFECT ASSET PLAN:
+Prepare shader/VFX plan for:
+
+* subtle CRT filter
+* slight screen bulge
+* background floating shapes
+* black UI panel motion texture
+* projectile glow
+* trail transparency
+* pickup glow
+* simple 2D lamp lighting
+* very light screen shake later that does not move UI
+* slow-motion and hit-stop design notes
+
+LEVEL / PREFAB PLAN:
+Prepare a prefab plan for:
+
+* player
+* camera
+* room/chunk
+* floor
+* half platform
+* crate
+* bullet-blocking crate
+* lamp
+* flying enemy
+* ground enemy
+* boss
+* projectile
+* enemy projectile
+* pickup
+* gore particles
+* splat decals
+* UI/HUD
+* main menu
+* pause menu
+* settings menu
+* victory screen
+* audio manager
+* music manager
+
+Create 5 proposed room/chunk prefab layouts for later implementation:
+
+* no pits
+* no holes
+* connected floors
+* straight-line progression
+* safe spawn/activation zones
+* enemy placement points
+* crate/platform arrangement
+* lamps/decoration
+* upgrade pickup space
+* clear expansion system for adding more chunks later
+
+FINAL OUTPUT FOR THIS PHASE:
+At the end of this prompt, provide:
+
+1. project inspection summary
+2. exact list of generated assets/files
+3. asset preview/contact sheet if possible
+4. sprite sheet list and what each sheet is for
+5. audio file list or audio generation plan
+6. shader/VFX plan
+7. prefab plan
+8. 5 room/chunk layout descriptions
+9. upgrade list including the 3 extra upgrades you invented
+10. assumptions and any unresolved issues
+
+Then STOP. Do not write gameplay code. Do not create gameplay systems yet. Wait for my approval/corrections to the assets and plan.

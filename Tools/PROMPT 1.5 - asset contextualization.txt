@@ -1,0 +1,231 @@
+FOLLOW-UP PROMPT — FIX ASSET PIPELINE / DOCUMENT SPRITE SHEETS BEFORE GAME IMPLEMENTATION
+
+Good, continue from the assets you generated. Before moving into full gameplay implementation, fix and document the asset pipeline properly.
+
+IMPORTANT:
+Do not start full gameplay code yet unless this cleanup/documentation phase is complete. This is still part of the asset-prep phase.
+
+PURPLE BACKGROUND ISSUE:
+Some generated sprite sheets have a purple background. Do not leave that as visible art.
+
+For the next game implementation phase, prepare a reliable code-side cleanup/import solution:
+
+* Treat the purple background as a chroma/key color that must be removed/cut out.
+* Make it transparent during import or preprocessing.
+* Use a configurable color key, not hardcoded only if avoidable.
+* Add a tolerance value so slightly different purple pixels are also removed.
+* Preserve anti-aliased edges as cleanly as possible.
+* Do not destroy the original source files; output cleaned versions into a separate generated/processed folder.
+* Make sure processed transparent PNGs are the ones used by sprites, animations, prefabs, and UI.
+* If a sprite sheet already has valid transparency, do not damage it.
+* Document which assets need purple-background removal.
+
+SPRITE SHEET DOCUMENTATION:
+Create clear documentation for every generated sprite sheet. This documentation must be specific enough that another person can slice and animate the sheets without guessing.
+
+Create a document named something like:
+Assets/Documentation/SpriteSheet_Index.md
+
+For every sprite sheet, include:
+
+* exact file name
+* intended asset category
+* intended gameplay use
+* sprite size / cell size
+* number of rows
+* number of columns
+* total frame count
+* whether the sheet has purple background that needs removal
+* whether the sheet should be sliced as grid or manually
+* pivot recommendation
+* pixels per unit recommendation
+* animation FPS recommendation
+* loop or non-loop
+* row-by-row description
+* column-by-column/frame order description
+* which frames are key poses
+* which frames can be skipped if needed
+* notes about collision/collider expectations if relevant
+* notes about where text/UI labels need to be added later
+
+CATEGORIZE AND RENAME ASSETS:
+Organize and rename all generated sprite sheets clearly. Use consistent names.
+
+Use categories like:
+
+* Player
+* Player_VFX
+* Enemies
+* Enemy_VFX
+* Boss
+* Boss_VFX
+* Projectiles
+* Pickups
+* UpgradeIcons
+* UI
+* Environment
+* Gore
+* Backgrounds
+* Shaders
+* Audio
+* Documentation
+
+Use clear names such as:
+
+* Player_Idle_Wave_Sheet.png
+* Player_Run_Jump_Crouch_Sheet.png
+* Player_GroundPound_Ball_Sheet.png
+* Player_Death_Decapitation_Sheet.png
+* Enemy_Flying_Sheet.png
+* Enemy_GroundGoober_Sheet.png
+* Enemy_GroundGoober_TeleportSpawn_Sheet.png
+* Boss_AbstractMeatMachine_Sheet.png
+* UI_Hearts_ProgressBar_Inventory_Sheet.png
+* UpgradeIcons_All_Sheet.png
+* Gore_BloodMeatSplats_Sheet.png
+* Projectiles_PlayerEnemyBoss_Sheet.png
+
+If you keep combined sheets, document them extremely clearly. If splitting sheets makes implementation safer, split them.
+
+ASSET RULES DOCUMENTATION:
+Create a second document named something like:
+Assets/Documentation/Asset_Usage_Rules.md
+
+Include:
+
+* which sprite sheets are used for the player
+* which sprite sheets are used for each enemy
+* which sprite sheets are used for the boss
+* which sprites are UI-only
+* which sprites are world/environment props
+* which sprites are VFX/particles/decals
+* which sprites need transparency cleanup
+* which sprites should use glow/trail shaders
+* which sprites should use normal SpriteRenderer
+* which sprites should be used as UI Image elements
+* which sprites should be used as particle textures
+* which sprites should become prefabs later
+* which assets need animation clips later
+* which assets are placeholders and should be easy to replace
+* which assets are final enough to use directly
+
+TEXT / UI PLACEHOLDER DOCUMENTATION:
+Document exactly where text needs to be added later. Do not bake important readable UI text permanently into sprites unless it is decorative.
+
+Create a section called “Text To Add In Unity UI” and list:
+
+* Main Menu title
+* Start Demo button
+* Settings button
+* Quit button
+* Pause title
+* Resume button
+* Restart button
+* Main Menu button
+* Victory text
+* Death/restart text
+* Ready / Set / Go intro text
+* Settings labels:
+
+  * VSync
+  * Resolution
+  * Fullscreen
+  * Master Volume
+  * SFX Volume
+  * Music Volume
+  * Aim Mode
+  * 8-Direction Aim
+  * Free Aim
+* Upgrade floating texts for every upgrade
+* Any boss warning text if used
+* Any tooltip/help text
+
+For every text element, document:
+
+* where it appears
+* suggested font style
+* suggested size range
+* suggested color
+* whether it should animate
+* whether it belongs in world space or screen-space UI
+
+BACKGROUND SHADER REQUIREMENT FOR GAME PHASE:
+For the full game implementation phase, add a smooth animated background shader/system so the game does not feel empty.
+
+Requirements:
+
+* It should be subtle and grayed out.
+* It must not distract from gameplay.
+* It should not reduce gameplay readability.
+* It should look like slow abstract shapes drifting in 2D space.
+* It should support parallax or layered motion if simple enough.
+* It should fit behind the level art and UI.
+* It should be easy to tune in inspector:
+
+  * speed
+  * opacity
+  * scale
+  * contrast
+  * shape density
+  * gray tint
+* It should work at 1920x1080 or higher.
+* It should not be expensive.
+* It should not move the UI.
+* It should combine well with the later CRT/bulge screen effect.
+
+Add this to the future implementation plan as a required visual system:
+“SubtleGrayscaleDriftingBackgroundShader / BackgroundMotionController”.
+
+PREFAB / ANIMATION PREP:
+Prepare the assets so Prompt 2 can turn them into prefabs and animation clips quickly.
+
+For each future prefab, document required sprites:
+
+* Player prefab
+* Flying enemy prefab
+* Ground goober enemy prefab
+* Boss prefab
+* Player bullet prefab
+* Enemy bullet prefab
+* Boss projectile prefab
+* Upgrade pickup prefab
+* Blood splat decal prefab
+* Meat particle prefab
+* Crate prefab
+* Bullet-blocking crate prefab
+* Half platform prefab
+* Lamp prefab
+* HUD prefab
+* Inventory slot prefab
+
+For each animation, document:
+
+* clip name
+* source sheet
+* row/columns used
+* FPS
+* loop setting
+
+QUALITY CHECK:
+Before stopping, verify:
+
+* every generated sheet has a meaningful name
+* every sheet has documentation
+* purple-background sheets are flagged for cleanup
+* every upgrade icon has a documented effect
+* every UI art asset says where text will be added
+* the background shader requirement is added to the implementation plan
+* the documentation is saved in the project
+
+FINAL OUTPUT:
+Give me:
+
+1. list of renamed/categorized asset files
+2. list of docs created
+3. summary of purple-background cleanup plan
+4. sprite sheet index summary
+5. list of text/UI elements to add later
+6. background shader implementation note for Prompt 2
+7. any remaining asset problems I need to approve or fix
+
+Then stop and wait for my approval before full gameplay implementation.

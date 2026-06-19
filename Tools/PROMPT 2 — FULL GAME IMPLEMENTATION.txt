@@ -1,0 +1,1056 @@
+PROMPT 2 — FULL GAME IMPLEMENTATION AFTER I APPROVE ASSETS
+
+Continue from the approved asset/design phase. You are now allowed to implement the full playable Unity 6000.3.9f1 2D demo inside the linked project.
+
+Before coding:
+
+* inspect the current project again through Unity MCP
+* verify all approved assets exist
+* verify import settings for sprites, audio, UI, shaders, and scenes
+* do not hallucinate files, tools, tests, or results
+* use the existing approved art/audio from Prompt 1
+* keep architecture clean but not overengineered
+* make the code readable and practical
+* use prefabs and serialized fields so I can replace/tune things later
+* if something is missing, create a temporary placeholder and clearly list it
+
+FINAL GAME GOAL:
+Implement a complete-feeling cute-but-gory 2D side-scrolling shooter demo. The player starts at the far left, moves right through a generated straight-line level for about 6–7 minutes, reaches a boss at the end, defeats the boss, and gets a victory screen. The demo must include menus, settings, pause, health, shooting, enemies, upgrades, level chunks, boss fight, audio, VFX, UI, and testing.
+
+SCENES / FLOW:
+Create or update scenes as needed:
+
+* Main Menu
+* Game/Demo scene
+* Victory screen or victory UI state
+* Death/restart flow
+* Pause menu
+* Settings menu
+
+Main menu:
+
+* Start Demo
+* Settings
+* Quit
+* keyboard/controller/mouse navigation
+
+Pause menu:
+
+* Resume
+* Settings
+* Restart
+* Main Menu
+* Quit
+* must pause gameplay correctly
+* should not break audio settings
+
+Settings menu:
+
+* VSync toggle
+* resolution dropdown/options
+* fullscreen toggle
+* master/global volume slider
+* SFX volume slider
+* music volume slider
+* aim mode toggle:
+
+  * 8-direction movement aim
+  * mouse/right-stick free aim
+* settings must actually work
+* save settings with PlayerPrefs or a clean equivalent
+* load settings correctly on start
+
+INPUT:
+Support both keyboard/mouse and controller.
+Use Unity’s current input setup if already present; otherwise set up a clean input system.
+
+Keyboard/mouse:
+
+* move: WASD or equivalent
+* jump: Space
+* drop through half platform: Down + Jump
+* ground pound: Down while in air
+* shoot: Enter or left mouse click
+* free aim: mouse
+* menu navigation: mouse plus keyboard
+* confirm: Enter/left click
+* pause: Escape
+
+Controller:
+
+* move: d-pad or left stick
+* jump/confirm: A / PlayStation equivalent
+* shoot: RT
+* free aim: right stick
+* menu navigation: left stick/d-pad
+* pause: Start/Menu
+
+PLAYER MOVEMENT:
+Implement:
+
+* left/right movement
+* fixed instant jump, not hold-sensitive
+* gravity and grounded detection
+* crouch with smaller collider
+* shooting while crouched
+* drop-through semisolid platforms with Down + Jump
+* stable collision with floors/platforms/crates
+* no pits/falling-death system needed because the level must always be safe
+* player cannot move outside the active camera view to the left after the camera has advanced
+* camera follows forward progression:
+
+  * no true backtracking scroll
+  * player framed toward the right side/forward area, not always dead center
+  * player can move slightly back in view, but camera does not scroll back to restore old distance
+  * should feel like Mario-style horizontal progression adapted to a shooter
+
+PLAYER HEALTH:
+
+* player has 3 hearts
+* 1st hit removes heart
+* 2nd hit removes heart
+* 3rd hit kills player
+* invincibility frames after damage: 1.13 seconds
+* visual blinking/feedback during invincibility
+* one-time shield can absorb one hit before hearts are removed
+* death triggers:
+
+  * death animation where head is lost and player falls over
+  * slow motion
+  * screen feedback
+  * death/restart flow
+
+PLAYER SHOOTING:
+Implement two aiming modes via settings:
+
+Mode 1: 8-direction movement aim
+
+* aim direction comes from movement input
+* if idle, keep last valid direction
+* supports horizontal, vertical, and diagonal aiming
+* good old-shooter feel
+
+Mode 2: free aim
+
+* mouse aim for keyboard/mouse
+* right stick aim for controller
+
+Shooting:
+
+* medium arcade fire rate by default
+* no reload mechanic
+* bullets glow
+* bullets have gradient transparent trails
+* bullets disappear on wall/enemy
+* bullets can otherwise fly until off-screen
+* object pool bullets
+* sound effects for shots
+* bullet visuals/audio must respond to upgrades
+
+GROUND POUND / BALL MODE:
+Implement:
+
+* press Down while in air to ground pound
+* player transforms into ball
+* cannot ground pound while already in ball mode
+* after ground pound start, apply 1.33 second cooldown before another ground pound can start
+* on impact with ground, the player does NOT automatically bounce
+* if Jump is pressed shortly after impact, trigger bounce-launch
+* launch direction rules:
+
+  * no input = up-right
+  * right or up-right = up-right
+  * up = stronger straight-up launch
+  * left or up-left = up-left
+* launch strength should be locked/consistent and not scale infinitely with fall distance
+* player cannot freely steer during ball launch; direction is committed
+* ball bounces off walls with juicy impact
+* ball leaves player-colored goo/paint splats on walls
+* ball mode gives invincibility
+* short invincibility continues during exit/recovery
+* ball kills normal enemies instantly on contact
+* ball pushes enemies into walls and splatters them
+* ball does not damage boss; it only bounces the player away from boss
+* add sound, particles, screen shake, hit stop, and splat VFX
+
+ENEMIES:
+Implement activation system:
+
+* level may be fully generated at start, but enemies do not all activate at once
+* enemies spawn/activate only when player reaches their encounter/screen area
+* off-screen enemies do not shoot
+* enemies cannot walk/fly away off-screen where player cannot see them
+* if enemy can shoot player, player can shoot enemy back
+
+Enemy 1: Flying cute enemy
+
+* enters from right with flying-in spawn animation
+* flies within visible area
+* base health: 3 hits from base gun
+* attack:
+
+  * fires volley of 3 bullets
+  * one bullet aims at where player was at firing time
+  * two bullets spread around it
+* bullets should still threaten crouched player
+* death creates blood/meat/wall splat/ground remains
+
+Enemy 2: Standard ground goober
+
+* spawns with teleport-in effect
+* base health: 3 hits from base gun
+* attack:
+
+  * fires 3 bullets with short delay between each
+  * then cooldown
+  * bullets travel at upper-center height so crouching player can dodge them
+* death creates gore splat
+
+Combat fairness:
+
+* all attacks must be readable
+* add telegraphs where useful
+* no unavoidable damage
+* difficulty: medium arcade challenge
+
+BOSS:
+Implement one final boss fight:
+
+* boss appears at the end when player reaches final area
+* boss is abstract meat machine
+* comes out of / occupies right wall
+* one phase only
+* no enemy/minion spawning
+* boss can create attack patterns and temporary platforms
+* all attacks must be possible to dodge and telegraphed
+* boss should be challenging but fair
+* ground-pound ball mode should not damage the boss; it should bounce player off
+* boss intro:
+
+  * progress bar fills red
+  * skull icon animates
+  * skull turns angry/red-eyed
+  * progress bar becomes boss HP bar
+  * music transitions to boss version
+  * use slow motion / camera emphasis / sound
+* boss death:
+
+  * slow motion
+  * gore/meat-machine destruction
+  * screen effect
+  * music/victory transition
+  * victory screen with Main Menu button
+
+LEVEL GENERATION:
+Implement straight-line level generator:
+
+* fully generate the level layout at start
+* assembled from same-sized chunk/room prefabs
+* use 5 premade room/chunk prefabs
+* random order
+* target length about 6–7 minutes before boss
+* adjustable length in inspector
+* no pits
+* no holes
+* no visible void
+* floors must connect safely
+* chunks must not clip into each other
+* generated chunks can be disabled/despawned when far off-screen
+* enable chunks that are visible or soon visible
+* never let player see void or accidentally fall out
+* make it easy for me to add more room chunks later
+* use spawn/activation triggers so enemies appear only when the player reaches that area
+
+WORLD PREFABS:
+Implement/use prefabs for:
+
+* floor chunks
+* solid platforms
+* half platforms
+* bullet-blocking crates
+* decorative crates
+* lamps with actual 2D light nodes
+* background layers
+* room chunks
+* player
+* enemies
+* boss
+* projectiles
+* pickups
+* gore particles
+* splat decals
+* HUD
+* audio managers
+
+World interaction rules:
+
+* bullet-blocking crates block bullets
+* half platforms do not block bullets from player or enemies
+* player can drop through half platforms
+* crates/floors/platforms have consistent collision layers
+
+UPGRADES:
+Implement enemy drop chance:
+
+* around 25% on normal enemy death
+* boss does not drop upgrades
+* boss does not spawn minions
+
+Pickup behavior:
+
+* pickup drops with light/glow/trail
+* player does not press a button to pick it up
+* when player gets near it, pickup starts following/magnetizing toward player
+* on contact, it equips automatically
+* pickup should feel like collecting geo in Hollow Knight:
+
+  * satisfying pull
+  * sound
+  * particle burst
+  * player flash/glow
+  * floating text above player explaining effect
+
+Inventory UI:
+
+* right-side inventory panel
+* starts with 6 slots
+* collected upgrades appear as icons
+* if more than 6 upgrades are collected, shrink/reflow slots so all fit on screen
+* inventory is virtually infinite
+* icons should stack/display clearly
+* use Binding of Isaac-like readable inventory icon logic, adapted to this art style
+
+Required upgrades:
+
+1. Damage Upgrade
+
+* increases bullet damage
+* increases bullet visual size
+* makes bullet shot sound heavier
+* each stack reduces normal enemy hits-to-kill by 1
+* minimum enemy hits-to-kill is 1
+
+2. Shot Delay Upgrade
+
+* reduces fire delay / increases fire rate
+* no reload system
+
+3. One-Time Shield
+
+* non-stacking
+* gives one extra hit absorption
+* creates bubble around player
+* bubble breaks with feedback
+
+4. Multibullet Upgrade
+
+* adds angled side shots around main direction
+* each stack adds more angled side shots
+* cap effective added projectile count at +5 for safety/readability
+
+5. Bounce Upgrade
+
+* bullets bounce off walls once per stack
+
+6. Pierce Upgrade
+
+* bullets pierce through one enemy per stack
+
+7. ExtraShot Upgrade
+
+* adds parallel straight shots
+* stacking adds more parallel shots
+* cap effective added projectile count at +5 for safety/readability
+
+Also implement the 3 extra upgrades approved from Prompt 1.
+They must be simple, readable, stack/test correctly, and have unique UI icons, pickup text, VFX, and SFX.
+
+AUDIO:
+Implement audio system with:
+
+* master volume
+* SFX volume
+* music volume
+* serialized fields for sounds so assets can be replaced later
+* procedural .wav assets from Prompt 1 if available
+
+Add sounds for:
+
+* UI navigate
+* UI confirm
+* start game
+* pause
+* jump
+* land
+* crouch
+* shoot
+* heavier upgraded shoot
+* enemy shoot
+* bullet hit
+* player hurt
+* player death
+* enemy hurt
+* enemy gore death
+* pickup hover
+* pickup collect
+* upgrade equip
+* shield activate
+* shield break
+* ground pound
+* ball bounce
+* wall splat
+* boss intro
+* boss attack
+* boss hit
+* boss death
+* victory
+* Ready / Set / Go
+
+Music:
+
+* normal gameplay chiptune loop
+* boss chiptune version
+* smooth transition into boss music
+* menu music if available
+* obey music volume slider
+
+VISUAL JUICE:
+Implement:
+
+* particles for bullets, hits, pickups, gore
+* trails for bullets and pickups
+* glow on bullets/pickups
+* very light screen shake that does not move UI
+* hit stop on important hits/kills
+* slow motion on death, boss intro, boss death
+* CRT filter over screen
+* slight screen bulge/curvature
+* subtle animated background shapes
+* animated black UI background/panel texture so UI does not feel flat
+* 2D lights on lamps/projectiles where reasonable
+* player idle greeting at start
+* Ready / Set / Go text at run start
+
+HUD:
+
+* 3 hearts
+* bottom progress bar toward boss
+* skull marker at boss end
+* when boss starts:
+
+  * progress bar reaches full red
+  * skull animates
+  * skull becomes angry/red-eyed
+  * bar becomes boss health bar
+* right-side inventory panel
+* floating upgrade text
+* UI must not be moved by screen shake
+
+CAMERA:
+
+* horizontal side-scrolling camera
+* follows player naturally
+* forward-biased framing
+* no scroll-back after camera advances
+* prevent player from escaping left side of camera once camera moved forward
+* keep enemies and boss interactions fair/visible
+* never show void due to chunk disabling
+
+PERFORMANCE / ROBUSTNESS:
+Use object pooling for:
+
+* player bullets
+* enemy bullets
+* particles
+* gore chunks
+* pickups
+* decals if needed
+
+Avoid:
+
+* spawning infinite GameObjects every shot
+* unbounded particle creation
+* enemies shooting off-screen
+* upgrade UI breaking after many pickups
+* bullets hitting wrong layers
+* screen shake moving UI
+* player falling through chunks
+* boss attacks being undodgeable
+* menu/settings not applying
+
+TESTING:
+After implementation, run tests using Unity MCP where possible. Do not claim success unless actually tested.
+
+Test at minimum:
+
+1. project opens with no compile errors
+2. main menu buttons work
+3. settings apply:
+
+   * VSync
+   * resolution
+   * fullscreen
+   * master volume
+   * SFX volume
+   * music volume
+   * aim mode toggle
+4. pause/resume works
+5. keyboard controls work
+6. controller controls work if testable
+7. player movement/crouch/jump/drop-through works
+8. fixed jump is not hold-sensitive
+9. crouch collider changes correctly
+10. standard enemy bullets can be crouch-dodged
+11. flying enemy bullets can still threaten crouched player
+12. shooting works in 8-direction mode
+13. shooting works in mouse/right-stick mode
+14. bullets glow/trail and despawn correctly
+15. enemies activate only when reached
+16. enemies do not shoot while off-screen
+17. enemy death gore works
+18. pickups drop around 25%
+19. pickups magnetize and equip automatically
+20. inventory shows upgrades and reflows past 6
+21. every upgrade effect works and stacks/caps correctly
+22. shield absorbs one hit and does not stack
+23. player has 3 hearts and dies on third hit
+24. 1.13 second invincibility frames work
+25. ground pound activates by Down in air
+26. bounce only happens if Jump is pressed shortly after impact
+27. ball kills normal enemies
+28. ball does not damage boss
+29. ball bounces off boss/walls correctly
+30. level generates with no holes/pits
+31. disabled chunks do not expose void
+32. boss intro triggers correctly
+33. boss attacks are dodgeable
+34. boss dies and victory screen appears
+35. restart/main menu flow works
+36. no obvious null reference errors
+37. no severe performance issues from bullets/particles
+
+FINAL OUTPUT:
+At the end, provide:
+
+* summary of implemented systems
+* list of created/modified files
+* list of created prefabs/scenes/assets
+* how to play/test the demo
+* known issues
+* exact test results, including what could not be tested
+* tuning values I can change in inspector
+* where to replace sprites/sounds later
+
+The result should be a complete playable demo, not a tech prototype.
+
+
+
+ADDITIVE COMPLETION LOCK — DO NOT REMOVE OR WEAKEN ANYTHING ABOVE
+
+This is an additive instruction block. Keep every requirement already written in Prompt 2. Do not delete, simplify away, or silently skip existing requirements. This block only clarifies priority, completion standards, and failure prevention.
+
+The goal is not to create another prep pass, not to create only managers/scripts, and not to stop at a partial prototype. By the end of this prompt, the project must be a playable end-to-end demo: Main Menu → Start Demo → playable generated side-scrolling level → upgrades/enemies/combat → boss intro/fight → boss death → victory screen, with death/restart/pause/settings working.
+
+HARD RULES
+
+* Do not start another “asset prep only” phase.
+* Do not stop after scaffolding.
+* Do not leave gameplay as TODO comments.
+* Do not create systems that are unused in the scene.
+* Do not create scripts without wiring them into scenes/prefabs.
+* Do not claim a feature is done unless it is present in the scene and testable.
+* Do not hallucinate that Unity MCP tests passed if they were not actually run.
+* Do not ask me to approve another phase unless there is a true blocking compile/import problem.
+* If something is missing, create a temporary placeholder only for that missing piece, wire it in, and list it clearly at the end.
+* If a fancy/polish feature risks blocking completion, implement the simple working version first, then polish it.
+* The playable game loop has priority over visual extras, but visual extras still need to be added where practical.
+
+FIRST IMPLEMENTATION ORDER
+
+Implement in this order so the game cannot get stuck as disconnected pieces:
+
+1. Verify/import assets, scenes, layers, sorting layers, physics layers, input, build settings.
+2. Create/repair the main game scene with a working camera, player, floor, HUD, GameManager, AudioManager, PoolManager, SettingsManager.
+3. Implement player movement, health, damage, shooting, aiming modes, camera progression, pause/restart/death.
+4. Implement bullet pooling, collision layers, enemy base class, flying enemy, ground enemy, gore/death.
+5. Implement level chunk generator with 5 chunks, safe connected floors, activation triggers, no pits, no visible void.
+6. Implement upgrades, pickups, magnet behavior, inventory UI, stacking/caps.
+7. Implement boss intro, boss attacks, boss HP, boss death, victory flow.
+8. Implement menus/settings/save/load/audio routing.
+9. Add VFX/audio/juice/shaders/CRT/background/panel animation.
+10. Run verification/tests, fix errors, then report exact status.
+
+ASSET SOURCE OF TRUTH
+
+Use the approved processed assets only:
+
+* `Assets/GeneratedPreview/Processed/Player/Player_CoreLocomotion_IdleWave_RunJumpCrouch_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Player/Player_AimShoot_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Player/Player_SpecialStates_GroundPound_BallDeath_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Enemies/Enemy_FlyingBlob_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Enemies/Enemy_GroundGoober_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Boss/Boss_AbstractMeatMachine_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Projectiles/Projectiles_PlayerEnemyBoss_CleanVFX_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Gore/Gore_BloodMeatSplats_Sheet.png`
+* `Assets/GeneratedPreview/Processed/UpgradeIcons/UpgradeIcons_All_PreferredStrict9Theme_Sheet.png`
+* `Assets/GeneratedPreview/Processed/UpgradeIcons/UpgradeIcons_All_AlternateSheet.png`
+* `Assets/GeneratedPreview/Processed/UI/UI_HUDMenuComponents_Sheet.png`
+* `Assets/GeneratedPreview/Processed/Environment/Environment_TilesProps_Sheet.png`
+
+Keep `Assets/GeneratedPreview/Source` untouched.
+
+Before using the assets:
+
+* Run or verify `Tools/Generated Assets/Rebuild Processed Sprite Sheets` if needed.
+* Run or verify `Tools/Generated Assets/Reapply Processed Sprite Import Settings`.
+* Confirm grid-sliced sheets have stable frame names like `_F01_R1_C1`.
+* Confirm UI and Environment are not bad auto-grid-sliced.
+* Manually slice UI and Environment into usable sprites/prefabs as needed during this prompt.
+* Use Unity UI/TMP text for all readable text. Do not bake text into sprites.
+
+MANDATORY SCENE/PREFAB OUTPUT
+
+Create or update these scenes:
+
+* `Assets/Scenes/MainMenu.unity`
+* `Assets/Scenes/DemoGame.unity`
+* Victory can be a separate scene or a fully working UI state, but it must be reachable after boss death.
+* Death/restart and pause can be UI states in the game scene, but they must be functional.
+
+Create/wire these prefab categories:
+
+* `Player`
+* `Enemy_FlyingBlob`
+* `Enemy_GroundGoober`
+* `Boss_AbstractMeatMachine`
+* `PlayerBullet`
+* `EnemyBullet`
+* `BossProjectile`
+* `UpgradePickup`
+* `BloodSplatDecal`
+* `MeatParticle`
+* `Crate`
+* `BulletBlockingCrate`
+* `HalfPlatform`
+* `Lamp`
+* 5 room/chunk prefabs
+* HUD prefab
+* Inventory slot prefab
+* Menu/settings UI prefabs if useful
+* AudioManager prefab
+* PoolManager prefab
+* GameManager prefab
+
+Create these documentation files during implementation:
+
+* `Assets/Documentation/Implementation_Status.md`
+* `Assets/Documentation/How_To_Play_And_Test.md`
+* `Assets/Documentation/Prefab_And_Tuning_Map.md`
+
+These docs must match the actual project, not planned features.
+
+DEFINITION OF DONE
+
+The demo is only done when all of this is true:
+
+* Project opens with zero compile errors.
+* Main Menu scene is in Build Settings and opens correctly.
+* Start Demo loads the game.
+* Player can move, jump, crouch, shoot, take damage, die, restart.
+* Player has exactly 3 hearts by default.
+* Invincibility after damage lasts 1.13 seconds.
+* Shield absorbs one hit and does not stack.
+* Both aiming modes work and are switchable from settings.
+* Pause/resume works without corrupting time scale or audio settings.
+* Settings save/load and actually affect game state.
+* Level generates from chunks and is safe from start to boss.
+* No pits, no holes, no visible void during normal play.
+* Enemies activate only when reached.
+* Off-screen enemies do not shoot.
+* Flying enemy and ground enemy both attack, die, and spawn gore.
+* Pickups drop, magnetize, equip automatically, and show inventory icons.
+* Inventory reflows beyond 6 upgrades without breaking.
+* All upgrades have visible effect, icon, text, VFX/SFX feedback, and stack/cap behavior.
+* Boss intro triggers at end of level.
+* Boss attacks are telegraphed and dodgeable.
+* Ball/ground pound does not damage boss.
+* Boss death triggers victory.
+* Main Menu / Restart / Quit flows work.
+* No obvious NullReference spam.
+* No obvious severe performance problem from bullets, particles, gore, or pickups.
+
+EXPLICIT EXTRA UPGRADES
+
+The original prompt says to implement 3 extra upgrades approved from Prompt 1. If the previous chat history is unavailable or unclear, implement these three so the game is complete instead of asking:
+
+8. Bullet Speed / Wave Shot
+
+* Use preferred upgrade icon column 5.
+* Increases bullet speed.
+* Adds a small sine/wave visual motion or wave trail if simple.
+* Stack increases speed moderately, capped for readability.
+* Floating text: `Bullet Speed Up` or `Wave Shot`.
+
+9. Move Speed Upgrade
+
+* Use preferred upgrade icon column 7.
+* Increases player run speed slightly.
+* Stack with a safe cap so platforming remains controllable.
+* Add short foot/afterimage/speed VFX on pickup.
+* Floating text: `Move Speed Up`.
+
+10. Explosive Gore Burst
+
+* Use preferred upgrade icon column 9.
+* Killed normal enemies create a small gore explosion that damages nearby normal enemies.
+* Does not damage the boss.
+* Stack increases radius or damage slightly with a safe cap.
+* Must not spawn unbounded particles.
+* Floating text: `Gore Burst`.
+
+If another already-approved extra upgrade exists in the project, keep it too. Do not remove working existing upgrades.
+
+GROUND POUND / BALL MODE LOCK
+
+This must behave exactly:
+
+* Down while airborne starts ground pound.
+* Cannot start if already in ball mode.
+* 1.33 second cooldown starts when ground pound begins.
+* Player becomes ball/invincible during the state.
+* On ground impact, player does not automatically bounce.
+* A bounce only happens if Jump is pressed shortly after impact.
+* Bounce input buffer should be short and tunable, around 0.18–0.25 seconds.
+* Launch direction is committed on bounce.
+* No input/right/up-right = up-right.
+* Up = stronger straight-up launch.
+* Left/up-left = up-left.
+* Fall distance must not increase launch strength infinitely.
+* Ball kills normal enemies.
+* Ball splats/pushes normal enemies into walls if possible.
+* Ball bounces off walls with impact feedback.
+* Ball does not damage boss and instead bounces player away.
+* Add goo/paint splats on wall impacts.
+* Add screen shake, sound, hit stop, and particles.
+
+LEVEL LENGTH PRACTICALITY
+
+The target is 6–7 minutes in final intended tuning, but for testing do not force a tester to spend 7 minutes every run.
+
+Add inspector/debug settings:
+
+* `targetPlayableMinutes`
+* `chunkCount`
+* `debugShortRun`
+* `debugStartNearBoss`
+* `forceUpgradeDrops`
+* `invincibleDebug`
+* `showSpawnDebugGizmos`
+
+Default gameplay should be normal, but debug toggles should let me verify the boss/upgrades quickly.
+
+CAMERA / WORLD SAFETY LOCK
+
+* Camera scrolls forward and never scrolls backward after it advances.
+* Player may move back inside the visible area, but cannot escape past the left camera clamp.
+* Camera should be forward-biased, not centered directly on the player.
+* Enemy encounter bounds must stay inside or near visible camera space.
+* Chunks can despawn behind the player, but never in a way that reveals void or removes ground the player still needs.
+* Add a safety floor/backdrop system under/behind chunks if needed so no void is visible.
+* All chunk joins must have continuous floor collision.
+* Add gizmos/debug visualization for chunk bounds, enemy activation zones, and boss trigger.
+
+BOSS REQUIREMENTS CLARIFIED
+
+The boss must be one complete fight, not just a health sponge.
+
+Boss intro:
+
+* Player reaches final area.
+* Camera locks/emphasizes the arena.
+* Boss emerges/activates on right wall.
+* Progress bar fills red.
+* Skull icon animates and turns angry/red-eyed.
+* Progress bar becomes boss HP bar.
+* Music transitions to boss music.
+* Short slow motion/camera emphasis/sound cue.
+
+Boss attacks:
+
+* At least 3 telegraphed patterns.
+* No minions.
+* No unavoidable damage.
+* Temporary platforms allowed.
+* Player bullets damage boss.
+* Ball/ground pound does not damage boss.
+* Boss projectile/spawn positions must stay readable.
+* Boss attack cooldowns/timings must be inspector-tunable.
+
+Boss death:
+
+* Stop boss attacks.
+* Slow motion and screen effect.
+* Gore/meat-machine destruction.
+* Music transitions to victory.
+* Victory screen appears with Main Menu button.
+
+UI / TEXT LOCK
+
+All readable text must be Unity UI text, preferably TextMeshPro if present.
+
+Must include at minimum:
+
+* Main Menu title
+* Start Demo
+* Settings
+* Quit
+* Pause
+* Resume
+* Restart
+* Main Menu
+* Victory text
+* Death/restart text
+* Ready / Set / Go
+* VSync
+* Resolution
+* Fullscreen
+* Master Volume
+* SFX Volume
+* Music Volume
+* Aim Mode
+* 8-Direction Aim
+* Free Aim
+* Upgrade pickup texts
+* Boss warning text if needed
+* Tooltip/help text where useful
+
+UI must be screen-space or otherwise isolated so screen shake does not move it.
+
+BACKGROUND / MENU VISUAL LOCK
+
+Implement `SubtleGrayscaleDriftingBackgroundShader` and `BackgroundMotionController`.
+
+Because gameplay readability matters, use it most visibly in:
+
+* Main Menu
+* Settings
+* Pause menu
+* Victory/death overlays
+
+If used during active gameplay, keep it extremely subtle, behind all gameplay, and inspector-tunable/off by default if it hurts readability.
+
+It must have inspector controls for:
+
+* speed
+* opacity
+* scale
+* contrast
+* shape density
+* gray tint
+* optional parallax/layering
+
+Also add animated dark UI panel/background texture so menus and pause screens do not feel flat.
+
+AUDIO FALLBACK LOCK
+
+Use approved audio from Prompt 1 if it exists. If specific sounds are missing, generate or create simple placeholder audio clips inside the project and clearly mark them as replaceable placeholders.
+
+All sounds/music must route through:
+
+* master volume
+* SFX volume
+* music volume
+
+Settings sliders must affect the audio live and persist after restart.
+
+INPUT LOCK
+
+Support keyboard/mouse and controller.
+
+If an Input Actions asset already exists, extend it cleanly.
+If it does not exist, create one.
+
+Controls must include:
+
+Keyboard/mouse:
+
+* Move: WASD
+* Jump: Space
+* Drop through half platform: Down + Jump
+* Ground pound: Down while airborne
+* Shoot: left mouse / Enter
+* Free aim: mouse
+* Pause: Escape
+* Confirm: Enter / left click
+
+Controller:
+
+* Move: left stick / d-pad
+* Jump/confirm: south button
+* Shoot: right trigger
+* Free aim: right stick
+* Pause: Start/Menu
+* UI navigation: left stick / d-pad
+
+If no physical controller can be tested, still implement controller bindings and state clearly that hardware testing was not possible.
+
+CODE STRUCTURE GUIDANCE
+
+Keep architecture clean but practical. Prefer clear components over giant scripts.
+
+Suggested systems:
+
+* `GameManager`
+* `SceneFlowManager`
+* `SettingsManager`
+* `AudioManager`
+* `PoolManager`
+* `PlayerController2D`
+* `PlayerHealth`
+* `PlayerShooter`
+* `PlayerAimController`
+* `GroundPoundBallController`
+* `ForwardCameraController`
+* `LevelGenerator`
+* `ChunkController`
+* `EncounterActivator`
+* `EnemyBase`
+* `FlyingBlobEnemy`
+* `GroundGooberEnemy`
+* `BossController`
+* `Projectile`
+* `ProjectilePool`
+* `UpgradeDefinition`
+* `UpgradeInventory`
+* `UpgradePickup`
+* `UpgradeDropper`
+* `HUDController`
+* `MenuController`
+* `PauseController`
+* `ScreenShakeController`
+* `HitStopController`
+* `BackgroundMotionController`
+
+Use serialized fields for tuning. Avoid magic constants hidden in code.
+
+INSPECTOR TUNING MUST EXIST FOR
+
+* player move speed
+* jump force
+* crouch collider size
+* fire delay
+* bullet speed
+* bullet damage
+* invincibility duration
+* shield state
+* ground pound speed
+* ground pound cooldown
+* bounce input window
+* ball bounce strength
+* enemy health
+* enemy activation distance
+* enemy fire cooldowns
+* enemy bullet speed
+* pickup drop chance
+* pickup magnet radius/speed
+* upgrade stack caps
+* boss HP
+* boss attack timings
+* boss projectile speeds
+* boss arena bounds
+* camera forward offset
+* camera no-scroll-back clamp
+* screen shake strength
+* hit stop duration
+* slow motion scale/duration
+* level chunk count
+* debug/test flags
+
+TESTING LOCK
+
+After implementation, run all possible Unity MCP checks.
+
+Do not write “tested” unless actually tested.
+
+For each test, report one of:
+
+* PASS
+* FAIL, with fix attempted and current issue
+* NOT TESTABLE, with exact reason
+
+At minimum, test:
+
+1. Compile/import success
+2. Build Settings scenes
+3. Main menu buttons
+4. Settings save/load/apply
+5. Pause/resume
+6. Keyboard movement/jump/crouch/drop-through
+7. Shooting in 8-direction aim
+8. Shooting in free aim
+9. Bullet pooling/despawn/collision
+10. Enemy activation/off-screen behavior
+11. Flying enemy attack/death
+12. Ground goober attack/death
+13. Pickup drop/magnet/equip
+14. Inventory reflow after more than 6 upgrades
+15. Each upgrade effect
+16. Shield hit absorption
+17. Player 3-heart death flow
+18. 1.13 second i-frames
+19. Ground pound start/cooldown/impact/bounce-input behavior
+20. Ball normal-enemy kill
+21. Ball boss no-damage bounce
+22. Level generation safety
+23. Chunk despawn safety
+24. Boss intro
+25. Boss attacks
+26. Boss death/victory
+27. Restart/main menu return
+28. No NullReference spam
+29. Performance sanity with bullets/particles/gore
+30. Controller bindings if hardware is available
+
+FINAL RESPONSE REQUIRED FORMAT
+
+When finished, reply with these sections:
+
+1. `Implemented`
+
+   * Bullet list of all completed gameplay, UI, audio, VFX, level, boss, upgrade, and testing systems.
+
+2. `Created / Modified Files`
+
+   * Actual file paths only.
+   * Do not invent paths.
+
+3. `Created Prefabs / Scenes / Assets`
+
+   * Actual project assets only.
+
+4. `How To Play`
+
+   * Keyboard/mouse controls.
+   * Controller controls.
+   * Debug shortcuts/toggles if any.
+
+5. `Inspector Tuning Map`
+
+   * Where I can tune movement, shooting, boss, enemies, upgrades, camera, audio, VFX, level length.
+
+6. `Tests Run`
+
+   * PASS / FAIL / NOT TESTABLE table.
+   * Include exact Unity MCP checks actually performed.
+
+7. `Known Issues`
+
+   * Honest list.
+   * If there are no known issues, say “No known issues after tested checks,” but only if true.
+
+8. `Replacement Map`
+
+   * Where to replace sprites, sounds, music, shaders, room chunks, upgrade icons later.
+
+Again: do not stop after creating only assets, only scripts, or only prefabs. Finish the playable demo loop.
+
